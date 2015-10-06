@@ -1,13 +1,13 @@
-# Inventory - US01.01.01
-## Name:
+## Inventory - US01.01.01
+### Name:
 AddItemToInventory
-## Participating Actors
+### Participating Actors
 Owner
-## Goal
+### Goal
 Add an item they own to their inventory on the app
-## Trigger
+### Trigger
 Owner presses options button -> Owner presses add item
-## Precondition
+### Precondition
 Owner has a profile and is logged in, owner owns item
-## Postconditon
+### Postconditon
 Dialog appears saying item has been successfully added.  Item now has a profile on the app.
