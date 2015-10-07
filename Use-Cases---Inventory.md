@@ -1,4 +1,5 @@
-## Inventory - US01.01.01
+# Inventory
+## US01.01.01
 ### Name
 AddItemToInventory
 ### Participating Actors
@@ -28,7 +29,7 @@ Exception:
 (3.2) Owner is returned to add item screen to re-enter dates or change availability to open.
 
 ### Name:
-RemoveItemToInventory
+RemoveItemRemoveInventory
 ### Participating Actors
 Owner
 ### Goal
@@ -55,3 +56,17 @@ Exception:
 (2.2) Owner is directed to their trades page.
 (6) Owner presses cancel
 (6.1) Owner is directed to their inventory page.  The item is not removed.
+
+### Name:
+EditItemInInventory
+### Participating Actors
+Owner
+### Goal
+Edit the description an item in their inventory
+### Trigger
+Owner presses options button -> Owner presses remove item
+### Precondition
+Owner has a profile and is logged in, owner owns item
+### Postcondition
+Dialog appears saying item has been successfully removed.  Item's profile is no longer on the app.
+### Basic Flow
