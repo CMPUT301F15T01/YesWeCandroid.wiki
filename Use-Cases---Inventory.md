@@ -26,7 +26,7 @@ Exception:
 (2.2) Owner is returned to add item screen to fill out required fields.  
 (3) Owner gives an invalid date range.  
 (3.1) Dialog will display an error message, prompting owner to correct dates.  
-(3.2) Owner is returned to add item screen to re-enter dates or change availability to open.  
+(3.2) Owner is returned to add item screen to re-enter dates or change availability to open.   
 ### Related Artifacts
 US01.01.01
 
