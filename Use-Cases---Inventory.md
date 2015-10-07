@@ -1,5 +1,5 @@
 # Inventory
-## US01.01.01
+## Case: Add Item
 ### Name
 AddItemToInventory
 ### Participating Actors
@@ -31,7 +31,8 @@ Exception:
 ### Related Artifacts
 US01.01.01
 
-### Name:
+## Case: Remove Item
+### Name
 RemoveItemRemoveInventory
 ### Participating Actors
 Owner
@@ -63,6 +64,7 @@ Exception:
 ### Related Artifacts
 US01.01.01
 
+## Case: Edit Item
 ### Name:
 EditItemInInventory
 ### Participating Actors
@@ -89,7 +91,7 @@ Exceptions:
 ### Related Artifacts
 US01.01.01
 
-## US01.02.01
+## Case: View Inventory
 ### Name:
 ViewMyInvenory
 ### Participating Actors
