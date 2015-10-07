@@ -75,7 +75,7 @@ Dialog appears saying details have been successfully changed.  Item's profile is
 3. System displays page with the items attributes that can be modified  
 4. User changes value[s] they want updated  
 5. User presses "Save Changes" button  
-6. System displays a dialog notifying user that changes have been updated successfully
-Exceptions:  
-(1) Owner has no items in their inventory - same as use case RemoveItemFromInventory
-(4) Owner enters invalid values - same as use case AddItemToInventory  
+6. System displays a dialog notifying user that changes have been updated successfully   
+Exceptions:   
+(1) Owner has no items in their inventory - same as use case RemoveItemFromInventory  
+(4) Owner enters invalid values - same as use case AddItemToInventory   
