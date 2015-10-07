@@ -1,5 +1,5 @@
 ## Inventory - US01.01.01
-### Name:
+### Name
 AddItemToInventory
 ### Participating Actors
 Owner
@@ -9,7 +9,7 @@ Add an item they own to their inventory on the app
 Owner presses options button -> Owner presses add item
 ### Precondition
 Owner has a profile and is logged in, owner owns item
-### Postconditon
+### Postcondition
 Dialog appears saying item has been successfully added.  Item now has a profile on the app.
 ### Basic Flow
 1. Owner goes to Options->Add Item
@@ -27,3 +27,31 @@ Exception:
 (3.1) Dialog will display an error message, prompting owner to correct dates.
 (3.2) Owner is returned to add item screen to re-enter dates or change availability to open.
 
+### Name:
+RemoveItemToInventory
+### Participating Actors
+Owner
+### Goal
+Remove an item from their inventory on the app
+### Trigger
+Owner presses options button -> Owner presses remove item
+### Precondition
+Owner has a profile and is logged in, owner owns item
+### Postcondition
+Dialog appears saying item has been successfully removed.  Item's profile is no longer on the app.
+### Basic Flow
+1. Owner goes to Options->Remove Item
+2. Select item to remove from a page displaying all the user's items
+3. If there is more than one of that item, owner selects quantity to remove
+4. Owner presses "Remove"
+5. Dialog appears prompting owner to confirm removal
+6. Owner selects "Confirm"
+Exception:
+(1) Owner has no items in their inventory
+(1.1) A dialog appears notifying the owner that they have no items in their inventory to delete.
+(1.2) After accepting the dialog, the user is directed to their (empty) inventory page
+(2) Item is currently active in a trade.
+(2.1) Dialog appears notifying owner that item is active in a trade and that the trade must be resolved prior to deletion.
+(2.2) Owner is directed to their trades page.
+(6) Owner presses cancel
+(6.1) Owner is directed to their inventory page.  The item is not removed.
