@@ -27,6 +27,8 @@ Exception:
 (3) Owner gives an invalid date range.  
 (3.1) Dialog will display an error message, prompting owner to correct dates.  
 (3.2) Owner is returned to add item screen to re-enter dates or change availability to open.  
+### Related Artifacts
+US01.01.01
 
 ### Name:
 RemoveItemRemoveInventory
@@ -56,6 +58,8 @@ Exception:
 (2.2) Owner is directed to their trades page.  
 (6) Owner presses cancel  
 (6.1) Owner is directed to their inventory page.  The item is not removed.  
+### Related Artifacts
+US01.01.01
 
 ### Name:
 EditItemInInventory
@@ -79,3 +83,21 @@ Dialog appears saying details have been successfully changed.  Item's profile is
 Exceptions:   
 (1) Owner has no items in their inventory - same as use case RemoveItemFromInventory  
 (4) Owner enters invalid values - same as use case AddItemToInventory   
+### Related Artifacts
+US01.01.01
+
+## US01.02.01
+### Name:
+ViewMyInvenory
+### Participating Actors
+Owner
+### Goal
+View the items in their inventory inventory
+### Trigger
+Owner clicks inventory button
+### Precondition
+Owner has a profile and is logged in
+### Postcondition
+App displays the items in the user's inventory
+### Basic Flow
+1. User is on their home page and selects Inventory button OR user selects Options -> Inventory
