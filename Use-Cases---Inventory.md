@@ -41,21 +41,21 @@ Owner has a profile and is logged in, owner owns item
 ### Postcondition
 Dialog appears saying item has been successfully removed.  Item's profile is no longer on the app.
 ### Basic Flow
-1. Owner goes to Options->Remove Item
-2. Select item to remove from a page displaying all the user's items
-3. If there is more than one of that item, owner selects quantity to remove
-4. Owner presses "Remove"
-5. Dialog appears prompting owner to confirm removal
-6. Owner selects "Confirm"
-Exception:
-(1) Owner has no items in their inventory
-(1.1) A dialog appears notifying the owner that they have no items in their inventory to delete
-(1.2) After accepting the dialog, the user is directed to their (empty) inventory page
-(2) Item is currently active in a trade
-(2.1) Dialog appears notifying owner that item is active in a trade and that the trade must be resolved prior to deletion.
-(2.2) Owner is directed to their trades page.
-(6) Owner presses cancel
-(6.1) Owner is directed to their inventory page.  The item is not removed.
+1. Owner goes to Options->Remove Item  
+2. Select item to remove from a page displaying all the user's items  
+3. If there is more than one of that item, owner selects quantity to remove  
+4. Owner presses "Remove"  
+5. Dialog appears prompting owner to confirm removal  
+6. Owner selects "Confirm"  
+Exception:  
+(1) Owner has no items in their inventory  
+(1.1) A dialog appears notifying the owner that they have no items in their inventory to delete  
+(1.2) After accepting the dialog, the user is directed to their (empty) inventory page  
+(2) Item is currently active in a trade  
+(2.1) Dialog appears notifying owner that item is active in a trade and that the trade must be resolved prior to deletion.  
+(2.2) Owner is directed to their trades page.  
+(6) Owner presses cancel  
+(6.1) Owner is directed to their inventory page.  The item is not removed.  
 
 ### Name:
 EditItemInInventory
@@ -64,9 +64,18 @@ Owner
 ### Goal
 Edit the description an item in their inventory
 ### Trigger
-Owner presses options button -> Owner presses remove item
+Owner presses options button -> Owner presses edit description
 ### Precondition
 Owner has a profile and is logged in, owner has an item in their inventory
 ### Postcondition
 Dialog appears saying details have been successfully changed.  Item's profile is updated on the app.
 ### Basic Flow
+1. System prompts user to select an item to edit  
+2. User selects item from a list of all their items  
+3. System displays page with the items attributes that can be modified  
+4. User changes value[s] they want updated  
+5. User presses "Save Changes" button  
+6. System displays a dialog notifying user that changes have been updated successfully
+Exceptions:  
+(1) Owner has no items in their inventory - same as use case RemoveItemFromInventory
+(4) Owner enters invalid values - same as use case AddItemToInventory  
