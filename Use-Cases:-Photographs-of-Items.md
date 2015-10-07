@@ -1,27 +1,16 @@
 # Photographs of Items
-### US06.01.01
-As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
-### US06.02.01
-As an owner, I want to view any attached photograph for an item.
-### US06.03.01
-As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.
-### US06.04.01
-As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
-### US06.05.01
-As a borrower, I want to enable or disable photograph downloads.
 
-
-## Name: AttatchAndViewPhotograph 
-##Actors: Owner
-##Goals: 
+###Name: AttatchAndViewPhotograph 
+###Actors: Owner
+###Goals: 
 Attatch photograph to an Item’s profile 
-##Trigger: 
+###Trigger: 
 Owner wishes to give more detail about the item with a photograph
-##PreCondition: 
+###PreCondition: 
 Owner is registered and logged in. Owner owns item and has made a profile for the item already. The owner is on the Item’s profile page. 
-##PostCondition: 
+###PostCondition: 
 Photograph is uploaded and visible on the Item’s profile page 
-##Basic Flow: 
+###Basic Flow: 
 1. Owner clicks button to upload photo
 2. App prompts Owner to either (2.1) Take a picture or (2.2) Use an existing picture from the owner’s library.
 3. (2.1)  Owner takes a picture - go to step 3
@@ -37,39 +26,39 @@ Photograph is uploaded and visible on the Item’s profile page
 ##Constraints: image file to be under 65536 bytes
 ##Related Artifacts: US06.01.01, US06.04.01, US06.02.01, US06.03.01
  
-Name: DeleteItemPhotos
-Actors: Owner 
-Goals: Owner will delete poor image of item
-Trigger: Current image is blurry/incorrect/poor quality.
-PreCondition: Item profile already has poor image. Owner is on item page 
-PostCondition: Item photo has been deleted
-Basic Flow: 
-Owner clicks button to edit item profile.
-App opens editable screen
-Owner selects option to delete current photo 
-App prompts owner to confirm photo deletion 
-Owner says yes - go to step 5 
-Owner says no - stop the use case
-App deletes the photo and returns the generic photo placeholder image into its place
-Exceptions:
-Qualities: This use case can be combined with previous to make the ‘retake’ photo option available. 
-Constraints:  
-Related Artifacts: US06.03.01
+###Name: DeleteItemPhotos
+###Actors: Owner 
+###Goals: Owner will delete poor image of item
+###Trigger: Current image is blurry/incorrect/poor quality.
+###PreCondition: Item profile already has poor image. Owner is on item page 
+###PostCondition: Item photo has been deleted
+###Basic Flow: 
+1. Owner clicks button to edit item profile.
+1. App opens editable screen
+1. Owner selects option to delete current photo 
+1. App prompts owner to confirm photo deletion 
+1. Owner says yes - go to step 5 
+1. Owner says no - stop the use case
+1. App deletes the photo and returns the generic photo placeholder image into its place
+###Exceptions:
+###Qualities: This use case can be combined with previous to make the ‘retake’ photo option available. 
+###Constraints:  
+###Related Artifacts: US06.03.01
 
-Name: Enable/DisablePhotoDownload 
-Actors: Borrower
-Goals: Borrower doesn’t want to waste data on downloading sub-par photos 
-Trigger: --not sure-- 
-PreCondition: Borrower is registered and logged in. They are on their app’s settings page
-PostCondition: They are able to toggle photo download setting 
-Basic Flow:
-Borrower selects option to enable/disable photo download
-If enable: App responds with prompt saying that photo download may incur extra data usage charges 
-App changes setting.  
-Exceptions:
-Qualities: 
-Constraints:  
-Related Artifacts: US06.05.01
+###Name: Enable/DisablePhotoDownload 
+###Actors: Borrower
+###Goals: Borrower doesn’t want to waste data on downloading sub-par photos 
+###Trigger: --not sure-- 
+###PreCondition: Borrower is registered and logged in. They are on their app’s settings page
+###PostCondition: They are able to toggle photo download setting 
+###Basic Flow:
+1. Borrower selects option to enable/disable photo download
+1. If enable: App responds with prompt saying that photo download may incur extra data usage charges 
+1. App changes setting.  
+###Exceptions:
+###Qualities: 
+###Constraints:  
+###Related Artifacts: US06.05.01
 
 Questions: 
 Multiple photos per item or single photo? 
