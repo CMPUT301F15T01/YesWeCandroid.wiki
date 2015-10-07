@@ -9,7 +9,7 @@ Add an item they own to their inventory on the app
 ### Trigger
 Owner presses options button -> Owner presses add item
 ### Precondition
-Owner has a profile and is logged in, owner owns item
+Owner has a profile and is logged in, owner has an item in their inventory
 ### Postcondition
 Dialog appears saying item has been successfully added.  Item now has a profile on the app.
 ### Basic Flow
@@ -48,10 +48,10 @@ Dialog appears saying item has been successfully removed.  Item's profile is no 
 5. Dialog appears prompting owner to confirm removal
 6. Owner selects "Confirm"
 Exception:
-(1) Owner has no items in their inventory\n
-(1.1) A dialog appears notifying the owner that they have no items in their inventory to delete\n
-(1.2) After accepting the dialog, the user is directed to their (empty) inventory page\n
-(2) Item is currently active in a trade.\n
+(1) Owner has no items in their inventory
+(1.1) A dialog appears notifying the owner that they have no items in their inventory to delete
+(1.2) After accepting the dialog, the user is directed to their (empty) inventory page
+(2) Item is currently active in a trade
 (2.1) Dialog appears notifying owner that item is active in a trade and that the trade must be resolved prior to deletion.
 (2.2) Owner is directed to their trades page.
 (6) Owner presses cancel
@@ -66,7 +66,7 @@ Edit the description an item in their inventory
 ### Trigger
 Owner presses options button -> Owner presses remove item
 ### Precondition
-Owner has a profile and is logged in, owner owns item
+Owner has a profile and is logged in, owner has an item in their inventory
 ### Postcondition
-Dialog appears saying item has been successfully removed.  Item's profile is no longer on the app.
+Dialog appears saying details have been successfully changed.  Item's profile is updated on the app.
 ### Basic Flow
