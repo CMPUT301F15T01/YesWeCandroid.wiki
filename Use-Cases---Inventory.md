@@ -48,10 +48,10 @@ Dialog appears saying item has been successfully removed.  Item's profile is no 
 5. Dialog appears prompting owner to confirm removal
 6. Owner selects "Confirm"
 Exception:
-(1) Owner has no items in their inventory
-(1.1) A dialog appears notifying the owner that they have no items in their inventory to delete.
-(1.2) After accepting the dialog, the user is directed to their (empty) inventory page
-(2) Item is currently active in a trade.
+(1) Owner has no items in their inventory\n
+(1.1) A dialog appears notifying the owner that they have no items in their inventory to delete\n
+(1.2) After accepting the dialog, the user is directed to their (empty) inventory page\n
+(2) Item is currently active in a trade.\n
 (2.1) Dialog appears notifying owner that item is active in a trade and that the trade must be resolved prior to deletion.
 (2.2) Owner is directed to their trades page.
 (6) Owner presses cancel
