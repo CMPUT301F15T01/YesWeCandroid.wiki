@@ -26,3 +26,6 @@ Blocking:  Other assignments
 Done: Read assignment, stared use cases  
 Will do: Finish use cases, maybe write some junit tests  
 Blocking:  Busy (like everyone else)  
+## Use cases
+Make trigger less computer-y, for use cases reduce computer-y stuff like button presses ("User decides to share item for trade" - similar to goal)       
+Link to test in code, add comment to code saying which use case they relate to
