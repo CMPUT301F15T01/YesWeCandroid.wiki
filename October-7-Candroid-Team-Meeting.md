@@ -31,7 +31,7 @@ Make trigger less computer-y, for use cases reduce computer-y stuff like button 
 Link to test in code, add comment to code saying which use case they relate to
 
 # TODO:
-Kirsten and Raghav finsish UI and layout stuff
-Jenna, Anju, Dyan, Andrea finish use cases and write jUnit tests for them
-Dylan finish glossary and liscence
-Meet tomorrow at 6 and Friday at 1 to do release planning 
+Kirsten and Raghav finsish UI and layout stuff   
+Jenna, Anju, Dyan, Andrea finish use cases and write jUnit tests for them    
+Dylan finish glossary and liscence    
+Meet tomorrow at 6 and Friday at 1 to do release planning    
