@@ -266,3 +266,32 @@ The proposed trade is declined.
 
 ### Related Artifacts  
 US04.03.01, US04.04.01
+
+## Case:  Propose a Counter-Trade
+### Name
+ProposeACounterTrade
+### Participating Actors
+Owner, Borrower
+### Goal
+Owner offers a counter-trade to a trade proposed by the borrower. 
+### Trigger
+Borrower proposes a trade, owner declines the trade.    
+### Precondition  
+Owner/Borrower has a profile, is currently logged in, borrower has proposed a new trade to owner, owner has rejected this trade.  
+### Postcondition
+The counter-offer is sent to borrower.  
+### Basic Flow  
+1. Owner declines the trade proposed to them by the borrower  
+2. Dialog prompts user to confirm declining the trade  
+3. User accepts dialog  
+4. Dialog asks user if they want to propose a counter-offer  
+5. User accepts proposing a counter offer
+6. App displays the trade-building page with all values initialized with the details of the original offer
+7. Owner edits any information about the items for trade they would like changed  
+8. Owner chooses to send trade. 
+9. System requests owner to confirm that the fields were filled out correctly.  
+10. Owner confirms information.   
+11. System saves information and sends the trade request and information to the borrower who originally proposed the trade.
+
+### Related Artifacts  
+US04.03.01, US04.04.01, US04.01.01
