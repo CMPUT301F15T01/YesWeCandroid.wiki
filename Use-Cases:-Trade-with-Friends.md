@@ -139,10 +139,60 @@ Exception:
 ### Related Artifacts
 US04.08.01
 
+## Case: Owner/Borrower can browse all current trades involving them as either the borrower or owner.
+### Name
+BrowseCurrentTrade
+### Participating Actors
+Owner, Borrower
+### Goal  
+The owner/borrower can browse trades that they are currently involved in.  
+### Trigger  
+Owner/borrower decides they would like to see the trades that they are currently involved in.     
+### Precondition  
+Owner/Borrower has a profile, is currently logged in, and is currently in at least one trade negotiation.  
+### Postcondition  
+Owner/borrower viewed the details of at least one trade.    
+### Basic Flow  
+1. Owner or borrower goes to their profile and chooses trades.   
+2. System directs owner/borrower to main trades section.      
+3. Owner/borrower chooses to view current trades.       
+4. System displays a list of the trades that the owner/borrower is currently active in.  
+5. Owner/borrower can select a trade to view the specific details of that trade.  
+6. System will display details of selected trade.        
+Exception:  
+(3) Owner/borrower does not have any current trades.       
+(3.1) System returns owner/borrower back to their profile.    
 
+### Related Artifacts
 US04.09.01
 
-As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+## Case: Owner/Borrower can browse all past trades involving them as the borrower or owner.
+### Name
+BrowsePastTrades
+### Participating Actors
+Owner, Borrower
+### Goal  
+The owner/borrower can browse trades that they have been involved in.   
+### Trigger  
+Owner/borrower decides they would like to see the trades that they have participated in in the past.     
+### Precondition  
+Owner/Borrower has a profile, is currently logged in, and has been engaged in at least one trade negotiation.  
+### Postcondition  
+Owner/borrower viewed the details of at least one past trade.    
+### Basic Flow  
+1. Owner or borrower goes to their profile and chooses trades.   
+2. System directs owner/borrower to main trades section.      
+3. Owner/borrower chooses to view past trades.       
+4. System displays a list of the trades that the owner/borrower is currently active in.  
+5. Owner/borrower can select a trade to view the specific details of that trade.  
+6. System will display details of selected trade.        
+Exception:  
+(3) Owner/borrower does not have any past trades.       
+(3.1) System returns owner/borrower back to their profile.    
+
+### Related Artifacts
+US04.09.01
+
 
 ## Case:  Be Notified of a Proposed Trade
 ### Name
