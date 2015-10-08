@@ -3,100 +3,64 @@
 This file defines various terms used in this project.
 
 #### Borrower
-A user who has engaged in a trade and is currently in possession of another user's item.
-
-[Merriam-Webster](http://www.merriam-webster.com/dictionary/borrower)
+To receive with the implied or expressed intention of returning the same or an equivalent. [Merriam-Webster](http://www.merriam-webster.com/dictionary/borrower)
 
 #### Category
-The unique overarching class of an item.
-
-[Merriam-Webster](http://www.merriam-webster.com/dictionary/category)
+A group of people or things that are similar in some way. [Merriam-Webster](http://www.merriam-webster.com/dictionary/category)
 
 #### Comments
-A public message written by the user regarding a specific user or item.
+A spoken or written statement that expresses an opinion about someone or something. [Merriam-Webster](http://www.merriam-webster.com/dictionary/comments)
 
-[Merriam-Webster](http://www.merriam-webster.com/dictionary/comments)
-
-#### Counter Trade
-A trade offer made in response to another pending trade offer.
-
-[Merriam-Webster](http://www.merriam-webster.com/dictionary/counter%20trade)
+#### Counter
+To act in opposition to. [Merriam-Webster](http://www.merriam-webster.com/dictionary/counter)
 
 #### Delete
-The permanent removal of all information pertaining to an item or user from the system.
-
-[Merriam-Webster](http://www.merriam-webster.com/dictionary/delete)
+To remove (something, such as words, pictures, or computer files) from a document, recording, computer, etc. [Merriam-Webster](http://www.merriam-webster.com/dictionary/delete)
 
 #### Friend
-A user that you have mutually agreed to interact with within the system.
-
-[Merriam-Webster](http://www.merriam-webster.com/dictionary/friend)
+A person who you like and enjoy being with. [Merriam-Webster](http://www.merriam-webster.com/dictionary/friend)
 
 #### Inventory
-The set of items that a user owns.
-
-[Merriam-Webster](http://www.merriam-webster.com/dictionary/inventory)
+A complete list of the things that are in a place. [Merriam-Webster](http://www.merriam-webster.com/dictionary/inventory)
 
 #### Item
-An physical article of jewelry that may or may not be in the system.
+An individual thing. [Merriam-Webster](http://www.merriam-webster.com/dictionary/item)
 
-[Merriam-Webster]()
+#### Profile
+A brief written description that provides information about someone or something. [Merriam-Webster](http://www.merriam-webster.com/dictionary/profile)
 
-#### Item Profile
-The set of page(s) that describe an item and its relevant properties.
-
-[Merriam-Webster]()
-
-#### Listed Item
-An item that has been made publicly available for trade.
-
-[Merriam-Webster]()
+#### Listed
+A series of items written, mentioned, or considered one following another. [Merriam-Webster](http://www.merriam-webster.com/dictionary/listed)
 
 #### Owner
-A user who owns an item.
+To have or hold as property. [Merriam-Webster](http://www.merriam-webster.com/dictionary/owner)
 
-[Merriam-Webster]()
-
-#### Pending Trade Offer
-A trade offer that has yet to be accepted or rejected.
-
-[Merriam-Webster]()
+#### Pending
+Not yet decided or acted on. [Merriam-Webster](http://www.merriam-webster.com/dictionary/pending)
 
 #### Public
-Available to all users.
-
-[Merriam-Webster]()
+Exposed to general view. [Merriam-Webster](http://www.merriam-webster.com/dictionary/public)
 
 #### Quality
-An attribute of an item that relates the condition and values of the item.
-
-[Merriam-Webster]()
+A characteristic or feature that someone or something has. [Merriam-Webster](http://www.merriam-webster.com/dictionary/quality)
 
 #### Receipt
-A record of a transaction.
+A piece of paper on which the things that you buy or the services that you pay for are listed with the total amount paid and the prices for each. [Merriam-Webster](http://www.merriam-webster.com/dictionary/receipt)
 
-[Merriam-Webster]()
+#### Registered
+Having the owner's name entered in an official list or register. [Merriam-Webster](http://www.merriam-webster.com/dictionary/registered)
 
-#### Registered User
-A user who has an account in the system.
-
-[Merriam-Webster]()
-
-#### Resolving a Trade
-The acceptance or rejection of a trade offer.
-
-[Merriam-Webster]()
+#### Resolving
+To settle or solve. [Merriam-Webster](http://www.merriam-webster.com/dictionary/resolving)
 
 #### Sharing
-Allowing other users to view the profile of an item.
-
-[Merriam-Webster]()
+To have or use (something) with others. [Merriam-Webster](http://www.merriam-webster.com/dictionary/sharing)
 
 #### Trade
 The activity or process of buying, selling, or exchanging goods or services. [Merriam-Webster](http://www.merriam-webster.com/dictionary/trade)
 
 #### Offer
-An act of offering something for acceptance or refusal; an expression of intention or willingness to give or do something if desired; a proposal, an invitation. [Oxford English Dictionary](http://www.oed.com/view/Entry/130619?rskey=xlWUD6&result=1&isAdvanced=false#eid)
+To give someone the opportunity to accept or take. [Merriam-Webster](http://www.merriam-webster.com/dictionary/offer)
 
 #### Transaction
 The carrying on or completion of an action or course of action. [Oxford English Dictionary](http://www.oed.com/view/Entry/204582?redirectedFrom=Transaction#eid)
