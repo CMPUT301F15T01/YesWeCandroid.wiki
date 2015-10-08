@@ -27,7 +27,8 @@ Exception:
 (4) Borrower incorrectly fills out fields and item, or quantity of item, do not exist.   
 (4.1) System informs the borrower that their request is invalid, and the borrower is returned to correct the information.   
 (4.2) Owner corrects information and resubmits.  
-(4.3) Owner enters back into the basic flow.    
+(4.3) Owner enters back into the basic flow. 
+   
 ### Related Artifacts
 US04.01.01
 
