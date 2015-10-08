@@ -138,3 +138,73 @@ US04.08.01
 US04.09.01
 
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+
+## Case:  Be Notified of a Proposed Trade
+### Name
+GetNotifiedAboutProposedTrade
+### Participating Actors
+Owner, Borrower
+### Goal
+Notify owner about a trade proposed by a borrower.  
+### Trigger
+Borrower proposes a trade, owner views their own home page.    
+### Precondition  
+Owner/Borrower has a profile, is currently logged in, borrower has proposed a new trade to owner.  
+### Postcondition
+Owner view the proposed trade.  
+### Basic Flow  
+1. User views their home page
+2. App displays an icon on the "Offers" button indicating they have received a new offer  
+3. User selects the Offers button
+4. App displays the details of the offer, including the item the borrower wants and the item[s] they have offered 
+### Related Artifacts  
+US04.02.01  
+
+## Case:  Accept a Proposed Trade
+### Name
+AcceptAProposedTradeFromABorrower
+### Participating Actors
+Owner, Borrower
+### Goal
+Owner accepts the trade proposed by a borrower.  
+### Trigger
+Borrower proposes a trade, owner views the trade.    
+### Precondition  
+Owner/Borrower has a profile, is currently logged in, borrower has proposed a new trade to owner.  
+### Postcondition
+The proposed trade is accepted.  
+### Basic Flow  
+1. Owner views the trade proposed to them by the borrower  
+2. App displays details of the offer, along with accept and decline options  
+3. Owner accepts the trade  
+4. Dialog prompts user to confirm accepting the trade    
+5. User accepts dialog  
+6. App displays the trade as closed and accepted, emails details to both owner and borrower  
+### Related Artifacts  
+US04.03.01  
+
+## Case:  Decline a Proposed Trade
+### Name
+DeclineAProposedTradeFromABorrower
+### Participating Actors
+Owner, Borrower
+### Goal
+Owner declines the trade proposed by a borrower.  
+### Trigger
+Borrower proposes a trade, owner views the trade.    
+### Precondition  
+Owner/Borrower has a profile, is currently logged in, borrower has proposed a new trade to owner.  
+### Postcondition
+The proposed trade is declined.  
+### Basic Flow  
+1. Owner views the trade proposed to them by the borrower  
+2. App displays details of the offer, along with accept and decline options  
+3. Owner declines the trade  
+4. Dialog prompts user to confirm declining the trade  
+5. User accepts dialog  
+6. Dialog asks user if they want to propose a counter-offer  
+7. User responds to dialog  
+(7.1) If user rejects offering a counter offer, app displays offer as closed and rejected  
+(7.2) If user accepts proposing a counter-offer, app directs user to define the counter-trade  
+### Related Artifacts  
+US04.03.01, US04.04.01
