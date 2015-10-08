@@ -18,10 +18,10 @@ Dialog appears saying friend has been successfully added to be tracked.  Friend 
 3. Click "track friend".
 4. Dialog appears saying that the friend has successfully been tracked.
 5. Accept dialog saying friend has been successfully tracked.
-Exception:
-(2) That user name entered has a typo.
-(2.1) Dialog will display an error message, prompting owner to check for typo.
-(2.2) Owner is returned to re enter user name, or directed to screen to add a new friend.
+Exception:  
+(2) That user name entered has a typo.  
+(2.1) Dialog will display an error message, prompting owner to check for typo.  
+(2.2) Owner is returned to re enter user name, or directed to screen to add a new friend.  
 
 
 ## US02.02.01
@@ -44,11 +44,11 @@ Dialog appears saying friend has been successfully added.
 4. Dialog appears prompting owner to confirm to add the entered username as a friend.
 6. Owner selects "Confirm".
 7. Dialog appears notifying owner that friend has been added.
-Exception:
-(2) Username entered is not valid.
-(2.1) Dialog appears notifying owner that the entered username was not valid.
-(2.2) Owner is directed back to the Add Friend page.
-(6) Owner presses cancel
+Exception:  
+(2) Username entered is not valid.  
+(2.1) Dialog appears notifying owner that the entered username was not valid.  
+(2.2) Owner is directed back to the Add Friend page.  
+(6) Owner presses cancel  
 (6.1) Owner is directed to their Add Friend page, friend is not added.
 
 ## US02.03.01
@@ -65,18 +65,18 @@ Owner has a profile and is logged in.
 ### Postcondition
 Dialog appears saying friend has been successfully removed.  
 ### Basic Flow
-1. Owner goes to profile -> friends -> remove friend.
-2. Enter the user name of the friend that you would like to remove.
+1. Owner goes to profile -> friends -> remove friend.  
+2. Enter the user name of the friend that you would like to remove.  
 3. Owner presses "Remove Friend".
 4. Dialog appears prompting owner to confirm to remove the friend with the entered username.
 6. Owner selects "Confirm".
 7. Dialog appears notifying owner that friend has been removed.
-Exception:
-(2) Username entered is not valid.
-(2.1) Dialog appears notifying owner that the entered username was not valid.
-(2.2) Owner is directed back to the Remove Friend page.
-(6) Owner presses cancel
-(6.1) Owner is directed to their Remove Friend page, friend is not removed.
+Exception:  
+(2) Username entered is not valid.  
+(2.1) Dialog appears notifying owner that the entered username was not valid.  
+(2.2) Owner is directed back to the Remove Friend page.  
+(6) Owner presses cancel  
+(6.1) Owner is directed to their Remove Friend page, friend is not removed.  
 
 ## US02.04.01
 ### Name:
@@ -98,10 +98,10 @@ Owner has created a profile.
 4. System dialog asks the owner to confirm their information.  
 5. Owner confirms information.  
 6. System stores profile information.  
-Exception:  
-(2) Owner chooses to exit profile.  
+Exception:    
+(2) Owner chooses to exit profile.    
 (2.1) System does not get any information to save in profile.  
-(2.2) Owner is directed back to the main screen of the app.
+(2.2) Owner is directed back to the main screen of the app.  
 
 ## US02.04.01
 ### Name:
@@ -125,14 +125,14 @@ Owner has edited the information in their profile.
 5. Owner confirms information.  
 6. System stores profile information.  
 Exception:  
-(2) Owner chooses to exit profile.  
+(2) Owner chooses to exit profile.   
 (2.1) System does not get any new information to save in profile.  
 (2.2) System keeps the original profile information.  
 (2.3) Owner is returned to their profile (not in edit mode).  
 (4) Owner chooses to exit profile.  
 (4.1) System does not get any new information to save in profile.  
 (4.2) System keeps the original profile information.  
-(4.3) Owner is returned to their profile (not in edit mode).
+(4.3) Owner is returned to their profile (not in edit mode).  
 
 ## US02.05.01
 ### Name:
@@ -153,10 +153,10 @@ Owner/Borrower was able to successfully view the profile of someone who is a "fr
 3. Owner/borrower selects the username of the friend whose profile they want to view.  
 4. System navigates to the profile of the selected friend.  
 5. Owner/borrower is able to view the profile of the selected friend.  
-Exception:
+Exception:  
 (1) Owner/Borrower does not have any friends, therefore cannot view their profile.  
 (1.1) Dialog informs owner/borrower that they need to have friends in order to view a profile.  
 (1.2) Owner/borrower returned to their profile.  
 (4) The selected friend has not filled out their profile, therefore the owner/borrower cannot view their friends profile.  
-(4.1) The system directs the owner/borrower back to their own profile.
+(4.1) The system directs the owner/borrower back to their own profile.  
 
