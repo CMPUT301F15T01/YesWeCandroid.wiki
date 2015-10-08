@@ -1,0 +1,28 @@
+# October 7 Meeting
+## Members Absent
+None
+## Member Summary
+### Anju
+Done:  Read assignment, started on some use cases   
+Will do:  More use cases.  Editing her use cases   
+Blocking:  Lack of knowledge about what is expected   
+### Jenna
+Done: Learned what part 2 was, stated use cases, has questions   
+Will do:  Finish use cases.  Figure out part 3.    
+Blocking:  Limited time.  Has questions.    
+### Raghav
+Done:  Storyboard and UI stuff  
+Will do:  Finish storyboard and UI stuff (UI layout)  
+Blocking:  CMPUT379  
+### Dylan
+Done:  Read assignment.  Worked on glossary  
+Will do: Redo glossary, help finish project part 2  
+Blocking: Busy  
+### Kirsten
+Done:  Read assignment 2, worked on storyboard and UI description stuff  
+Will do:  finish storyboard and UI descriptions  
+Blocking:  Other assignments  
+### Andrea
+Done: Read assignment, stared use cases  
+Will do: Finish use cases, maybe write some junit tests  
+Blocking:  Busy (like everyone else)  
