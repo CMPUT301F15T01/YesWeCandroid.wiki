@@ -64,29 +64,26 @@ Exception:
 ### Related Artifacts
 US01.01.01, US01.05.01
 
-## Case: Edit Item
+## Case: Edit Description Item of Item Being Added
 ### Name:
-EditItemInInventory
+EditItemBeingAddedToInventory
 ### Participating Actors
 Owner
 ### Goal
-Edit the description an item in their inventory
+Edit the description an item before adding it to their inventory
 ### Trigger
-Owner has an item in their inventory whose description they want to edit
+Owner is adding an item to their inventory and wants to edit its details
 ### Precondition
-Owner has a profile and is logged in, owner has an item in their inventory
+Owner has a profile and is logged in, owner is adding an item to their inventory
 ### Postcondition
 Dialog appears saying details have been successfully changed.  Item's profile is updated on the app.
-### Basic Flow
-1. System prompts user to select an item to edit  
-2. User selects item from a list of all their items  
-3. System displays page with the items attributes that can be modified  
-4. User changes value[s] they want updated  
-5. User presses "Save Changes" button  
-6. System displays a dialog notifying user that changes have been updated successfully   
-Exceptions:   
-(1) Owner has no items in their inventory - same as use case RemoveItemFromInventory  
-(4) Owner enters invalid values - same as use case AddItemToInventory   
+### Basic Flow  
+1. System displays a page with the item's default attributes that can be modified  
+2. User changes value[s] they want modified  
+3. User chooses add item  
+4. System displays a dialog notifying user that the item has been added successfully   
+Exceptions:    
+(2) Owner enters invalid values - same as use case AddItemToInventory   
 
 ### Related Artifacts
 US01.01.01, US0.1.04.01
@@ -158,13 +155,13 @@ Item's share status is changed.  It's visibility to other users is modified acco
 ### Related Artifacts
 US01.03.01
 
-## Case: Modify Item Listed in Inventory
+## Case: Edit Item in Inventory
 ### Name:
-ModifyItemFromInventory
+EditItemFromInventory
 ### Participating Actors
 Owner
 ### Goal
-Modify an item in the inventory and its attributes
+Edit an item in the inventory and its attributes
 ### Trigger
 Owner wants modify an item they have added to their inventory
 ### Precondition
@@ -173,7 +170,7 @@ Owner has a profile and is logged in, there is an item in the user's inventory
 Item and its profile are updated on the app
 ### Basic Flow
 1. User selects an item from their inventory   
-2. App displays all information the owner has entered about the item, including it's current share status  
+2. App displays all information the owner has entered about the item  
 3. User selects Edit Item option  
 4. App displays item's information in an editable format  
 5. User changes any information about the item they want 
@@ -184,7 +181,7 @@ Exceptions:
 (1) Owner has no items in their inventory - same as use case RemoveItemFromInventory  
 (5) Owner enters invalid values - same as use case AddItemToInventory   
 ### Related Artifacts
-US01.04.01, US01.01.01
+US01.04.01
 
 ## Case: Batch Delete Items From Inventory
 ### Name:
@@ -238,4 +235,4 @@ Item's category is changed.  Filtering based on that category now includes the i
 8. The app returns to the static profile of the item, now showing its new category    
 
 ### Related Artifacts
-US01.06.01
+US01.06.01, US01.04.01
