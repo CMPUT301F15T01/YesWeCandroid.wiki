@@ -213,3 +213,29 @@ Exceptions:
    
 ### Related Artifacts
 US01.05.01
+
+## Case: Change Category of Item
+### Name:
+ChangeCategoryOfItemInInventory
+### Participating Actors
+Owner
+### Goal
+Change the category of an item
+### Trigger
+Owner wants change the category of an item to a more accurate one
+### Precondition
+Owner has a profile and is logged in, there is an item in the user's inventory
+### Postcondition
+Item's category is changed.  Filtering based on that category now includes the item in the results.
+### Basic Flow
+1. User selects an item from their inventory   
+2. App displays all information the owner has entered about the item, including it's current category  
+3. User selects Edit Item option  
+4. App displays item's information in an editable format  
+5. User changes the Category attribute to the desired value from a list of 10 possible categories and confirms the edits  
+6. A dialog appears notifying the user that item's details were successfully updated  
+7. The user dismisses the dialog  
+8. The app returns to the static profile of the item, now showing its new category    
+
+### Related Artifacts
+US01.06.01
