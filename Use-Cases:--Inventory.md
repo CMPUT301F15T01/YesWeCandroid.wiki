@@ -89,7 +89,7 @@ Exceptions:
 (4) Owner enters invalid values - same as use case AddItemToInventory   
 
 ### Related Artifacts
-US01.01.01
+US01.01.01, US0.1.04.01
 
 ## Case: View Inventory
 ### Name:
@@ -146,14 +146,70 @@ Owner has a profile and is logged in, there is an item in the user's inventory
 ### Postcondition
 Item's share status is changed.  It's visibility to other users is modified accordingly.
 ### Basic Flow
-1. User selects an item from their inventory  
-2. App displays all information the owner has entered about the item, including it's current share status
-3. User selects Edit Item option
-4. App displays item's information in an editable format
-5. User changes the Share attribute to the desired value and confirms the edits
-6. A dialog appears notifying the user that item's details were successfully updated
-7. The user dismisses the dialog
+1. User selects an item from their inventory   
+2. App displays all information the owner has entered about the item, including it's current share status  
+3. User selects Edit Item option  
+4. App displays item's information in an editable format  
+5. User changes the Share attribute to the desired value and confirms the edits  
+6. A dialog appears notifying the user that item's details were successfully updated  
+7. The user dismisses the dialog  
 8. The app returns to the static profile of the item, now showing its new share status    
 
 ### Related Artifacts
-US01.4.01
+US01.03.01
+
+## Case: Modify Item Listed in Inventory
+### Name:
+ModifyItemFromInventory
+### Participating Actors
+Owner
+### Goal
+Modify an item in the inventory and its attributes
+### Trigger
+Owner wants modify an item they have added to their inventory
+### Precondition
+Owner has a profile and is logged in, there is an item in the user's inventory
+### Postcondition
+Item and its profile are updated on the app
+### Basic Flow
+1. User selects an item from their inventory   
+2. App displays all information the owner has entered about the item, including it's current share status  
+3. User selects Edit Item option  
+4. App displays item's information in an editable format  
+5. User changes any information about the item they want 
+6. A dialog appears notifying the user that item's details were successfully updated  
+7. The user dismisses the dialog  
+8. The app returns to the static profile of the item, now showing its new information     
+Exceptions:   
+(1) Owner has no items in their inventory - same as use case RemoveItemFromInventory  
+(5) Owner enters invalid values - same as use case AddItemToInventory   
+### Related Artifacts
+US01.04.01, US01.01.01
+
+## Case: Batch Delete Items From Inventory
+### Name:
+BatchDeleteItemsInInventory
+### Participating Actors
+Owner
+### Goal
+Delete one or more items from the user's inventory
+### Trigger
+Owner wants to quickly remove some items from their inventory
+### Precondition
+Owner has a profile and is logged in, there is at least one item in the user's inventory
+### Postcondition
+Item[s] are removed from the user's inventory
+### Basic Flow
+1. User selects views their inventory and selects Delete   
+2. User selects the item[s] they want to delete and confirms selection  
+3. A dialog appears asking the user to confirm the deletion  
+4. The user accepts the dialog  
+5. A dialog appears notifying the user the deletion was successful
+6. The user dismisses the dialog
+7. The app displays the user's inventory, the removed items are no longer there     
+Exceptions:   
+(1) Owner has no items in their inventory - same as use case RemoveItemFromInventory  
+(2) If an item has a quantity greater than 1, all items that type are removed.  The user is not prompted to choose how many should be removed.  
+   
+### Related Artifacts
+US01.05.01
