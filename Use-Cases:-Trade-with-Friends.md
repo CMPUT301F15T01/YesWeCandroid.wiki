@@ -56,6 +56,7 @@ Dialog appears saying that trade has successfully been edited, and system notifi
 Exception:  
 (4) Owner/borrower chooses to cancel the editing.     
 (4.1) System returns owner/borrower back to their profile, does not save any edits made to the trade.   
+
 ### Related Artifacts
 US04.05.01
 
@@ -80,6 +81,7 @@ Dialog appears saying that trade has successfully been removed, and system notif
 Exception:  
 (2) Owner/borrower chooses to cancel the deletion, and keep the trade.      
 (4.1) System returns owner/borrower back to their profile, does not delete the trade.    
+
 ### Related Artifacts
 US04.06.01
 
@@ -106,6 +108,7 @@ Owner/borrower viewed the details of at least one trade.
 Exception:  
 (3) Owner/borrower does not have any current trades.       
 (3.1) System returns owner/borrower back to their profile.    
+
 ### Related Artifacts
 US04.08.01
 
@@ -132,6 +135,7 @@ Owner/borrower viewed the details of at least one past trade.
 Exception:  
 (3) Owner/borrower does not have any past trades.       
 (3.1) System returns owner/borrower back to their profile.    
+
 ### Related Artifacts
 US04.08.01
 
@@ -158,6 +162,7 @@ Owner view the proposed trade.
 2. App displays an icon on the "Offers" button indicating they have received a new offer  
 3. User selects the Offers button
 4. App displays the details of the offer, including the item the borrower wants and the item[s] they have offered 
+
 ### Related Artifacts  
 US04.02.01  
 
@@ -181,6 +186,7 @@ The proposed trade is accepted.
 4. Dialog prompts user to confirm accepting the trade    
 5. User accepts dialog  
 6. App displays the trade as closed and accepted, emails details to both owner and borrower  
+
 ### Related Artifacts  
 US04.03.01  
 
@@ -207,5 +213,6 @@ The proposed trade is declined.
 7. User responds to dialog  
 (7.1) If user rejects offering a counter offer, app displays offer as closed and rejected  
 (7.2) If user accepts proposing a counter-offer, app directs user to define the counter-trade  
+
 ### Related Artifacts  
 US04.03.01, US04.04.01
