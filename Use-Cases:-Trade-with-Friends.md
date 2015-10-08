@@ -58,3 +58,27 @@ Exception:
 ### Related Artifacts
 US04.05.01
 
+## Case: Delete a proposed trade
+### Name
+DeleteTrade
+### Participating Actors
+Owner, Borrower
+### Goal
+To delete a proposed trade.  
+### Trigger
+Borrower or owner decides they no longer want to trade with this friend for this item.    
+### Precondition  
+Owner/Borrower has a profile, is currently logged in, and is currently in a trade negotiation.  
+### Postcondition
+Dialog appears saying that trade has successfully been removed, and system notifies the involved parties.  
+### Basic Flow  
+1. Owner or borrower goes to trade/counter trade and chooses to remove the trade.    
+2. System requests that the owner/borrower confirms that they would like to remove this trade.      
+3. Owner/borrower confirms.     
+4. System deletes trade from current trades, and notifies the involved parties.      
+Exception:  
+(2) Owner/borrower chooses to cancel the deletion, and keep the trade.      
+(4.1) System returns owner/borrower back to their profile, does not delete the trade.    
+### Related Artifacts
+US04.06.01
+
