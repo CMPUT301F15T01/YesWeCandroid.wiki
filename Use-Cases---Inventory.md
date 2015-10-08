@@ -7,14 +7,14 @@ Owner
 ### Goal
 Add an item they own to their inventory on the app
 ### Trigger
-Owner presses options button -> Owner presses add item
+Owner wants to add an item they own to their inventory
 ### Precondition
-Owner has a profile and is logged in, owner has an item in their inventory
+Owner has a profile and is logged in, owner has an item to add to their inventory
 ### Postcondition
 Dialog appears saying item has been successfully added.  Item now has a profile on the app.
 ### Basic Flow
 1. Owner goes to Options->Add Item  
-2. Enter the item's details (name, quantity, brief description, quality rating)   
+2. Enter the item's details (name, quantity, brief description, quality rating, category, if it is to be shared)  
 3. Specify item's availability as either open or have them enter a start and end date   
 4. Optionally: upload a picture of the item  
 5. Click Add  
@@ -39,7 +39,7 @@ Owner
 ### Goal
 Remove an item from their inventory on the app
 ### Trigger
-Owner presses options button -> Owner presses remove item
+Owner has an item in their inventory they want to remove
 ### Precondition
 Owner has a profile and is logged in, owner owns item
 ### Postcondition
@@ -62,7 +62,7 @@ Exception:
 (6.1) Owner is directed to their inventory page.  The item is not removed.  
 
 ### Related Artifacts
-US01.01.01
+US01.01.01, US01.05.01
 
 ## Case: Edit Item
 ### Name:
@@ -72,7 +72,7 @@ Owner
 ### Goal
 Edit the description an item in their inventory
 ### Trigger
-Owner presses options button -> Owner presses edit description
+Owner has an item in their inventory whose description they want to edit
 ### Precondition
 Owner has a profile and is logged in, owner has an item in their inventory
 ### Postcondition
@@ -97,12 +97,37 @@ ViewMyInvenory
 ### Participating Actors
 Owner
 ### Goal
-View the items in their inventory inventory
+View the items in their inventory
 ### Trigger
-Owner clicks inventory button
+Owner wants to see the items they currently have in their inventory
 ### Precondition
 Owner has a profile and is logged in
 ### Postcondition
 App displays the items in the user's inventory
 ### Basic Flow
-1. User is on their home page and selects Inventory button OR user selects Options -> Inventory
+1. User selects Inventory  
+2. App displays all items in the user's inventory on the screen  
+3. If there are many items in the inventory, the user may have to scroll down the page to view them all  
+
+### Related Artifacts
+US01.01.02
+
+## Case: View Inventory
+### Name:
+ViewItemFromInvenory
+### Participating Actors
+Owner
+### Goal
+View the profile of an item in their inventory
+### Trigger
+Owner wants view an item in their inventory
+### Precondition
+Owner has a profile and is logged in, there is an item in the user's inventory
+### Postcondition
+App displays the profile of an item in the user's inventory
+### Basic Flow
+1. User selects an item from their inventory  
+2. App displays all information the owner has entered about the item, including any photos the owner has uploaded   
+
+### Related Artifacts
+US01.01.03
