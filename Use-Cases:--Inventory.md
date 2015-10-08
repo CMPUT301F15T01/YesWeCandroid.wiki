@@ -93,7 +93,7 @@ US01.01.01
 
 ## Case: View Inventory
 ### Name:
-ViewMyInvenory
+ViewMyInventory
 ### Participating Actors
 Owner
 ### Goal
@@ -110,11 +110,11 @@ App displays the items in the user's inventory
 3. If there are many items in the inventory, the user may have to scroll down the page to view them all  
 
 ### Related Artifacts
-US01.01.02
+US01.02.01
 
-## Case: View Inventory
+## Case: View Inventory Item
 ### Name:
-ViewItemFromInvenory
+ViewItemFromInventory
 ### Participating Actors
 Owner
 ### Goal
@@ -130,4 +130,30 @@ App displays the profile of an item in the user's inventory
 2. App displays all information the owner has entered about the item, including any photos the owner has uploaded   
 
 ### Related Artifacts
-US01.01.03
+US01.03.01
+
+## Case: Change Share Settings of Item
+### Name:
+ChangeShareSettingsOfItemInInventory
+### Participating Actors
+Owner
+### Goal
+Change the share settings of an item
+### Trigger
+Owner wants change the share settings of an item from public to private (or vice versa)
+### Precondition
+Owner has a profile and is logged in, there is an item in the user's inventory
+### Postcondition
+Item's share status is changed.  It's visibility to other users is modified accordingly.
+### Basic Flow
+1. User selects an item from their inventory  
+2. App displays all information the owner has entered about the item, including it's current share status
+3. User selects Edit Item option
+4. App displays item's information in an editable format
+5. User changes the Share attribute to the desired value and confirms the edits
+6. A dialog appears notifying the user that item's details were successfully updated
+7. The user dismisses the dialog
+8. The app returns to the static profile of the item, now showing its new share status    
+
+### Related Artifacts
+US01.4.01
