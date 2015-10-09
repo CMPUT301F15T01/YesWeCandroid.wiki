@@ -19,8 +19,12 @@ The borrower has a profile, is logged in, and has one or more friend.
 The borrower was able to search through their friends' inventories.
 
 ###### Basic Flow
+1. Borrower navigates to Browse -> Friends
+2. Borrower is shown screen of all items in friends' inventories
 
 ###### Exceptions
+(2) No friends have any items in their inventory that are viewable by the borrower
+(2.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
 US03.01.01
@@ -48,8 +52,16 @@ The borrower has a profile, is logged in, and has one or more friend.
 The borrower was able to browse through all and only the items that were from their selected category and in their friends' inventories.
 
 ###### Basic Flow
+1. Borrower navigates to Browse -> Friends
+2. Borrower is shown screen of all items in friends' inventories
+3. Borrower selects category from menu
+4. Borrower is shown screen of all items in friends' inventories that are in the specified category
 
 ###### Exceptions
+(2) No friends have any items in their inventory that are viewable by the borrower
+(2.1) Message is show to inform the user that no items matched their criteria
+(4) No friends have any items in their inventory that are in the specified category and are viewable by the borrower
+(4.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
 US03.01.02
@@ -77,8 +89,16 @@ The borrower has a profile, is logged in, and has one or more friend.
 The borrower was able to browse through all and only the items that matching their query and in their friends' inventories.
 
 ###### Basic Flow
+1. Borrower navigates to Browse -> Friends
+2. Borrower is shown screen of all items in friends' inventories
+3. Borrower enters textual query into search bar
+4. Borrower is shown screen of all items in friends' inventories that match any part of the textual query
 
 ###### Exceptions
+(2) No friends have any items in their inventory that are viewable by the borrower
+(2.1) Message is show to inform the user that no items matched their criteria
+(4) No friends have any items in their inventory that match any part of the textual query and are viewable by the borrower
+(4.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
 US03.01.03
