@@ -18,7 +18,7 @@ To act in opposition to. [Merriam-Webster](http://www.merriam-webster.com/dictio
 To remove (something, such as words, pictures, or computer files) from a document, recording, computer, etc. [Merriam-Webster](http://www.merriam-webster.com/dictionary/delete)
 
 #### Friend
-A person who you like and enjoy being with. [Merriam-Webster](http://www.merriam-webster.com/dictionary/friend)
+A contact on a social network. [Oxford English Dictionary](http://www.oed.com/view/Entry/74646?rskey=FIXs2g&result=1&isAdvanced=false#eid)
 
 #### Inventory
 A complete list of the things that are in a place. [Merriam-Webster](http://www.merriam-webster.com/dictionary/inventory)
