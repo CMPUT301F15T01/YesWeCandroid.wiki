@@ -12,20 +12,33 @@
   </tr>
   <tr>
     <td>Andrea</td>
+    <td>Start UML plan of app with group</td>
   </tr>
   <tr>
     <td>Anju</td>
+    <td>Start UML plan of app with group</td>
+
   </tr>
   <tr>
     <td>Dylan</td>
+    <td>Start UML plan of app with group</td>
+
   </tr>
   <tr>
     <td>Jenna</td>
+    <td>Start UML plan of app with group</td>
+
   </tr>
   <tr>
     <td>Kirsten</td>
+    <td>Start UML plan of app with group</td>
+
+    <td></td>
   </tr>
   <tr>
     <td>Raghav</td>
+    <td>Start UML plan of app with group</td>
+
   </tr>
 </table>
+
