@@ -82,6 +82,23 @@ App displays the items in the user's inventory
 2. App displays all items in the user's inventory on the screen  
 3. If there are many items in the inventory, the user may have to scroll down the page to view them all  
 
+## Case: View Inventory
+### Name:
+ViewMyInventory
+### Participating Actors
+Owner
+### Goal
+View details about the owner's inventory
+### Trigger
+Owner wants to view details about their inventory as a whole
+### Precondition
+Owner has a profile and is logged in
+### Postcondition
+App displays details about the owner's inventory
+### Basic Flow
+1. User selects Inventory then selects Details  
+2. App displays a screen with details about the inventory as a whole (such as number of items, number of items in trades, numbers of public and private items, etc.) 
+
 ### Related Artifacts
 US01.02.01
 
