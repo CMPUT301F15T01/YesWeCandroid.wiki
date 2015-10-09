@@ -82,3 +82,5 @@
 Our goal is to get the offline behaviour working for Part 4, and the networking behaviour for Part 5.  
 
 Integration includes ensuring all parts of the app are connected and function together, and making layouts uniform.
+
+Catch up time will be completing any remaining functionality, integration and testing.
