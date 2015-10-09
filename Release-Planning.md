@@ -57,10 +57,10 @@
   <tr>
     <td nowrap="nowrap">Kirsten</td>
     <td nowrap="nowrap">UML plan of app with group</td>
-    <td nowrap="nowrap">Sign in, sign up page (without authentication) (did not see a direct US, but related to US02.04.01, US10.02.01))</td>
+    <td>Sign in, sign up page (without authentication) (did not see a direct US, but related to US02.04.01, US10.02.01))</td>
     <td nowrap="nowrap">Trading funcitonality (emails, accepting offers) (US04.02.01, US04.03.01, US04.07.01)</td>
     <td nowrap="nowrap">Integration</td>
-    <td nowrap="nowrap">Integration with users and databases (authenticating)</td>
+    <td nowrap="nowrap">Integration with users and databases (authenticating) (US10.02.01)</td>
     <td nowrap="nowrap">Integration with users and databases (authenticating)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
@@ -71,8 +71,8 @@
     <td>Offline propose trading functionality (with dummy "friends" profiles) (US04.01.01, US04.05.01, US04.06.01)</td>
     <td nowrap="nowrap">Offline respond to trades functionality (US04.02.01, US04.03.01, US04.04.01, US04.07.01)</td>
     <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Integration of database and trading (US04.09.01, US04.08.01)</td>
     <td nowrap="nowrap">Integration of database and trading (US09.02.01)</td>
-    <td nowrap="nowrap">Integration of database and trading</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
