@@ -35,11 +35,11 @@
   <tr>
     <td nowrap="nowrap">Dylan</td>
     <td nowrap="nowrap">UML plan of app with group</td>
-    <td nowrap="nowrap">Make user profile</td>
-    <td nowrap="nowrap">Pictures functionality</td>
+    <td nowrap="nowrap">Make user profile (US10.02.01)</td>
+    <td nowrap="nowrap">Pictures functionality (US09.01.01, US09.02.01, US09.03.01, US10.01.01)</td>
     <td nowrap="nowrap">Integration</td>
-    <td nowrap="nowrap">Database structure and implemenation</td>
-    <td nowrap="nowrap">Database structure and implemenation</td>
+    <td nowrap="nowrap">Database structure and implementation</td>
+    <td nowrap="nowrap">Database structure and implementation</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
