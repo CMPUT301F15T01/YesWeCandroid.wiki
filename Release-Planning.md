@@ -16,9 +16,9 @@
     <td>Make inventory items functionality</td>
     <td>Make Inventory "container"</td>
     <td>Integration</td>
+    <td>Integration of database and items/inventory</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Integration</td>
     <td></td>
   </tr>
   <tr>
@@ -27,9 +27,9 @@
     <td>Searching items functionality</td>
     <td>Browsing items and search results (good UI)</td>
     <td>Integration</td>
+    <td>Integration of search and database</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Integration</td>
     <td></td>
   </tr>
   <tr>
@@ -38,9 +38,9 @@
     <td>Make user profile</td>
     <td>Pictures functionality</td>
     <td>Integration</td>
+    <td>Database structure and implemenation</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Integration</td>
     <td></td>
   </tr>
   <tr>
@@ -49,21 +49,20 @@
     <td>Make friends (dummy, offline "friends")</td>
     <td>Friends UI/Searching friends</td>
     <td>Integration</td>
+    <td>Integration of database and friends</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Integration</td>
     <td></td>
   </tr>
   <tr>
     <td>Kirsten</td>
     <td>UML plan of app with group</td>
     <td>Sign in, sign up page (without authentication)</td>
+    <td>Trading funcitonality (emails, accepting offers)</td>
+    <td>Integration</td>
+    <td>Integration with users and databases (authenticating)</td>
     <td></td>
     <td>Integration</td>
-    <td>Adding authentication to sign in/sign up pages</td>
-    <td></td>
-    <td></td>
-    <td></td>
     <td></td>
   </tr>
   <tr>
@@ -72,9 +71,9 @@
     <td>Trading UI</td>
     <td>Offline trading functionality (with dummy "friends" profiles)</td>
     <td>Integration</td>
+    <td>Integration of database and trading</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Integration</td>
     <td></td>
   </tr>
 </table>
