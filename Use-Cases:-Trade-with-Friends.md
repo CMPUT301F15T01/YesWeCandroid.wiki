@@ -318,4 +318,4 @@ Email notification of accepted trade is sent to both borrower and owner.
 6. System sends email with the trade information and details about how to continue with trade to both borrower and owner
 
 ### Related Artifacts  
-US04.07.01, US04.03.01
+US04.07.01, US04.03.01, Test case "testAcceptTrade" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java) 
