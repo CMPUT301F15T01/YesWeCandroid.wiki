@@ -18,9 +18,13 @@ User’s updated profile is saved to the system.
 1. User makes necessary changes to their profile (how much should this be expanded?) 
 1. User selects option to save
 1. Application displays message ‘Save Success!’ or something of that sort. ...
+
 ####Exceptions:
+
 ####Qualities: 
+
 ####Constraints:  
 The user is unable to change their email (we talked about this on slack) 
+
 ####Related Artifacts: 
 US10.02.01
