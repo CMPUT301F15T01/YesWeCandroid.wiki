@@ -28,7 +28,7 @@ The borrower was able to search through their friends' inventories.
 (2.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
-US03.01.01
+US03.01.01, [Test case "testSearchInventoriesOfFriends"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/BrowseSearchInventoriesOfFriendsTest.java)
 
 ***
 
@@ -68,7 +68,7 @@ The borrower was able to browse through all and only the items that were from th
 (4.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
-US03.01.02
+US03.01.02, [Test case "testSearchInventoriesOfFriendsByCategory"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/BrowseSearchInventoriesOfFriendsTest.java)
 
 ***
 
@@ -108,7 +108,7 @@ The borrower was able to browse through all and only the items that matching the
 (4.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
-US03.01.03
+US03.01.03, [Test case "testSearchInventoriesOfFriendsByTextualQuery"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/BrowseSearchInventoriesOfFriendsTest.java)
 
 ***
 
@@ -152,4 +152,4 @@ All friends of the owner can search for and browse publicly shared items in the 
 (6.3) App returns to displaying static information in a non editable format
 
 ###### Related Artifacts
-US03.02.01
+US03.02.01, [Test case "testSharedItemsAreSearchableByFriends"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/BrowseSearchInventoriesOfFriendsTest.java)
