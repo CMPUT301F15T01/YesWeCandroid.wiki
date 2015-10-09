@@ -23,7 +23,7 @@ Exception:
 (2.2) Owner is returned to re enter user name, or directed to screen to add a new friend.  
 
 ### Related Artifacts:  
-US02.01.01
+US02.01.01, test case "
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ### Name:
