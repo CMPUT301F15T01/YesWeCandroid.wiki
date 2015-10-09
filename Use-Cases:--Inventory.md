@@ -230,13 +230,13 @@ Dialog appears saying item has been successfully added.  Item now has a profile 
 1. From their home page, owner uses link to their inventory 
 2. On inventory screen there is an option to add a new item
 3. Owner selects add item
-4. Application shows screen prompting user to add required information for item.  Each detail has its own input field.
-(4.1) Name and brief description must be input as text  
-(4.2) Quantity has a default value of 1, which can be changed
-(4.3) Category and quality rating are selected from drop-down lists
-(4.4) Shared is a yes/no value, with its default being yes (shared)
-(4.5) Availability's default is open, which can be changed to a date range
-5. User fills in fields and changes any default values to match the item   
+4. Application shows screen prompting user to add required information for item.  Each detail has its own input field.  
+(4.1) Name and brief description must be input as text   
+(4.2) Quantity has a default value of 1, which can be changed   
+(4.3) Category and quality rating are selected from drop-down lists  
+(4.4) Shared is a yes/no value, with its default being yes (shared)  
+(4.5) Availability's default is open, which can be changed to a date range  
+5. User fills in fields and changes any default values to match the item    
 6. Optionally: upload a picture of the item  
 7. User confirms details 
 8. Dialog appears saying that item has been successfully added  
