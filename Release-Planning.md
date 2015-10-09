@@ -24,7 +24,7 @@
   <tr>
     <td>Dylan</td>
     <td>UML plan of app with group</td>
-    <td>Configuration</td>
+    <td>Make user profile</td>
   </tr>
   <tr>
     <td>Jenna</td>
