@@ -1,5 +1,6 @@
 <table> 
   <tr>
+    <td> </td>
     <td>Oct 11 - 17</td>
     <td>Oct 18 - 24</td>
     <td>Oct 25 - 31 (PP 3)</td>
