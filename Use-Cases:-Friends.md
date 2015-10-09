@@ -1,5 +1,4 @@
 # Friends
-## US02.01.01
 ### Name
 TrackFriends
 ### Participating Actors
@@ -22,9 +21,10 @@ Exception:
 (2) That user name entered has a typo.  
 (2.1) Dialog will display an error message, prompting owner to check for typo.  
 (2.2) Owner is returned to re enter user name, or directed to screen to add a new friend.  
+### Related Artifacts:  
+US02.01.01
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
-
-## US02.02.01
 ### Name:
 AddFriend
 ### Participating Actors
@@ -51,7 +51,10 @@ Exception:
 (6) Owner presses cancel  
 (6.1) Owner is directed to their Add Friend page, friend is not added.
 
-## US02.03.01
+### Related Artifacts:  
+US02.02.01
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+
 ### Name:
 RemoveFriend
 ### Participating Actors
@@ -78,7 +81,10 @@ Exception:
 (6) Owner presses cancel  
 (6.1) Owner is directed to their Remove Friend page, friend is not removed.  
 
-## US02.04.01
+### Related Artifacts:  
+US02.03.01
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+
 ### Name:
 MakeProfile
 ### Participating Actors
@@ -103,7 +109,10 @@ Exception:
 (2.1) System does not get any information to save in profile.  
 (2.2) Owner is directed back to the main screen of the app.  
 
-## US02.04.01
+### Related Artifacts:  
+US02.03.01
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+
 ### Name:
 EditProfile
 ### Participating Actors
@@ -134,7 +143,10 @@ Exception:
 (4.2) System keeps the original profile information.  
 (4.3) Owner is returned to their profile (not in edit mode).  
 
-## US02.05.01
+### Related Artifacts:  
+US02.04.01
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+
 ### Name:
 ViewFriendsProfile
 ### Participating Actors
@@ -160,3 +172,6 @@ Exception:
 (4) The selected friend has not filled out their profile, therefore the owner/borrower cannot view their friends profile.  
 (4.1) The system directs the owner/borrower back to their own profile.  
 
+### Related Artifacts:  
+US02.05.01
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
