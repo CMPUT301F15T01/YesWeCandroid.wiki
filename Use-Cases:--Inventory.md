@@ -29,7 +29,7 @@ Exception:
 (3.2) Owner is returned to add item screen to re-enter dates or change availability to open.   
 
 ### Related Artifacts
-US01.01.01
+US01.01.01, Test case "testAddItem" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ## Case: Remove Item
 ### Name
@@ -62,7 +62,7 @@ Exception:
 (6.1) Owner is directed to their inventory page.  The item is not removed.  
 
 ### Related Artifacts
-US01.01.01, US01.05.01
+US01.01.01, US01.05.01, Test case "testRemoveItem" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ## Case: View Inventory
 ### Name:
@@ -82,9 +82,12 @@ App displays the items in the user's inventory
 2. App displays all items in the user's inventory on the screen  
 3. If there are many items in the inventory, the user may have to scroll down the page to view them all  
 
-## Case: View Inventory
+### Related Artifacts
+US01.012.01, Test case "testHasInventory" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
+
+## Case: View Inventory Details
 ### Name:
-ViewMyInventory
+ViewMyInventoryDetails
 ### Participating Actors
 Owner
 ### Goal
@@ -97,10 +100,10 @@ Owner has a profile and is logged in
 App displays details about the owner's inventory
 ### Basic Flow
 1. User selects Inventory then selects Details  
-2. App displays a screen with details about the inventory as a whole (such as number of items, number of items in trades, numbers of public and private items, etc.) 
+2. App displays a screen with details about the inventory as a whole (such as number of items) 
 
 ### Related Artifacts
-US01.02.01
+US01.02.01, Test cases "testNumberOfItemsInInventory", "testIsInventoryEmpty" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ## Case: View Inventory Item
 ### Name:
@@ -120,7 +123,7 @@ App displays the profile of an item in the user's inventory
 2. App displays all information the owner has entered about the item, including any photos the owner has uploaded   
 
 ### Related Artifacts
-US01.03.01
+US01.03.01, Test case "testHasItem"(https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ## Case: Change Share Settings of Item
 ### Name:
@@ -146,7 +149,7 @@ Item's share status is changed.  It's visibility to other users is modified acco
 8. The app returns to the static profile of the item, now showing its new share status    
 
 ### Related Artifacts
-US01.03.01
+US01.03.01, Test case "testShareSettings"(https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ## Case: Edit Item in Inventory
 ### Name:
@@ -175,7 +178,7 @@ Exceptions:
 (5) Owner enters invalid values - same as use case AddItemToInventory  
  
 ### Related Artifacts
-US01.04.01, US01.01.01
+US01.04.01, US01.01.01, Test case "testShareSettings", "testChangeItemName", "testChangeItemQuantity", "testChangeItemquality", "testChangeItemDescription", "testChangeItemCategory"(https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ## Case: Batch Delete Items From Inventory
 ### Name:
@@ -203,7 +206,7 @@ Exceptions:
 (2) If an item has a quantity greater than 1, all items that type are removed.  The user is not prompted to choose how many should be removed.  
    
 ### Related Artifacts
-US01.05.01
+US01.05.01, Test case "testBatchItemRemoval"(https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ## Case: Change Category of Item
 ### Name:
@@ -229,7 +232,7 @@ Item's category is changed.  Filtering based on that category now includes the i
 8. The app returns to the static profile of the item, now showing its new category    
 
 ### Related Artifacts
-US01.06.01, US01.04.01
+US01.06.01, US01.04.01, Test case "testChangeItemCategory"(https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ## Case: Quickly Add Item
 ### Name
@@ -265,4 +268,4 @@ Exception:
 (5.2) Owner is returned to add item screen to fill out required fields.     
 
 ### Related Artifacts
-US01.07.01, US01.01.01
+US01.07.01, US01.01.01, Test case "testAddItem" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
