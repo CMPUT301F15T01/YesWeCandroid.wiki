@@ -4,19 +4,23 @@
 SearchInventoriesOfFriends
 
 ###### Participating Actors
-User, Friend
+Borrower, Friend
 
 ###### Goal
 To search through the inventories of friends.
 
 ###### Trigger
-The user wishes to search through the items in their friends' inventories.
+The borrower wishes to search through the items in their friends' inventories.
 
 ###### Precondition
-The user has a profile, is logged in, and has one or more friend.
+The borrower has a profile, is logged in, and has one or more friend.
 
 ###### Postcondition
-The user was able to search through their friends' inventories.
+The borrower was able to search through their friends' inventories.
+
+###### Basic Flow
+
+###### Exceptions
 
 ###### Related Artifacts
 US03.01.01
@@ -29,19 +33,23 @@ US03.01.01
 SearchInventoriesOfFriendsByCategory
 
 ###### Participating Actors
-User, Friend
+Borrower, Friend
 
 ###### Goal
 To search through items of a specific category in the inventories of friends.
 
 ###### Trigger
-The user wishes to search through the items from a specific category that are in their friend's inventories.
+The borrower wishes to search through the items from a specific category that are in their friend's inventories.
 
 ###### Precondition
-The user has a profile, is logged in, and has one or more friend.
+The borrower has a profile, is logged in, and has one or more friend.
 
 ###### Postcondition
-The user was able to browse through all and only the items that were from their selected category and in their friends' inventories.
+The borrower was able to browse through all and only the items that were from their selected category and in their friends' inventories.
+
+###### Basic Flow
+
+###### Exceptions
 
 ###### Related Artifacts
 US03.01.02
@@ -54,19 +62,23 @@ US03.01.02
 SearchInventoriesOfFriendsByTextualQuery
 
 ###### Participating Actors
-User, Friend
+Borrower, Friend
 
 ###### Goal
 To search through the inventories of friends using a textual query.
 
 ###### Trigger
-The user wishes to search through the items in their friends inventories using a textual query.
+The borrower wishes to search through the items in their friends inventories using a textual query.
 
 ###### Precondition
-The user has a profile, is logged in, and has one or more friend.
+The borrower has a profile, is logged in, and has one or more friend.
 
 ###### Postcondition
-The user was able to browse through all and only the items that matching their query and in their friends' inventories.
+The borrower was able to browse through all and only the items that matching their query and in their friends' inventories.
+
+###### Basic Flow
+
+###### Exceptions
 
 ###### Related Artifacts
 US03.01.03
@@ -79,7 +91,19 @@ US03.01.03
 SharedItemsAreSearchableByFriends
 
 ###### Participating Actors
-User, Friend
+Owner, Friend
+
+###### Goal
+
+###### Trigger
+
+###### Precondition
+
+###### Postcondition
+
+###### Basic Flow
+
+###### Exceptions
 
 ###### Related Artifacts
 US03.02.01
