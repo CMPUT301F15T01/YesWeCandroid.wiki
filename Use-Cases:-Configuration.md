@@ -24,7 +24,7 @@ User’s updated profile is saved to the system.
 ####Qualities: 
 
 ####Constraints:  
-The user is unable to change their email (we talked about this on slack) 
+The user is unable to change their email 
 
 ####Related Artifacts: 
 US10.01.01
