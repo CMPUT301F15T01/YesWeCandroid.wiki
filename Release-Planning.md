@@ -29,7 +29,7 @@
   <tr>
     <td>Jenna</td>
     <td>UML plan of app with group</td>
-
+    <td>Make friends (dummy, offline "friends")</td>
   </tr>
   <tr>
     <td>Kirsten</td>
