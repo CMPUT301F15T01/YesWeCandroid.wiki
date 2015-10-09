@@ -13,11 +13,11 @@
   <tr>
     <td>Andrea</td>
     <td>UML plan of app with group</td>
-    <td>Make inventory items functionality</td>
-    <td>Make Inventory "container"</td>
+    <td>Make inventory items functionality (US01.03.01, US01.04.01, US01.05.01, US01.06.01)</td>
+    <td>Make Inventory "container" (US01.01.01, US01.02.01, US01.07.01)</td>
     <td>Integration</td>
     <td>Integration of database and items/inventory</td>
-    <td>Integration of database and items/inventory</td>
+    <td>Integration of database and items/inventory (US03.01.01, US03.02.01, US01.03.01)</td>
     <td>Integration</td>
     <td>Catch Up Time!</td>
   </tr>
