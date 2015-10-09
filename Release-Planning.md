@@ -19,13 +19,14 @@
   <tr>
     <td>Anju</td>
     <td>UML plan of app with group</td>
-
+    <td>Searching items functionality</td>
+    <td>Browsing items and search results (good UI)</td>
   </tr>
   <tr>
     <td>Dylan</td>
     <td>UML plan of app with group</td>
     <td>Make user profile</td>
-    <td></td>
+    <td>Pictures functionality</td>
   </tr>
   <tr>
     <td>Jenna</td>
@@ -40,7 +41,7 @@
   <tr>
     <td>Raghav</td>
     <td>UML plan of app with group</td>
-
+    <td>Trading UI</td>
+    <td>Offline trading functionality (with dummy "friends" profiles)</td>
   </tr>
 </table>
-
