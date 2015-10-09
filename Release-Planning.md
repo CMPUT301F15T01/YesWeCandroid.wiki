@@ -57,7 +57,7 @@
   <tr>
     <td>Kirsten</td>
     <td>UML plan of app with group</td>
-    <td>Sign in, sign up page (without authentication) (did not see a direct US, but depending on our implementation, this would be linked with work done on the profile, and indirectly the profile US)</td>
+    <td>Sign in, sign up page (without authentication) (did not see a direct US, but related to US02.04.01, US10.02.01))</td>
     <td>Trading funcitonality (emails, accepting offers) (US04.02.01, US04.03.01, US04.07.01)</td>
     <td>Integration</td>
     <td>Integration with users and databases (authenticating)</td>
