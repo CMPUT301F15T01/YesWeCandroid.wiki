@@ -65,6 +65,9 @@ To give someone the opportunity to accept or take. [Merriam-Webster](http://www.
 #### Transaction
 The carrying on or completion of an action or course of action. [Oxford English Dictionary](http://www.oed.com/view/Entry/204582?redirectedFrom=Transaction#eid)
 
+#### User
+A person or organization who makes use of a computer or system. [Oxford English Dictionary](http://www.oed.com/view/Entry/220650?rskey=uo0OGt&result=1&isAdvanced=false#eid)
+
 #### User Profile
 The unique configurations, preferences, settings, etc., set up for or by a computer user, esp. as stored on a server and accessible via various network computers. [Oxford English Dictionary](http://www.oed.com/view/Entry/220650?redirectedFrom=User+Profile#eid204864669)
 
