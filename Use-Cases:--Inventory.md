@@ -64,30 +64,6 @@ Exception:
 ### Related Artifacts
 US01.01.01, US01.05.01
 
-## Case: Edit Description Item of Item Being Added
-### Name:
-EditItemBeingAddedToInventory
-### Participating Actors
-Owner
-### Goal
-Edit the description an item before adding it to their inventory
-### Trigger
-Owner is adding an item to their inventory and wants to edit its details
-### Precondition
-Owner has a profile and is logged in, owner is adding an item to their inventory
-### Postcondition
-Dialog appears saying details have been successfully changed.  Item's profile is updated on the app.
-### Basic Flow  
-1. System displays a page with the item's default attributes that can be modified  
-2. User changes value[s] they want modified  
-3. User chooses add item  
-4. System displays a dialog notifying user that the item has been added successfully   
-Exceptions:    
-(2) Owner enters invalid values - same as use case AddItemToInventory   
-
-### Related Artifacts
-US01.01.01, US0.1.04.01
-
 ## Case: View Inventory
 ### Name:
 ViewMyInventory
@@ -181,7 +157,7 @@ Exceptions:
 (1) Owner has no items in their inventory - same as use case RemoveItemFromInventory  
 (5) Owner enters invalid values - same as use case AddItemToInventory   
 ### Related Artifacts
-US01.04.01
+US01.04.01, US01.01.01
 
 ## Case: Batch Delete Items From Inventory
 ### Name:
