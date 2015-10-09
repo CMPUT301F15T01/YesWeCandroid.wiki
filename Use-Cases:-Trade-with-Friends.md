@@ -30,7 +30,8 @@ Exception:
 (4.3) Owner enters back into the basic flow. 
    
 ### Related Artifacts
-US04.01.01
+US04.01.01, Test Case "testProposedTrade"  
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java  
 
 ## Case: Edit a proposed trade
 ### Name
@@ -58,7 +59,8 @@ Exception:
 (4.1) System returns owner/borrower back to their profile, does not save any edits made to the trade.   
 
 ### Related Artifacts
-US04.05.01
+US04.05.01, test case "testEditTrade"  
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java  
 
 ## Case: Delete a proposed trade
 ### Name
@@ -83,7 +85,8 @@ Exception:
 (4.1) System returns owner/borrower back to their profile, does not delete the trade.    
 
 ### Related Artifacts
-US04.06.01
+US04.06.01,  test case "testDeleteTrade"  
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java  
 
 ## Case: Owner/Borrower can browse all current trades involving them.
 ### Name
@@ -110,7 +113,8 @@ Exception:
 (3.1) System returns owner/borrower back to their profile.    
 
 ### Related Artifacts
-US04.08.01
+US04.08.01, test case "testCurrentTrades"
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java  
 
 ## Case: Owner/Borrower can browse all past trades involving them.
 ### Name
@@ -137,7 +141,8 @@ Exception:
 (3.1) System returns owner/borrower back to their profile.    
 
 ### Related Artifacts
-US04.08.01
+US04.08.01, test case "testPastTrades"
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java  
 
 ## Case: Owner/Borrower can browse all current trades involving them as either the borrower or owner.
 ### Name
@@ -164,7 +169,8 @@ Exception:
 (3.1) System returns owner/borrower back to their profile.    
 
 ### Related Artifacts
-US04.09.01
+US04.09.01, test case "testCurrentTrades"
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java  
 
 ## Case: Owner/Borrower can browse all past trades involving them as the borrower or owner.
 ### Name
@@ -191,7 +197,8 @@ Exception:
 (3.1) System returns owner/borrower back to their profile.    
 
 ### Related Artifacts
-US04.09.01
+US04.09.01, test case "testPastTrades"  
+https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java  
 
 
 ## Case:  Be Notified of a Proposed Trade
