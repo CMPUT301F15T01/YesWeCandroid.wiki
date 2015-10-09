@@ -17,7 +17,7 @@ Owner is able to save new Item profile locally, and data is integrated once thei
 1. App displays dialog: ‘No connection, data will be displayed publically when back online’
 1. Owner confirms/accepts seeing this dialog. 
 1. ...time passes… 
-1. App pushes the stored data online, seamlessly 
+1. App pushes the stored data online, seamlessly, when connection is found
 
 ####Exceptions:
 
@@ -28,6 +28,7 @@ The user is unable to change their email (we talked about this on slack)
 
 ####Related Artifacts: 
 US09.01.01
+Test Case: OfflineBehaviourTests.testAddInventoryOffline()
        
 ***
 ####Name:  
@@ -46,8 +47,11 @@ Owner is able to save new Item profile locally, and data is integrated once thei
 1. Owner selects option to add new item .
 1. App displays form page to add new item (same as offline ?)
 1. Owner fills the form and selects button to save
-1. App displays dialog: ‘No connection, data will be displayed publically when back online’
+1. App notifies Owner: ‘No connection, offer will be sent to owner when connection returns’
 1. Owner confirms/accepts seeing this dialog. 
+1. ...time passes… 
+1. App pushes the stored data online, seamlessly, when connection is found
+
 
 ####Exceptions:
 
@@ -56,7 +60,8 @@ Owner is able to save new Item profile locally, and data is integrated once thei
 ####Constraints:  
 
 ####Related Artifacts: 
-
+US09.02.01
+Test Case: OfflineBehaviourTests.testAddTradeOffline()
 ***
 ####Name:  
 ViewPreviouslyViewedInventories 
@@ -71,12 +76,13 @@ Borrower has previously browsed this inventory before and the inventory belongs 
 ####PostCondition: 
 Borrower is browsing their previously viewed inventory
 ####Basic Flow:
-Borrower selects tab for previously viewed inventories (and/or saved inventories)  
-App opens them up
-Borrower browses
-Alternate Flow: 
-User browses an inventory and selects it to be saved
-App saves the inventory to user’s personal inventory collection and nottifies user: ‘Inventory has been saved’
+1. Borrower selects tab for previously viewed inventories (and/or saved inventories)  
+1. App opens them up
+1. Borrower browses
+
+####Alternate Flow: 
+1. User browses an inventory and selects it to be saved
+1. App saves the inventory to user’s personal inventory collection and nottifies user: ‘Inventory has been saved’
 
 ####Exceptions:
 
@@ -84,3 +90,5 @@ App saves the inventory to user’s personal inventory collection and nottifies 
 
 ####Constraints:  
 Related Artifacts: 
+US09.03.01
+Test Case: OfflineBehaviourTests.testViewPreviouslyViewedInventories()
