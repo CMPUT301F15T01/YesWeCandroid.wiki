@@ -24,6 +24,7 @@ The borrower was able to search through their friends' inventories.
 
 ###### Exceptions
 (2) No friends have any items in their inventory that are viewable by the borrower
+
 (2.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
@@ -59,8 +60,11 @@ The borrower was able to browse through all and only the items that were from th
 
 ###### Exceptions
 (2) No friends have any items in their inventory that are viewable by the borrower
+
 (2.1) Message is show to inform the user that no items matched their criteria
+
 (4) No friends have any items in their inventory that are in the specified category and are viewable by the borrower
+
 (4.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
@@ -96,8 +100,11 @@ The borrower was able to browse through all and only the items that matching the
 
 ###### Exceptions
 (2) No friends have any items in their inventory that are viewable by the borrower
+
 (2.1) Message is show to inform the user that no items matched their criteria
+
 (4) No friends have any items in their inventory that match any part of the textual query and are viewable by the borrower
+
 (4.1) Message is show to inform the user that no items matched their criteria
 
 ###### Related Artifacts
@@ -114,16 +121,35 @@ SharedItemsAreSearchableByFriends
 Owner, Friend
 
 ###### Goal
+To let all friends of an owner search through all publicly shared items in the owner's inventory.
 
 ###### Trigger
+An owner wishes to allow friends to search through their inventory.
 
 ###### Precondition
+The borrower has a profile, is logged in, and has one or more item.
 
 ###### Postcondition
+All friends of the owner can search for and browse publicly shared items in the owner's inventory.
 
 ###### Basic Flow
+1. Owner selects item from their inventory
+2. App displays information about the item, including whether or not it's currently visible to friends through it's share status
+3. Owner presses the edit button
+4. App displays information about the item in an editable format
+5. Owner changes the share attribute to make the item visible to friends
+6. Dialog box appears and informs the owner that the share status has been successfully changed
+7. Owner dismissed the dialog box
+8. App returns to displaying static information in a non editable format
 
 ###### Exceptions
+(6) Share status could not be changed
+
+(6.1) Owner is shown dialog box that informs them that the share status could not be changed
+
+(6.2) Owner dismissed the dialog box
+
+(6.3) App returns to displaying static information in a non editable format
 
 ###### Related Artifacts
 US03.02.01
