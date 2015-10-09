@@ -1,4 +1,3 @@
-# October 7 Meeting
 ## Members Absent
 None
 ## Member Summary
