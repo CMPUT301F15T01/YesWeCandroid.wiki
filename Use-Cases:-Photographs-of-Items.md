@@ -1,9 +1,11 @@
 # Photographs of Items
 
-###Name: AttatchAndViewPhotograph 
-###Actors: Owner
+###Name: 
+AttatchPhotograph 
+###Actors: 
+Owner
 ###Goals: 
-Attatch photograph to an Item’s profile 
+Attach photograph to an Item’s profile 
 ###Trigger: 
 Owner wishes to give more detail about the item with a photograph
 ###PreCondition: 
@@ -20,18 +22,98 @@ Photograph is uploaded and visible on the Item’s profile page
 7. Owner wants to retake photo - go to 2.1
 8. App verifies that size of photo < 65536 bytes
 9. App uploads the picture to be visible from the item’s profile page.  
-##Exceptions: Owner’s phone has no camera  - or camera functionality is unavailable on the app. - the owner gets only choice of existing photos or they get notified that there can be no photo uploads. (What to do?) 
+
+###Exceptions: 
+Owner’s phone has no camera  - or camera functionality is unavailable on the app. - the owner gets only choice of existing photos or they get notified that there can be no photo uploads. (What to do?) 
 (4.1) Size of Photo too large - ask the owner to retake photo at lower resolution, return to step 2.1  
-##Qualities: 
-##Constraints: image file to be under 65536 bytes
-##Related Artifacts: US06.01.01, US06.04.01, US06.02.01, US06.03.01
- 
-###Name: DeleteItemPhotos
-###Actors: Owner 
-###Goals: Owner will delete poor image of item
-###Trigger: Current image is blurry/incorrect/poor quality.
-###PreCondition: Item profile already has poor image. Owner is on item page 
-###PostCondition: Item photo has been deleted
+
+###Qualities: 
+
+###Constraints: 
+image file to be under 65536 bytes
+
+###Related Artifacts: 
+US06.01.01
+Test Case: PhotographsOfItemsTests.testAttatchPhotoGraph
+
+*** 
+
+###Name: 
+ViewPhotograph 
+###Actors: 
+Owner
+###Goals: 
+View photograph to an Item’s profile 
+###Trigger: 
+Owner wishes to view item's photograph
+###PreCondition: 
+Owner is registered and logged in. Owner owns item and has made a profile for the item already. The owner is on the Item’s profile page. Photograph is uploaded on item's profile 
+###PostCondition: 
+Photograph is visible to owner
+###Basic Flow: 
+1. Owner selects picture to view
+2. App displays picture of item 
+
+###Exceptions: 
+
+###Qualities: 
+
+###Constraints: 
+image file to be under 65536 bytes
+
+###Related Artifacts: 
+US06.02.01
+Test Case: PhotographsOfItemsTests.testViewPhotograph
+***
+###Name: 
+ConstrainPhotographSize 
+###Actors: 
+Sysadmin
+###Goals: 
+Ensure that photograph is less than 65536 bytes in size. 
+###Trigger: 
+Sysadmin views photographs properties. 
+###PreCondition: 
+Sysadmin is registered and logged in. Photograph is uploaded on item's profile 
+###PostCondition: 
+Photograph's size is visible to owner. 
+###Basic Flow: 
+1. Sysadmin selects picture to view
+2. App displays picture of item 
+3. Sysadmin selects option to view properties 
+4. App displays the photograph's properties (including size) 
+
+###Exceptions: 
+
+###Qualities: 
+
+###Constraints: 
+image file to be under 65536 bytes
+
+###Related Artifacts: 
+US06.04.01
+Test Case: PhotographsOfItemsTests.testConstrainPhotographSize
+
+***
+
+###Name: 
+DeleteItemPhotos
+
+###Actors: 
+Owner 
+
+###Goals: 
+Owner will delete poor image of item
+
+###Trigger: 
+Current image is blurry/incorrect/poor quality.
+
+###PreCondition: 
+Item profile already has poor image. Owner is on item page 
+
+###PostCondition: 
+Item photo has been deleted
+
 ###Basic Flow: 
 1. Owner clicks button to edit item profile.
 1. App opens editable screen
@@ -40,26 +122,74 @@ Photograph is uploaded and visible on the Item’s profile page
 1. Owner says yes - go to step 5 
 1. Owner says no - stop the use case
 1. App deletes the photo and returns the generic photo placeholder image into its place
-###Exceptions:
-###Qualities: This use case can be combined with previous to make the ‘retake’ photo option available. 
-###Constraints:  
-###Related Artifacts: US06.03.01
 
-###Name: Enable/DisablePhotoDownload 
-###Actors: Borrower
-###Goals: Borrower doesn’t want to waste data on downloading sub-par photos 
-###Trigger: --not sure-- 
-###PreCondition: Borrower is registered and logged in. They are on their app’s settings page
-###PostCondition: They are able to toggle photo download setting 
-###Basic Flow:
-1. Borrower selects option to enable/disable photo download
-1. If enable: App responds with prompt saying that photo download may incur extra data usage charges 
-1. App changes setting.  
 ###Exceptions:
+
 ###Qualities: 
-###Constraints:  
-###Related Artifacts: US06.05.01
+This use case can be combined with previous to make the ‘retake’ photo option available. 
 
-Questions: 
-Multiple photos per item or single photo? 
-Is the above use case adequate? 
+###Constraints:  
+
+###Related Artifacts: 
+US06.03.01
+Test Case: PhotographsOfItemsTests.testDeletePhotoGraph
+***
+
+###Name: 
+EnablePhotoDownload 
+###Actors: 
+Borrower
+###Goals: 
+Borrower wants to download photos by default 
+###Trigger: 
+'Toggle-able' option in settings  
+###PreCondition: 
+Borrower is registered and logged in. They are on their app’s settings page and photo download is disabled. 
+###PostCondition: 
+They are able to enable the photo download setting 
+
+###Basic Flow:
+1. Borrower selects option to enable photo download
+1. App responds with prompt saying that photo download may incur extra data usage charges 
+1. User accepts the messsage. 
+1. App changes setting.  
+
+###Exceptions:
+
+###Qualities: 
+
+###Constraints:  
+
+###Related Artifacts: 
+US06.05.01
+Test Case: PhotographsOfItemsTests.testEnablePhotoDownload
+
+***
+
+###Name: 
+DisablePhotoDownload 
+###Actors: 
+Borrower
+###Goals: 
+Borrower doesn’t want to waste data on downloading sub-par photos 
+###Trigger: 
+'Toggle-able' option in settings  
+###PreCondition: 
+Borrower is registered and logged in. They are on their app’s settings page and photo download is enabled. 
+###PostCondition: 
+They are able to disable the photo download setting 
+
+###Basic Flow:
+1. Borrower selects option to disable photo download
+1. App responds with prompt saying that photo download has been disabled 
+1. App changes setting.  
+
+###Exceptions:
+
+###Qualities: 
+
+###Constraints:  
+
+###Related Artifacts: 
+US06.05.01
+Test Case: PhotographsOfItemsTests.testDisablePhotoDownload
