@@ -34,7 +34,7 @@ image file to be under 65536 bytes
 
 ###Related Artifacts: 
 US06.01.01
-Test Case: PhotographsOfItemsTests.testAttatchPhotoGraph
+[Test Case: PhotographsOfItemsTests.testAttatchPhotoGraph](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
 
 *** 
 
@@ -63,7 +63,7 @@ image file to be under 65536 bytes
 
 ###Related Artifacts: 
 US06.02.01
-Test Case: PhotographsOfItemsTests.testViewPhotograph
+[Test Case: PhotographsOfItemsTests.testViewPhotograph()](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
 ***
 ###Name: 
 ConstrainPhotographSize 
@@ -92,7 +92,7 @@ image file to be under 65536 bytes
 
 ###Related Artifacts: 
 US06.04.01
-Test Case: PhotographsOfItemsTests.testConstrainPhotographSize
+[Test Case: PhotographsOfItemsTests.testConstrainPhotographSize](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
 
 ***
 
@@ -132,7 +132,7 @@ This use case can be combined with previous to make the ‘retake’ photo optio
 
 ###Related Artifacts: 
 US06.03.01
-Test Case: PhotographsOfItemsTests.testDeletePhotoGraph
+[Test Case: PhotographsOfItemsTests.testDeletePhotoGraph()](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
 ***
 
 ###Name: 
@@ -162,7 +162,7 @@ They are able to enable the photo download setting
 
 ###Related Artifacts: 
 US06.05.01
-Test Case: PhotographsOfItemsTests.testEnablePhotoDownload
+[Test Case: PhotographsOfItemsTests.testEnablePhotoDownload](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
 
 ***
 
@@ -192,4 +192,4 @@ They are able to disable the photo download setting
 
 ###Related Artifacts: 
 US06.05.01
-Test Case: PhotographsOfItemsTests.testDisablePhotoDownload
+[Test Case: PhotographsOfItemsTests.testDisablePhotoDownload()](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
