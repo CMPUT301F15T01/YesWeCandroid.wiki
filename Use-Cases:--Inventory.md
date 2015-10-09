@@ -212,3 +212,39 @@ Item's category is changed.  Filtering based on that category now includes the i
 
 ### Related Artifacts
 US01.06.01, US01.04.01
+
+## Case: Quickly Add Item
+### Name
+QuickAddItemWorkflow
+### Participating Actors
+Owner
+### Goal
+Adding an item to the owner's inventory should have minimal steps
+### Trigger
+Owner wants to add an item they own to their inventory
+### Precondition
+Owner has a profile and is logged in, owner has an item to add to their inventory
+### Postcondition
+Dialog appears saying item has been successfully added.  Item now has a profile on the app.
+### Basic Flow
+1. From their home page, owner uses link to their inventory 
+2. On inventory screen there is an option to add a new item
+3. Owner selects add item
+4. Application shows screen prompting user to add required information for item.  Each detail has its own input field.
+(4.1) Name and brief description must be input as text  
+(4.2) Quantity has a default value of 1, which can be changed
+(4.3) Category and quality rating are selected from drop-down lists
+(4.4) Shared is a yes/no value, with its default being yes (shared)
+(4.5) Availability's default is open, which can be changed to a date range
+5. User fills in fields and changes any default values to match the item   
+6. Optionally: upload a picture of the item  
+7. User confirms details 
+8. Dialog appears saying that item has been successfully added  
+9. User accepts dialog saying item has been successfully added  
+Exception:  
+(5) Owner does not fill in required details.    
+(5.1) Dialog will display an error message, prompting owner to fill out information properly.  
+(5.2) Owner is returned to add item screen to fill out required fields.     
+
+### Related Artifacts
+US01.07.01, US01.01.01
