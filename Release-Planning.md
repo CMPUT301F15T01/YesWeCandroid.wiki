@@ -25,6 +25,7 @@
     <td>Dylan</td>
     <td>UML plan of app with group</td>
     <td>Make user profile</td>
+    <td></td>
   </tr>
   <tr>
     <td>Jenna</td>
@@ -34,8 +35,7 @@
   <tr>
     <td>Kirsten</td>
     <td>UML plan of app with group</td>
-
-    <td></td>
+    <td>Sign in, sign up page (without authentication)</td>
   </tr>
   <tr>
     <td>Raghav</td>
