@@ -172,7 +172,8 @@ Item and its profile are updated on the app
 8. The app returns to the static profile of the item, now showing its new information     
 Exceptions:   
 (1) Owner has no items in their inventory - same as use case RemoveItemFromInventory  
-(5) Owner enters invalid values - same as use case AddItemToInventory   
+(5) Owner enters invalid values - same as use case AddItemToInventory  
+ 
 ### Related Artifacts
 US01.04.01, US01.01.01
 
