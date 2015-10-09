@@ -19,7 +19,7 @@
     <td>Integration of database and items/inventory</td>
     <td></td>
     <td>Integration</td>
-    <td></td>
+    <td>Catch Up Time!</td>
   </tr>
   <tr>
     <td>Anju</td>
@@ -30,7 +30,7 @@
     <td>Integration of search and database</td>
     <td></td>
     <td>Integration</td>
-    <td></td>
+    <td>Catch Up Time!</td>
   </tr>
   <tr>
     <td>Dylan</td>
@@ -41,7 +41,7 @@
     <td>Database structure and implemenation</td>
     <td></td>
     <td>Integration</td>
-    <td></td>
+    <td>Catch Up Time!</td>
   </tr>
   <tr>
     <td>Jenna</td>
@@ -52,7 +52,7 @@
     <td>Integration of database and friends</td>
     <td></td>
     <td>Integration</td>
-    <td></td>
+    <td>Catch Up Time!</td>
   </tr>
   <tr>
     <td>Kirsten</td>
@@ -63,7 +63,7 @@
     <td>Integration with users and databases (authenticating)</td>
     <td></td>
     <td>Integration</td>
-    <td></td>
+    <td>Catch Up Time!</td>
   </tr>
   <tr>
     <td>Raghav</td>
@@ -74,7 +74,7 @@
     <td>Integration of database and trading</td>
     <td></td>
     <td>Integration</td>
-    <td></td>
+    <td>Catch Up Time!</td>
   </tr>
 </table>
 
