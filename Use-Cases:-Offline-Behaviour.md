@@ -28,7 +28,7 @@ The user is unable to change their email (we talked about this on slack)
 
 ####Related Artifacts: 
 US09.01.01
-Test Case: OfflineBehaviourTests.testAddInventoryOffline()
+[Test Case: OfflineBehaviourTests.testAddInventoryOffline()](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/OfflineBehaviourTests.java)
        
 ***
 ####Name:  
@@ -61,7 +61,7 @@ Owner is able to save new Item profile locally, and data is integrated once thei
 
 ####Related Artifacts: 
 US09.02.01
-Test Case: OfflineBehaviourTests.testAddTradeOffline()
+[Test Case: OfflineBehaviourTests.testAddTradeOffline()](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/OfflineBehaviourTests.java)
 ***
 ####Name:  
 ViewPreviouslyViewedInventories 
@@ -91,4 +91,4 @@ Borrower is browsing their previously viewed inventory
 ####Constraints:  
 Related Artifacts: 
 US09.03.01
-Test Case: OfflineBehaviourTests.testViewPreviouslyViewedInventories()
+[Test Case: OfflineBehaviourTests.testViewPreviouslyViewedInventories()](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/androidTest/java/ca/ualberta/trinkettrader/OfflineBehaviourTests.java)
