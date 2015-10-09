@@ -1,0 +1,1 @@
+Use cases for Browse Search Inventories of Friends
