@@ -214,7 +214,7 @@ Owner view the proposed trade.
 4. App displays the details of the offer, including the item the borrower wants and the item[s] they have offered 
 
 ### Related Artifacts  
-US04.02.01  
+US04.02.01, Test case "testHasNotification" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)  
 
 ## Case:  Accept a Proposed Trade
 ### Name
@@ -238,7 +238,7 @@ The proposed trade is accepted.
 6. App displays the trade as closed and accepted, emails details to both owner and borrower  
 
 ### Related Artifacts  
-US04.03.01  
+US04.03.01, Test case "testAcceptTrade" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)    
 
 ## Case:  Decline a Proposed Trade
 ### Name
@@ -265,7 +265,7 @@ The proposed trade is declined.
 (7.2) If user accepts proposing a counter-offer, app directs user to define the counter-trade  
 
 ### Related Artifacts  
-US04.03.01, US04.04.01
+US04.03.01, US04.04.01, Test case "testDeclineTradeNoCounter", "testDeclineTradeWithCounter" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)  
 
 ## Case:  Propose a Counter-Trade
 ### Name
@@ -294,7 +294,7 @@ The counter-offer is sent to borrower.
 11. System saves information and sends the trade request and information to the borrower who originally proposed the trade.
 
 ### Related Artifacts  
-US04.03.01, US04.04.01, US04.01.01
+US04.03.01, US04.04.01, US04.01.01, Test case "testDeclineTradeWithCounter" (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)  
 
 ## Case:  Notify Parties About Accepted Trade
 ### Name
