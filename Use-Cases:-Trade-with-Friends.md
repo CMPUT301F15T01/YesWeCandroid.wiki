@@ -198,7 +198,7 @@ US04.09.01
 ### Name
 GetNotifiedAboutProposedTrade
 ### Participating Actors
-Owner, Borrower
+Owner
 ### Goal
 Notify owner about a trade proposed by a borrower.  
 ### Trigger
@@ -220,7 +220,7 @@ US04.02.01
 ### Name
 AcceptAProposedTradeFromABorrower
 ### Participating Actors
-Owner, Borrower
+Owner
 ### Goal
 Owner accepts the trade proposed by a borrower.  
 ### Trigger
@@ -244,7 +244,7 @@ US04.03.01
 ### Name
 DeclineAProposedTradeFromABorrower
 ### Participating Actors
-Owner, Borrower
+Owner
 ### Goal
 Owner declines the trade proposed by a borrower.  
 ### Trigger
@@ -295,3 +295,27 @@ The counter-offer is sent to borrower.
 
 ### Related Artifacts  
 US04.03.01, US04.04.01, US04.01.01
+
+## Case:  Notify Parties About Accepted Trade
+### Name
+NotifyParticipantsOfAcceptedTrade
+### Participating Actors
+Owner, Borrower
+### Goal
+Send confirmation of and details about a trade to both owner and borrower when trade is accepted. 
+### Trigger
+Borrower proposes a trade, owner accepts it.    
+### Precondition  
+Owner/Borrower has a profile, is currently logged in, borrower has proposed a new trade to owner, owner has accepted this trade.  
+### Postcondition
+Email notification of accepted trade is sent to both borrower and owner.  
+### Basic Flow  
+1. Owner accepts the trade proposed to them by the borrower  
+2. Dialog prompts user to confirm accepting the trade  
+3. User accepts dialog  
+4. App directs user to screen that shows details of the trade, and has a text box to add comments about how to continue with the trade  
+5. User fills out details of how to continue with the trade and confirms the information  
+6. System sends email with the trade information and details about how to continue with trade to both borrower and owner
+
+### Related Artifacts  
+US04.07.01, US04.03.01
