@@ -23,7 +23,7 @@ Exception:
 (2.2) Owner is returned to re enter user name, or directed to screen to add a new friend.  
 
 ### Related Artifacts:  
-US02.01.01, test case "
+US02.01.01, test case "testHasTrackedFriendsList", "testHasTrackedFriends", "testNumberOfTrackedFriends", "testAddTrackedFriend", "testRemoveTrackedFriend"  
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ### Name:
@@ -53,7 +53,7 @@ Exception:
 (6.1) Owner is directed to their Add Friend page, friend is not added.
 
 ### Related Artifacts:  
-US02.02.01
+US02.02.01, test case "testHasFriendsList", "testAddFriend"
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ### Name:
@@ -83,7 +83,7 @@ Exception:
 (6.1) Owner is directed to their Remove Friend page, friend is not removed.  
 
 ### Related Artifacts:  
-US02.03.01
+US02.03.01, test case "testHasFriendsList", "testRemoveFriend"  
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ### Name:
@@ -111,7 +111,7 @@ Exception:
 (2.2) Owner is directed back to the main screen of the app.  
 
 ### Related Artifacts:  
-US02.03.01
+US02.03.01 test case "testHasProfile", "testContactInformation", "testCityInformation"
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ### Name:
@@ -174,5 +174,5 @@ Exception:
 (4.1) The system directs the owner/borrower back to their own profile.  
 
 ### Related Artifacts:  
-US02.05.01
+US02.05.01 test case "testFriendHasProfile"  
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
