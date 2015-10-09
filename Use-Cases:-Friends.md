@@ -115,37 +115,37 @@ US02.03.01 test case "testHasProfile", "testContactInformation", "testCityInform
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ### Name:
-EditProfile
+DeleteProfile
 ### Participating Actors
 Owner
 ### Goal
-Change profile information.
+Delete profile information.
 ### Trigger
-Owner navigates to their profile, and chooses to edit their information.
+Owner navigates to their profile, and chooses to delete their information.
 ### Precondition
 Owner is logged in and has a profile.
 ### Postcondition
-Owner has edited the information in their profile. 
+Owner has removed the information in their profile. 
 ### Basic Flow
 1. Owner navigates to their profile.
-2. Owner requests to edit profile information.  
-3. System opens up the fields to be edited.  
-4. Owner edits the appropriate fields, and indicates that they are finished editing.  
-4. System dialog asks the owner to confirm their information.  
+2. Owner requests to delete profile information.  
+3. System opens up the fields to be deleted.  
+4. Owner selects the appropriate fields, and chooses delete.
+4. System dialog asks the owner to confirm deletion.  
 5. Owner confirms information.  
-6. System stores profile information.  
+6. System removes profile information.  
 Exception:  
 (2) Owner chooses to exit profile.   
-(2.1) System does not get any new information to save in profile.  
+(2.1) System does not delete information.  
 (2.2) System keeps the original profile information.  
-(2.3) Owner is returned to their profile (not in edit mode).  
+(2.3) Owner is returned to their profile.  
 (4) Owner chooses to exit profile.  
-(4.1) System does not get any new information to save in profile.  
+(4.1) System does not get delete any information from profile.  
 (4.2) System keeps the original profile information.  
-(4.3) Owner is returned to their profile (not in edit mode).  
+(4.3) Owner is returned to their profile.  
 
 ### Related Artifacts:  
-US02.04.01
+US02.04.01 test case "testHasProfile", "testRemoveContactInformation", "testRemoveCityInformation"  
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ### Name:
