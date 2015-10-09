@@ -16,6 +16,10 @@
     <td>Make inventory items functionality</td>
     <td>Make Inventory "container"</td>
     <td>Integration</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Anju</td>
@@ -23,6 +27,10 @@
     <td>Searching items functionality</td>
     <td>Browsing items and search results (good UI)</td>
     <td>Integration</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Dylan</td>
@@ -30,6 +38,10 @@
     <td>Make user profile</td>
     <td>Pictures functionality</td>
     <td>Integration</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Jenna</td>
@@ -37,7 +49,10 @@
     <td>Make friends (dummy, offline "friends")</td>
     <td>Friends UI/Searching friends</td>
     <td>Integration</td>
-
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Kirsten</td>
@@ -46,6 +61,10 @@
     <td></td>
     <td>Integration</td>
     <td>Adding authentication to sign in/sign up pages</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>Raghav</td>
@@ -53,6 +72,14 @@
     <td>Trading UI</td>
     <td>Offline trading functionality (with dummy "friends" profiles)</td>
     <td>Integration</td>
-
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
+
+### Notes:
+Our goal is to get the offline behaviour working for Part 4, and the networking behaviour for Part 5.  
+
+Integration includes ensuring all parts of the app are connected and function together, and making layouts uniform.
