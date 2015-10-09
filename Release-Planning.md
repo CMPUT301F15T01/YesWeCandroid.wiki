@@ -13,8 +13,8 @@
   <tr>
     <td>Andrea</td>
     <td>UML plan of app with group</td>
-    <td>Make Inventory "container"</td>
     <td>Make inventory items functionality</td>
+    <td>Make Inventory "container"</td>
   </tr>
   <tr>
     <td>Anju</td>
