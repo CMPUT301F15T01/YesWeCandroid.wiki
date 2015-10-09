@@ -27,4 +27,65 @@ User’s updated profile is saved to the system.
 The user is unable to change their email (we talked about this on slack) 
 
 ####Related Artifacts: 
+US10.01.01
+Test Case: ConfigurationTests.testEditProfile
+***
+
+###Name: 
+EnablePhotoDownload 
+###Actors: 
+User
+###Goals: 
+User wants to download photos by default 
+###Trigger: 
+'Toggle-able' option in settings  
+###PreCondition: 
+User is registered and logged in. They are on their app’s settings page and photo download is disabled. 
+###PostCondition: 
+User is able to enable the photo download setting 
+
+###Basic Flow:
+1. User selects option to enable photo download
+1. App responds with prompt saying that photo download may incur extra data usage charges 
+1. User accepts the messsage. 
+1. App changes setting.  
+
+###Exceptions:
+
+###Qualities: 
+
+###Constraints:  
+
+###Related Artifacts: 
 US10.02.01
+Test Case: ConfigurationTests.testEnablePhotoDownload
+
+***
+
+###Name: 
+DisablePhotoDownload 
+###Actors: 
+User
+###Goals: 
+User doesn’t want to waste data on downloading sub-par photos 
+###Trigger: 
+'Toggle-able' option in settings  
+###PreCondition: 
+User is registered and logged in. They are on their app’s settings page and photo download is enabled. 
+###PostCondition: 
+User is able to disable the photo download setting 
+
+###Basic Flow:
+1. User selects option to disable photo download
+1. App responds with prompt saying that photo download has been disabled 
+1. App changes setting.  
+
+###Exceptions:
+
+###Qualities: 
+
+###Constraints:  
+
+###Related Artifacts: 
+US10.02.01
+Test Case: ConfigurationTests.testDisablePhotoDownload
