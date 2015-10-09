@@ -16,7 +16,7 @@
     <td>Make inventory items functionality (US01.03.01, US01.04.01, US01.05.01, US01.06.01)</td>
     <td nowrap="nowrap">Make Inventory "container" (US01.01.01, US01.02.01, US01.07.01)</td>
     <td nowrap="nowrap">Integration</td>
-    <td nowrap="nowrap">Integration of database and items/inventory</td>
+    <td nowrap="nowrap">Integration of database and items/inventory (US09.01.01, US09.03.01, US03.02.01)</td>
     <td nowrap="nowrap">Integration of database and items/inventory (US03.01.01, US03.02.01, US01.03.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
@@ -24,8 +24,8 @@
   <tr>
     <td nowrap="nowrap">Anju</td>
     <td nowrap="nowrap">UML plan of app with group</td>
-    <td nowrap="nowrap">Searching items functionality</td>
-    <td nowrap="nowrap">Browsing items and search results (good UI)</td>
+    <td nowrap="nowrap">Searching items functionality (US03.01.01)</td>
+    <td nowrap="nowrap">Browsing items and search results (good UI) (US03.01.02, US03.01.03)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Integration of search and database</td>
     <td nowrap="nowrap">Integration of search and database</td>
@@ -68,10 +68,10 @@
   <tr>
     <td nowrap="nowrap">Raghav</td>
     <td nowrap="nowrap">UML plan of app with group</td>
-    <td nowrap="nowrap">Trading UI</td>
-    <td nowrap="nowrap">Offline trading functionality (with dummy "friends" profiles)</td>
+    <td>Offline propose trading functionality (with dummy "friends" profiles) (US04.01.01, US04.05.01, US04.06.01)</td>
+    <td nowrap="nowrap">Offline respond to trades functionality (US04.02.01, US04.03.01, US04.04.01, US04.07.01)</td>
     <td nowrap="nowrap">Integration</td>
-    <td nowrap="nowrap">Integration of database and trading</td>
+    <td nowrap="nowrap">Integration of database and trading (US09.02.01)</td>
     <td nowrap="nowrap">Integration of database and trading</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
