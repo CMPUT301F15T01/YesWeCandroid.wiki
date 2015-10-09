@@ -1,80 +1,80 @@
 <table> 
   <tr>
-    <td> </td>
-    <td>Oct 11 - 17</td>
-    <td>Oct 18 - 24</td>
-    <td>Oct 25 - 31 (PP 3)</td>
-    <td>Nov 1 - 7 (PP 4)</td>
-    <td>Nov 8 - 14</td>    
-    <td>Nov 15 - 21</td>    
-    <td>Nov 22 - 28</td> 
-    <td>Nov 29 - 30 (PP 5)</td>       
+    <td nowrap="nowrap"> </td>
+    <td nowrap="nowrap">Oct 11 - 17</td>
+    <td nowrap="nowrap">Oct 18 - 24</td>
+    <td nowrap="nowrap">Oct 25 - 31 (PP 3)</td>
+    <td nowrap="nowrap">Nov 1 - 7 (PP 4)</td>
+    <td nowrap="nowrap">Nov 8 - 14</td>    
+    <td nowrap="nowrap">Nov 15 - 21</td>    
+    <td nowrap="nowrap">Nov 22 - 28</td> 
+    <td nowrap="nowrap">Nov 29 - 30 (PP 5)</td>       
   </tr>
   <tr>
-    <td>Andrea</td>
-    <td>UML plan of app with group</td>
-    <td>Make inventory items functionality (US01.03.01, US01.04.01, US01.05.01, US01.06.01)</td>
-    <td>Make Inventory "container" (US01.01.01, US01.02.01, US01.07.01)</td>
-    <td>Integration</td>
-    <td>Integration of database and items/inventory</td>
-    <td>Integration of database and items/inventory (US03.01.01, US03.02.01, US01.03.01)</td>
-    <td>Integration</td>
-    <td>Catch Up Time!</td>
+    <td nowrap="nowrap">Andrea</td>
+    <td nowrap="nowrap">UML plan of app with group</td>
+    <td nowrap="nowrap">Make inventory items functionality (US01.03.01, US01.04.01, US01.05.01, US01.06.01)</td>
+    <td nowrap="nowrap">Make Inventory "container" (US01.01.01, US01.02.01, US01.07.01)</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Integration of database and items/inventory</td>
+    <td nowrap="nowrap">Integration of database and items/inventory (US03.01.01, US03.02.01, US01.03.01)</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
-    <td>Anju</td>
-    <td>UML plan of app with group</td>
-    <td>Searching items functionality</td>
-    <td>Browsing items and search results (good UI)</td>
-    <td>Integration</td>
-    <td>Integration of search and database</td>
-    <td>Integration of search and database</td>
-    <td>Integration</td>
-    <td>Catch Up Time!</td>
+    <td nowrap="nowrap">Anju</td>
+    <td nowrap="nowrap">UML plan of app with group</td>
+    <td nowrap="nowrap">Searching items functionality</td>
+    <td nowrap="nowrap">Browsing items and search results (good UI)</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Integration of search and database</td>
+    <td nowrap="nowrap">Integration of search and database</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
-    <td>Dylan</td>
-    <td>UML plan of app with group</td>
-    <td>Make user profile</td>
-    <td>Pictures functionality</td>
-    <td>Integration</td>
-    <td>Database structure and implemenation</td>
-    <td>Database structure and implemenation</td>
-    <td>Integration</td>
-    <td>Catch Up Time!</td>
+    <td nowrap="nowrap">Dylan</td>
+    <td nowrap="nowrap">UML plan of app with group</td>
+    <td nowrap="nowrap">Make user profile</td>
+    <td nowrap="nowrap">Pictures functionality</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Database structure and implemenation</td>
+    <td nowrap="nowrap">Database structure and implemenation</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
-    <td>Jenna</td>
-    <td>UML plan of app with group</td>
-    <td>Make friends (dummy, offline "friends")</td>
-    <td>Friends UI/Searching friends</td>
-    <td>Integration</td>
-    <td>Integration of database and friends</td>
-    <td>Integration of database and friends</td>
-    <td>Integration</td>
-    <td>Catch Up Time!</td>
+    <td nowrap="nowrap">Jenna</td>
+    <td nowrap="nowrap">UML plan of app with group</td>
+    <td nowrap="nowrap">Make friends (dummy, offline "friends")</td>
+    <td nowrap="nowrap">Friends UI/Searching friends</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Integration of database and friends</td>
+    <td nowrap="nowrap">Integration of database and friends</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
-    <td>Kirsten</td>
-    <td>UML plan of app with group</td>
-    <td>Sign in, sign up page (without authentication) (did not see a direct US, but related to US02.04.01, US10.02.01))</td>
-    <td>Trading funcitonality (emails, accepting offers) (US04.02.01, US04.03.01, US04.07.01)</td>
-    <td>Integration</td>
-    <td>Integration with users and databases (authenticating)</td>
-    <td>Integration with users and databases (authenticating)</td>
-    <td>Integration</td>
-    <td>Catch Up Time!</td>
+    <td nowrap="nowrap">Kirsten</td>
+    <td nowrap="nowrap">UML plan of app with group</td>
+    <td nowrap="nowrap">Sign in, sign up page (without authentication) (did not see a direct US, but related to US02.04.01, US10.02.01))</td>
+    <td nowrap="nowrap">Trading funcitonality (emails, accepting offers) (US04.02.01, US04.03.01, US04.07.01)</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Integration with users and databases (authenticating)</td>
+    <td nowrap="nowrap">Integration with users and databases (authenticating)</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
-    <td>Raghav</td>
-    <td>UML plan of app with group</td>
-    <td>Trading UI</td>
-    <td>Offline trading functionality (with dummy "friends" profiles)</td>
-    <td>Integration</td>
-    <td>Integration of database and trading</td>
-    <td>Integration of database and trading</td>
-    <td>Integration</td>
-    <td>Catch Up Time!</td>
+    <td nowrap="nowrap">Raghav</td>
+    <td nowrap="nowrap">UML plan of app with group</td>
+    <td nowrap="nowrap">Trading UI</td>
+    <td nowrap="nowrap">Offline trading functionality (with dummy "friends" profiles)</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Integration of database and trading</td>
+    <td nowrap="nowrap">Integration of database and trading</td>
+    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
 </table>
 
