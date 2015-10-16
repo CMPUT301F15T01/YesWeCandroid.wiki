@@ -19,9 +19,6 @@ All members present
 - Search functionality will only reveal items that friend has marked 'public'
 - Inventory of Friend is view only
 
-##### Friend Requests page
-- List of people who have sent Friend requests. Can accept or decline.
-
 ##### Misc
 - Items in own inventory can be specified as public or private. Only publicy shared items can be viewable/searchable by friends.
 
