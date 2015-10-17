@@ -229,7 +229,7 @@ Owner/borrower viewed the details of at least one trade.
 (3.1) System returns owner/borrower back to their profile.
 
 ###### Related Artifacts
-US04.08.01, [Test case "testCurrentTrades"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)
+US04.09.01, [Test case "testCurrentTrades"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)
 
 ***
 
