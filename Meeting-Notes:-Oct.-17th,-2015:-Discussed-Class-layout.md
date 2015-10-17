@@ -1,3 +1,6 @@
+## Notes:
+On UI Mockup, change Trade to Friends on HOmePage
+
 ## No absences
 
 ### Inventory  
