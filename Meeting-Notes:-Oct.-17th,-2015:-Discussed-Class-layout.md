@@ -68,7 +68,7 @@ searchMultipleUserInventoriesByDescription(List\<User\> users, String descriptio
 
 ### FriendsList 
 #####Container 
-(implements List, contains Friend obhjects) 
+(implements Collection, contains Friend objects) 
 
 
 ***
@@ -117,7 +117,7 @@ deleteTrade(Trade)
 * inventory: Inventory
 * tradeManager: TradeManager
 * notificationManager: NotificationManager
-* usrSettings: UserSettings
+* userSettings: UserSettings
 
 ***
 
