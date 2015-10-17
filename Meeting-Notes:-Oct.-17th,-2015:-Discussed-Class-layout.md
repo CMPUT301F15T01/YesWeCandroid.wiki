@@ -1,6 +1,7 @@
 ## No absences
 
-### Inventory 
+### Inventory  
+##### Container
 
 (implements Collection)
 
@@ -8,52 +9,47 @@
 ***
 
 
-###Trinket 
+###Trinket  
+##### Container
 * accessibility: String 
 * name:String
 * quantity:Integer
 * quality:String
 * description:String
 * category:String
-* photos ArrayList</Photo>/ 
+* photos ArrayList\<Photo\> 
 
 
 ***
 
-### Trade
+### Trade 
+##### Container 
 * sender:TradeManager
 * receiver: TradeManager
 * offeredItems: Inventory 
 * requestedItems: Inventory
-* active: Bool 
-
-setAcceptDetails(String)
-
-isClosed():Bool
-
-wasAccepted():Bool
-
-setNumberOfItems(int)
-
-getDataBaseOfTrades() (?)
-
+* status: String
 
 ***
 
-###SearchItems
-* Category
-* Query
+###Searcher  
+##### Actor
+//single
 
-search(User) (Constructor)
+searchUserInventoryByCategory(User user, String category)
 
-search(Collection<User>)  (Another Constructor) 
+searchUserInventoryByDescription(User user, String description)
 
-getAllItems():Inventory 
+//multiple
 
+searchMultipleUserInventoriesByCategory(List\<User\> users, String category)
+
+searchMultipleUserInventoriesByDescription(List\<User\> users, String description)
 ***
 
 
 ### ContactInfo
+##### Container
 * contact:String 
 * address: String
 * phoneNumber: String 
@@ -62,6 +58,7 @@ getAllItems():Inventory
 ***
 
 ### UserProfile
+#####Container
 * name: String
 * city: String 
 * ContactInfo: contactInfo
@@ -70,27 +67,34 @@ getAllItems():Inventory
 
 
 ### FriendsList 
+#####Container 
 (implements List, contains Friend obhjects) 
 
 
 ***
 
 ###Friend 
-*User user
-*Boolean isTracked
+#####Container
+*user: User
+*isTracked: Boolean
 
 
 ***
+###TradeArchiver
+#####Actor
+*currentTrades: ArrayList\<Trade\>
+*pastTrades: ArrayList\<Trade\>
+***
 
-###Trade Manager
-* ArrayList<Notification> notifications
+###TradeManager
+* notificationManager: NotificationManager
 * archiver: TradeArchiver
 
 proposeTrade(Trade)
 
-proposeCounterTrade(Trade) 
+proposeCounterTrade(Trade t, Trade counter) 
 
-acceptTrade(Trade)
+acceptTrade(Trade, String comments)
 
 declineTrade(Trade)
 
@@ -102,8 +106,11 @@ deleteTrade(Trade)
 
 ###NotificationManager
 (in charge of in-app notifications and emails) 
+
+
 ***
 ### User
+#####Container
 * profile:UserProfile
 * friendsList: FriendsList
 * trackedFriends: TrackedFriendsList
@@ -124,9 +131,16 @@ deleteTrade(Trade)
 
 (the data will be pushed to the database)
 
-pushUpdate()
+***
 
+###UserCommunicationsManager 
+(extends CommunicationsManager)
 
+***
+
+###TrackedFriendsList
+
+(extends friendsList) 
 
 
 
