@@ -138,6 +138,11 @@ deleteTrade(Trade)
 
 ***
 
+###TradeCommunicationsManager
+ (extends CommunicationsManager)
+
+***
+
 ###TrackedFriendsList
 
 (extends friendsList) 
