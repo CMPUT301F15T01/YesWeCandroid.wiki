@@ -11,7 +11,7 @@
 ###Trinket 
 * accessibility: String 
 * name:String
-* quantity:String
+* quantity:Integer
 * quality:String
 * description:String
 * category:String
