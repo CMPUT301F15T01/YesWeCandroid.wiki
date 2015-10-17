@@ -116,6 +116,15 @@ deleteTrade(Trade)
 
 ###UserSettings 
 * are PhotosDownloadable: Bool 
+
 ***
+
 ###CommunicationsManager 
-(the border between you and the internet) 
+(the border between you and the internet - a singleton class) 
+(the data will be pushed to the database)
+pushUpdate()
+
+
+
+
+
