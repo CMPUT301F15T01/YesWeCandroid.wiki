@@ -15,7 +15,7 @@
 * quality:String
 * description:String
 * category:String
-* photos ArrayList<Photo> 
+* photos ArrayList</Photo>/ 
 
 
 ***
