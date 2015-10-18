@@ -1,3 +1,6 @@
+This meeting note has been edited to reflect changes required from feedback for Project Part 2,
+because functionality discussed at this meeting was implemented
+
 All members present
 
 ####UI discussion:
