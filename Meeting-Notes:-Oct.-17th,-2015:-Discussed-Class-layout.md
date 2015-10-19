@@ -125,7 +125,7 @@ deleteTrade(Trade)
 ***
 
 ###UserSettings 
-* are PhotosDownloadable: Bool 
+* arePhotosDownloadable: Bool 
 
 ***
 
