@@ -153,9 +153,12 @@ Borrower has downloaded the photos he has chosen.
 1. Borrower selects option to choose which photos to download. 
 1. App opens photo selection page. 
 1. Borrower selects the photos they want to download
-1. App downloads and saves photo to borrowers photographs collection.   
+1. App downloads and saves photo to borrowers photographs collection.
+1. App displays message of download success.    
 
 ###Exceptions:
+4. User doesn't have enough memory to save photos
+4.1 App notifies user of insufficient memory and exits operation.
 
 ###Qualities: 
 
