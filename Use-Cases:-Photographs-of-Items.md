@@ -136,23 +136,24 @@ US06.03.01
 ***
 
 ###Name: 
-EnablePhotoDownload 
+ManuallyChoosePhotosToDownloadIfPhotoDownloadDisabled
 ###Actors: 
 Borrower
 ###Goals: 
-Borrower wants to download photos by default 
+Borrower wants to choose which photos to download if photo download is disabled.  
 ###Trigger: 
-'Toggle-able' option in settings  
+Selecting photos
 ###PreCondition: 
-Borrower is registered and logged in. They are on their app’s settings page and photo download is disabled. 
+Borrower is registered and logged in. They are on the item's profile page, where the photos are showing
+
 ###PostCondition: 
-They are able to enable the photo download setting 
+Borrower has downloaded the photos he has chosen.  
 
 ###Basic Flow:
-1. Borrower selects option to enable photo download
-1. App responds with prompt saying that photo download may incur extra data usage charges 
-1. User accepts the messsage. 
-1. App changes setting.  
+1. Borrower selects option to choose which photos to download. 
+1. App opens photo selection page. 
+1. Borrower selects the photos they want to download
+1. App downloads and saves photo to borrowers photographs collection.   
 
 ###Exceptions:
 
