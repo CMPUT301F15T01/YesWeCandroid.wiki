@@ -48,3 +48,4 @@ Worked on UML with group, fixed glossary, started making dummy classes to get pr
 Keep making dummy classes
 ### Blocking:
 Midterms, assignments, stuff
+
