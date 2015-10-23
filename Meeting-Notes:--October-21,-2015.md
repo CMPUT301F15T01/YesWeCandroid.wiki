@@ -49,19 +49,19 @@ Keep making dummy classes
 ### Blocking:
 Midterms, assignments, stuff
 
-# UML Fixes:
-Contact and user info, TrackedFriendsList need controllers
-Clean up lines
-Add things to notification manager
-Clean up lines
-Add at least a notification method to views
-Can't have Communications disconnected (part of model)
-Searcher as a helper isn't good - need a view and controller
-- Can be small
-- onClickLisener
-Activity to show search results (Inventory?)
-FriendsList should have a black diamond (aggregation)
-Consistently colour code
-Change protections - if it's private, no need to list it (UML shows interactions)
-## In summary:
-Controllers: we need them!
+# UML Fixes:  
+Contact and user info, TrackedFriendsList need controllers  
+Clean up lines  
+Add things to notification manager  
+Clean up lines  
+Add at least a notification method to views   
+Can't have Communications disconnected (part of model)  
+Searcher as a helper isn't good - need a view and controller  
+- Can be small  
+- onClickLisener  
+Activity to show search results (Inventory?)  
+FriendsList should have a black diamond (aggregation)  
+Consistently colour code  
+Change protections - if it's private, no need to list it (UML shows interactions)  
+## In summary:  
+Controllers: we need them!  
