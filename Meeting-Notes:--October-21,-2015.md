@@ -62,6 +62,7 @@ Searcher as a helper isn't good - need a view and controller
 Activity to show search results (Inventory?)  
 FriendsList should have a black diamond (aggregation)  
 Consistently colour code  
-Change protections - if it's private, no need to list it (UML shows interactions)  
+Change protections - if it's private, no need to list it (UML shows interactions)
+  
 ## In summary:  
 Controllers: we need them!  
