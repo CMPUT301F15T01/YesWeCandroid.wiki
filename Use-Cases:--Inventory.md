@@ -65,7 +65,7 @@ Owner has a profile and is logged in, owner owns item
 Dialog appears saying item has been successfully removed.  Item's profile is no longer on the app.
 
 ###### Basic Flow
-1. Owner goes to Options->Remove Item
+1. Owner is in their Inventory and clicks Remove Item
 2. Select item to remove from a page displaying all the user's items
 3. If there is more than one of that item, owner selects quantity to remove
 4. Owner presses "Remove"
