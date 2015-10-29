@@ -24,8 +24,8 @@
   <tr>
     <td nowrap="nowrap">Anju</td>
     <td nowrap="nowrap">UML plan of app with group</td>
-    <td nowrap="nowrap">Searching items functionality (US03.01.01)</td>
-    <td nowrap="nowrap">Browsing items and search results (good UI) (US03.01.02, US03.01.03)</td>
+    <td nowrap="nowrap">Searching items functionality (US03)</td>
+    <td nowrap="nowrap">Configuration (US10)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Integration of search and database</td>
     <td nowrap="nowrap">Integration of search and database</td>
