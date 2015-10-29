@@ -57,8 +57,8 @@
   <tr>
     <td nowrap="nowrap">Kirsten</td>
     <td nowrap="nowrap">UML plan of app with group</td>
-    <td>Sign in, sign up page (without authentication) (did not see a direct US, but related to US02.04.01, US10.02.01))</td>
-    <td>Trading funcitonality (emails, accepting offers) (US04.02.01, US04.03.01, US04.07.01)</td>
+    <td>Trades (US04)</td>
+    <td>Trading funcitonality (US04)</td>
     <td nowrap="nowrap">Integration</td>
     <td>Integration with users and databases (authenticating) (US10.02.01)</td>
     <td>Integration with users and databases (authenticating)</td>
@@ -68,8 +68,8 @@
   <tr>
     <td nowrap="nowrap">Raghav</td>
     <td nowrap="nowrap">UML plan of app with group</td>
-    <td>Offline propose trading functionality (with dummy "friends" profiles) (US04.01.01, US04.05.01, US04.06.01)</td>
-    <td>Offline respond to trades functionality (US04.02.01, US04.03.01, US04.04.01, US04.07.01)</td>
+    <td>Offline functionality (US09)</td>
+    <td>Offline functionality (and trades) (US09)</td>
     <td nowrap="nowrap">Integration</td>
     <td>Integration of database and trading (US04.09.01, US04.08.01)</td>
     <td nowrap="nowrap">Integration of database and trading (US09.02.01)</td>
