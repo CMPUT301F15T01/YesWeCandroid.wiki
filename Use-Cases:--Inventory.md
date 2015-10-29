@@ -19,13 +19,12 @@ Owner has a profile and is logged in, owner has an item to add to their inventor
 Dialog appears saying item has been successfully added.  Item now has a profile on the app.
 
 ###### Basic Flow
-1. Owner is in their inventory and clicks the add item button
+1. Owner is in their inventory and clicks the Add Item button
 2. Enter the item's details (name, quantity, brief description, quality rating, category, if it is to be shared)
-3. Specify item's availability as either open or have them enter a start and end date
-4. Optionally: upload a picture of the item
-5. Click Add
-6. Dialog appears saying that item has been successfully added
-7. Accept dialog saying item has been successfully added
+3. Optionally: upload a picture of the item
+4. Click Add
+5. Dialog appears saying that item has been successfully added
+6. Accept dialog saying item has been successfully added
 
 ###### Exceptions
 (2) Owner does not fill in required details.
