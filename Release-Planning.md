@@ -35,8 +35,8 @@
   <tr>
     <td nowrap="nowrap">Dylan</td>
     <td nowrap="nowrap">UML plan of app with group</td>
-    <td nowrap="nowrap">Make user profile (US10.02.01, US02.04.01)</td>
-    <td>Pictures functionality (US06.01.01, US06.02.01, US06.03.01, US06.04.01, US06.05.01, US10.01.01)</td>
+    <td nowrap="nowrap">Pictures functionality (US06)</td>
+    <td>Pictures functionality (US06)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Database structure and implementation</td>
     <td nowrap="nowrap">Database structure and implementation</td>
