@@ -104,20 +104,15 @@ Owner has a profile and is logged in
 Dialog appears saying friend has been successfully removed
 
 ###### Basic Flow
-1. Owner goes to profile -> friends -> remove friend
-2. Enter the user name of the friend that you would like to remove
-3. Owner presses "Remove Friend"
-4. Dialog appears prompting owner to confirm to remove the friend with the entered username
-6. Owner selects "Confirm"
-7. Dialog appears notifying owner that friend has been removed
+1. From the Home Page, owner clicks My Profile->Friends
+2. Owner clicks Remove Friends from the settings menu
+3. App displays checkboxes next to the name of each friend
+4. Owner selects the friend(s) to remove
+5. Owner clicks the Remove button
+6. Dialog appears prompting owner to confirm to remove the friend(s)
+7. Dialog appears notifying owner that the friend(s) is removed
 
 ###### Exceptions
-(2) Username entered is not valid
-
-(2.1) Dialog appears notifying owner that the entered username was not valid
-
-(2.2) Owner is directed back to the Remove Friend page
-
 (6) Owner presses cancel
 
 (6.1) Owner is directed to their Remove Friend page, friend is not removed
