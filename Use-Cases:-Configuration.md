@@ -19,11 +19,12 @@ User registered and logged in, has navigated to their profile
 User's updated profile is saved to the system
 
 ###### Basic Flow
-1. User clicks the My Profile
-2. App opens up the profile in ‘Edit’ mode (a separate page?)
-3. User makes necessary changes to their profile (how much should this be expanded?)
-4. User selects option to save
-5. Application displays message ‘Save Success!’ or something of that sort
+1. User clicks the My Profile button on the Home Page
+2. App displays the user's Profile page
+3. User clicks the Edit button
+4. App displays the profile information as editable text
+5. User updates the profile information and clicks the Save button
+6. App returns to the static Profile page, now showing the updated information
 
 ###### Exceptions
 
@@ -59,10 +60,9 @@ User is registered and logged in. They are on their app’s settings page and ph
 User is able to enable the photo download setting
 
 ###### Basic Flow
-1. User selects option to enable photo download
-2. App responds with prompt saying that photo download may incur extra data usage charges
-3. User accepts the messsage
-4. App changes setting
+1. User clicks the My Profile button on the Home Page
+2. App displays the user's Profile page
+3. User clicks the Enable Photo Downloading checkbox and it is now checked
 
 ###### Exceptions
 
@@ -97,9 +97,9 @@ User is registered and logged in. They are on their app’s settings page and ph
 User is able to disable the photo download setting
 
 ###### Basic Flow
-1. User selects option to disable photo download
-2. App responds with prompt saying that photo download has been disabled
-3. App changes setting
+1. User clicks the My Profile button on the Home Page
+2. App displays the user's Profile page
+3. User clicks the Enable Photo Downloading checkbox and it is now unchecked
 
 ###### Exceptions
 
