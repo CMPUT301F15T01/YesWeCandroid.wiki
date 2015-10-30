@@ -1,3 +1,5 @@
+## Case: Track a Friend
+
 ###### Name
 TrackFriends
 
@@ -5,7 +7,7 @@ TrackFriends
 Owner
 
 ###### Goal
-Track people that the owner knows by adding a textual user name.
+Track people that the owner knows by adding a textual user name
 
 ###### Trigger
 Owner goes to their profile and chooses to track a friend
@@ -17,24 +19,26 @@ Owner has a profile and is logged in, and is friends with the friend they would 
 Dialog appears saying friend has been successfully added to be tracked.  Friend is now listed under "friends" and can be tracked.
 
 ###### Basic Flow
-1. Owner goes to Profile->Friends-> track friend
-2. Enter the textual user name of the friend that the owner would like to track
-3. Click "track friend"
+1. From the Home Page, owner clicks My Profile->Friends
+2. Owner enters the textual user name of the friend that the owner would like to track into the Track Friends input box
+3. Owner clicks the Track Friend button
 4. Dialog appears saying that the friend has successfully been tracked
 5. Accept dialog saying friend has been successfully tracked
 
 ###### Exceptions
 (2) That user name entered has a typo.
 
-(2.1) Dialog will display an error message, prompting owner to check for typo.
+(2.1) Dialog will display an error message, prompting owner to check for typo
 
-(2.2) Owner is returned to re enter user name, or directed to screen to add a new friend.
+(2.2) Owner is returned to re enter user name, or directed to screen to add a new friend
 
 ###### Related Artifacts
 US02.01.01, test case "testHasTrackedFriendsList", "testHasTrackedFriends", "testNumberOfTrackedFriends", "testAddTrackedFriend", "testRemoveTrackedFriend"
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ***
+
+## Case: Add a Friend
 
 ###### Name
 AddFriend
@@ -55,11 +59,11 @@ Owner has a profile and is logged in
 Dialog appears saying friend has been successfully added
 
 ###### Basic Flow
-1. Owner goes to profile -> friends -> add friend
-2. Enter the user name of the friend that you would like to add
-3. Owner presses "Find Friend"
+1. From the Home Page, owner clicks My Profile->Friends
+2. Owner enters the username into the Find Friend input box 
+3. Owner clicks the Find Friend button
 4. Dialog appears prompting owner to confirm to add the entered username as a friend
-6. Owner selects "Confirm"
+6. Owner confirms
 7. Dialog appears notifying owner that friend has been added
 
 ###### Exceptions
@@ -78,6 +82,8 @@ US02.02.01, test case "testHasFriendsList", "testAddFriend"
 https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
 
 ***
+
+## Case: Remove a Friend
 
 ###### Name
 RemoveFriend
