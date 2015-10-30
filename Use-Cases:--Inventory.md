@@ -68,9 +68,9 @@ Dialog appears saying item has been successfully removed.  Item's profile is no 
 1. Owner is in their Inventory and clicks Remove Items from the settings menu
 2. Select item to remove from the inventory using a checkbox next to the item name
 3. If there is more than one of that item, owner selects quantity to remove
-4. Owner presses "Remove"
+4. Owner presses clicks the Remove button
 5. Dialog appears prompting owner to confirm removal
-6. Owner selects "Confirm"
+6. Owner clicks Confirm
 
 ###### Exceptions
 (1) Owner has no items in their inventory
