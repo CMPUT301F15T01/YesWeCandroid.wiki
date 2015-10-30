@@ -7,9 +7,9 @@ Make an item profile and add to inventory while offline. Automatic updates when 
 ####Trigger: 
 Owner may be in an area where people are not connected to the web 
 ####PreCondition: 
-Owner owns item. Owner registered and logged in before web outage. 
+Owner owns item. Owner registered and logged in before web outage. Owner has navigated to their inventory page.  
 ####PostCondition: 
-Owner is able to save new Item profile locally, and data is integrated once their device is back online. 
+Owner is able to save new Item profile locally, data is stored locally, and data is integrated once their device is back online. 
 ####Basic Flow: 
 1. Owner selects option to add new item .
 1. App displays form page to add new item (same as offline ?)
