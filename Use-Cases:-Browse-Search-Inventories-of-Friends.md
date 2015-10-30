@@ -20,7 +20,9 @@ The borrower was able to search through their friends' inventories.
 
 ###### Basic Flow
 1. Borrower navigates to Browse -> Friends
-2. Borrower is shown screen of all items in friends' inventories
+2. App displays the Borrower's friends to the borrower
+3. Borrower selects a Friend to view the inventory of OR Borrower chooses to view all inventories. 
+4. App displays the inventory of the selected friend(s)
 
 ###### Exceptions
 (2) No friends have any items in their inventory that are viewable by the borrower
@@ -54,9 +56,11 @@ The borrower was able to browse through all and only the items that were from th
 
 ###### Basic Flow
 1. Borrower navigates to Browse -> Friends
-2. Borrower is shown screen of all items in friends' inventories
-3. Borrower selects category from menu
-4. Borrower is shown screen of all items in friends' inventories that are in the specified category
+2. App displays the Borrower's friends to the borrower
+3. Borrower selects a Friend to view the inventory of OR Borrower chooses to view all inventories. 
+4. App displays the inventory of the selected friend(s)
+5. Borrower selects category from menu
+6. Borrower is shown screen of all items in selected friends' inventories that are in the specified category
 
 ###### Exceptions
 (2) No friends have any items in their inventory that are viewable by the borrower
@@ -94,9 +98,11 @@ The borrower was able to browse through all and only the items that matching the
 
 ###### Basic Flow
 1. Borrower navigates to Browse -> Friends
-2. Borrower is shown screen of all items in friends' inventories
-3. Borrower enters textual query into search bar
-4. Borrower is shown screen of all items in friends' inventories that match any part of the textual query
+2. App displays the Borrower's friends to the borrower
+3. Borrower selects a Friend to view the inventory of OR Borrower chooses to view all inventories. 
+4. App displays the inventory of the selected friend(s)
+5. Borrower enters textual query into search bar
+6. Borrower is shown screen of all items in friends' inventories that match any part of the textual query
 
 ###### Exceptions
 (2) No friends have any items in their inventory that are viewable by the borrower
