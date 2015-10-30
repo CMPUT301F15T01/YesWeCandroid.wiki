@@ -19,7 +19,7 @@ Owner has a profile and is logged in, owner has an item to add to their inventor
 Dialog appears saying item has been successfully added.  Item now has a profile on the app.
 
 ###### Basic Flow
-1. Owner is in their inventory and clicks the Add Item button
+1. Owner is in their inventory and clicks the Add Item button from the settings menu
 2. Enter the item's details (name, quantity, brief description, quality rating, category, if it is to be shared)
 3. Optionally: upload a picture of the item
 4. Click Add
@@ -65,7 +65,7 @@ Owner has a profile and is logged in, owner owns item
 Dialog appears saying item has been successfully removed.  Item's profile is no longer on the app.
 
 ###### Basic Flow
-1. Owner is in their Inventory and clicks Remove Items
+1. Owner is in their Inventory and clicks Remove Items from the settings menu
 2. Select item to remove from the inventory using a checkbox next to the item name
 3. If there is more than one of that item, owner selects quantity to remove
 4. Owner presses "Remove"
@@ -278,7 +278,7 @@ Owner has a profile and is logged in, there is at least one item in the user's i
 Item(s) are removed from the user's inventory
 
 ###### Basic Flow
-1. User views their inventory and selects Remove Items
+1. User views their inventory and selects Remove Items from the settings menu
 2. User selects the item(s) they wish to delete using checkboxes next to each item
 3. A dialog appears asking the user to confirm the deletion
 4. The user accepts the dialog
@@ -352,9 +352,9 @@ Owner has a profile and is logged in, owner has an item to add to their inventor
 Dialog appears saying item has been successfully added.  Item now has a profile on the app.
 
 ###### Basic Flow
-1. From their home page, owner uses link to their inventory
-2. On inventory screen there is an option to add a new item
-3. Owner selects add item
+1. From the home page, owner clicks the Inventory button
+2. App displays the owner's inventory
+3. On the inventory screen, owner clicks the Add Item button from the settings menu
 4. Application shows screen prompting user to add required information for item.  Each detail has its own input field.
     (4.1) Name and brief description must be input as text
 
