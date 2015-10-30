@@ -19,15 +19,18 @@ The borrower has a profile, is logged in, and has one or more friend.
 The borrower was able to search through their friends' inventories.
 
 ###### Basic Flow
-1. Borrower navigates to Browse -> Friends
-2. App displays the Borrower's friends to the borrower
-3. Borrower selects a Friend to view the inventory of OR Borrower chooses to view all inventories. 
-4. App displays the inventory of the selected friend(s)
+1. Borrower is in their Profile page and clicks the Friends button
+2. App displays the Borrower's friends to the screen as a list
+3. Borrower clicks a Friend from the list
+4. App displays the Friend's Profile page
+5. Borrower clicks the View Inventory button
+6. App displays the inventory of the selected friend
+7. Borrower searches through the items by either manually scrolling through the list or entering a textual query into the Search box
 
 ###### Exceptions
-(2) No friends have any items in their inventory that are viewable by the borrower
+(6) Friend has no items in their inventory that are viewable by the borrower
 
-(2.1) Message is show to inform the user that no items matched their criteria
+(6.1) Message is displayed to inform the user that the friend's inventory has no viewable items
 
 ###### Related Artifacts
 US03.01.01, [Test case "testSearchInventoriesOfFriends"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/BrowseSearchInventoriesOfFriendsTest.java)
@@ -55,21 +58,18 @@ The borrower has a profile, is logged in, and has one or more friend.
 The borrower was able to browse through all and only the items that were from their selected category and in their friends' inventories.
 
 ###### Basic Flow
-1. Borrower navigates to Browse -> Friends
-2. App displays the Borrower's friends to the borrower
-3. Borrower selects a Friend to view the inventory of OR Borrower chooses to view all inventories. 
-4. App displays the inventory of the selected friend(s)
-5. Borrower selects category from menu
-6. Borrower is shown screen of all items in selected friends' inventories that are in the specified category
+1. Borrower is in their Profile page and clicks the Friends button
+2. App displays the Borrower's friends to the screen as a list
+3. Borrower clicks a Friend from the list
+4. App displays the Friend's Profile page
+5. Borrower clicks the View Inventory button
+6. App displays the inventory of the selected friend
+7. Borrower clicks the Filter By Category button and selects the category(ies) from the drop-down list to filter by
 
 ###### Exceptions
-(2) No friends have any items in their inventory that are viewable by the borrower
+(6) Friend has no items in their inventory that are viewable by the borrower
 
-(2.1) Message is show to inform the user that no items matched their criteria
-
-(4) No friends have any items in their inventory that are in the specified category and are viewable by the borrower
-
-(4.1) Message is show to inform the user that no items matched their criteria
+(6.1) Message is displayed to inform the user that the friend's inventory has no viewable items
 
 ###### Related Artifacts
 US03.01.02, [Test case "testSearchInventoriesOfFriendsByCategory"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/BrowseSearchInventoriesOfFriendsTest.java)
@@ -97,21 +97,18 @@ The borrower has a profile, is logged in, and has one or more friend.
 The borrower was able to browse through all and only the items that matching their query and in their friends' inventories.
 
 ###### Basic Flow
-1. Borrower navigates to Browse -> Friends
-2. App displays the Borrower's friends to the borrower
-3. Borrower selects a Friend to view the inventory of OR Borrower chooses to view all inventories. 
-4. App displays the inventory of the selected friend(s)
-5. Borrower enters textual query into search bar
-6. Borrower is shown screen of all items in friends' inventories that match any part of the textual query
+1. Borrower is in their Profile page and clicks the Friends button
+2. App displays the Borrower's friends to the screen as a list
+3. Borrower clicks a Friend from the list
+4. App displays the Friend's Profile page
+5. Borrower clicks the View Inventory button
+6. App displays the inventory of the selected friend
+7. Borrower searches through the items by entering a textual query into the Search box
 
 ###### Exceptions
-(2) No friends have any items in their inventory that are viewable by the borrower
+(6) Friend has no items in their inventory that are viewable by the borrower
 
-(2.1) Message is show to inform the user that no items matched their criteria
-
-(4) No friends have any items in their inventory that match any part of the textual query and are viewable by the borrower
-
-(4.1) Message is show to inform the user that no items matched their criteria
+(6.1) Message is displayed to inform the user that the friend's inventory has no viewable items
 
 ###### Related Artifacts
 US03.01.03, [Test case "testSearchInventoriesOfFriendsByTextualQuery"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/BrowseSearchInventoriesOfFriendsTest.java)
@@ -140,12 +137,12 @@ All friends of the owner can search for and browse publicly shared items in the 
 
 ###### Basic Flow
 1. Owner selects item from their inventory
-2. App displays information about the item, including whether or not it's currently visible to friends through it's share status
-3. Owner presses the edit button
+2. App displays information about the item, including whether or not it is currently visible to friends through its share status
+3. Owner presses the Edit button
 4. App displays information about the item in an editable format
 5. Owner changes the share attribute to make the item visible to friends
 6. Dialog box appears and informs the owner that the share status has been successfully changed
-7. Owner dismissed the dialog box
+7. Owner dismisses the dialog box
 8. App returns to displaying static information in a non editable format
 
 ###### Exceptions
