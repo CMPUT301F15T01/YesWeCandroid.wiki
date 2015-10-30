@@ -13,7 +13,7 @@ User registered and logged in, has navigated to their profile
 ####PostCondition:  
 User’s updated profile is saved to the system. 
 ####Basic Flow: 
-1. User selects option to edit their profile
+1. User clicks the My Profile
 1. App opens up the profile in ‘Edit’ mode (a separate page?) 
 1. User makes necessary changes to their profile (how much should this be expanded?) 
 1. User selects option to save
