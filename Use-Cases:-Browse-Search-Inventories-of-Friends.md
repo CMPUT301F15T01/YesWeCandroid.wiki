@@ -1,6 +1,6 @@
 ## Case: Search Inventories of Friends
 
-###### Name
+##### Name
 SearchInventoriesOfFriends
 
 ###### Participating Actors
