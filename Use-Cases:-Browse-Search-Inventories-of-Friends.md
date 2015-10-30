@@ -1,12 +1,12 @@
 ## Case: Search Inventories of Friends
 
-###### Name
+##### Name
 SearchInventoriesOfFriends
 
-###### Participating Actors
+##### Participating Actors
 Borrower, Friend
 
-###### Goal
+##### Goal
 To search through the inventories of friends.
 
 ###### Trigger
