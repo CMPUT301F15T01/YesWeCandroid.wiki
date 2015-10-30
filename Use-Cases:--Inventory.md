@@ -65,8 +65,8 @@ Owner has a profile and is logged in, owner owns item
 Dialog appears saying item has been successfully removed.  Item's profile is no longer on the app.
 
 ###### Basic Flow
-1. Owner is in their Inventory and clicks Remove Item
-2. Select item to remove from a page displaying all the user's items
+1. Owner is in their Inventory and clicks Remove Items
+2. Select item to remove from the inventory using a checkbox next to the item name
 3. If there is more than one of that item, owner selects quantity to remove
 4. Owner presses "Remove"
 5. Dialog appears prompting owner to confirm removal
@@ -278,8 +278,8 @@ Owner has a profile and is logged in, there is at least one item in the user's i
 Item(s) are removed from the user's inventory
 
 ###### Basic Flow
-1. User selects views their inventory and selects Delete
-2. User selects the item[s] they want to delete and confirms selection
+1. User views their inventory and selects Remove Items
+2. User selects the item(s) they wish to delete using checkboxes next to each item
 3. A dialog appears asking the user to confirm the deletion
 4. The user accepts the dialog
 5. A dialog appears notifying the user the deletion was successful
