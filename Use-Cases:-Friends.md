@@ -123,6 +123,8 @@ https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/
 
 ***
 
+## Case: Make a Profile
+
 ###### Name
 MakeProfile
 
@@ -142,7 +144,7 @@ Owner is logged in
 Owner has created a profile
 
 ###### Basic Flow
-1. Owner navigates to their profile
+1. Owner clicks My Profile button from the Home Page
 2. System informs them that they do not have any profile information and directs them to fill it in
 3. Owner fills in their profile information including contact information and city, then chooses to save
 4. System dialog asks the owner to confirm their information
@@ -162,55 +164,7 @@ https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/
 
 ***
 
-###### Name
-DeleteProfile
-
-###### Participating Actors
-Owner
-
-###### Goal
-Delete profile information
-
-###### Trigger
-Owner navigates to their profile, and chooses to delete their information
-
-###### Precondition
-Owner is logged in and has a profile
-
-###### Postcondition
-Owner has removed the information in their profile
-
-###### Basic Flow
-1. Owner navigates to their profile
-2. Owner requests to delete profile information
-3. System opens up the fields to be deleted
-4. Owner selects the appropriate fields, and chooses delete
-4. System dialog asks the owner to confirm deletion
-5. Owner confirms information
-6. System removes profile information
-
-###### Exceptions
-(2) Owner chooses to exit profile
-
-(2.1) System does not delete information
-
-(2.2) System keeps the original profile information
-
-(2.3) Owner is returned to their profile
-
-(4) Owner chooses to exit profile
-
-(4.1) System does not get delete any information from profile
-
-(4.2) System keeps the original profile information
-
-(4.3) Owner is returned to their profile
-
-###### Related Artifacts
-US02.04.01 test case "testHasProfile", "testRemoveContactInformation", "testRemoveCityInformation"
-https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
-
-***
+## Case: View a Friend's Profile
 
 ###### Name
 ViewFriendsProfile
@@ -231,16 +185,14 @@ Owner/Borrower has a profile and is logged in
 Owner/Borrower was able to successfully view the profile of someone who is a "friend"
 
 ###### Basic Flow
-1. Owner/Borrower navigates to their profile, and selects their friends list
-2. System brings up list of owner/borrower's friends
-3. Owner/borrower selects the username of the friend whose profile they want to view
-4. System navigates to the profile of the selected friend
-5. Owner/borrower is able to view the profile of the selected friend
+1. User clicks My Profile->Friends from the Home Page
+2. App displays a list of the user's friends
+3. Owner/borrower clicks a friend's username from the list
+4. App displays the friend's profile
+5. User is able to view the profile of the selected friend
 
 ###### Exceptions
-(1) Owner/Borrower does not have any friends, therefore cannot view their profile
-(1.1) Dialog informs owner/borrower that they need to have friends in order to view a profile
-(1.2) Owner/borrower returned to their profile
+(2) Owner/Borrower does not have any friends, therefore cannot view their profile
 (4) The selected friend has not filled out their profile, therefore the owner/borrower cannot view their friends profile
 (4.1) The system directs the owner/borrower back to their own profile
 
