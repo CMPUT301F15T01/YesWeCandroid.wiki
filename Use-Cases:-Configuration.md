@@ -34,8 +34,7 @@ User's updated profile is saved to the system
 The user is unable to change their email
 
 ###### Related Artifacts
-US10.01.01
-[Test Case: ConfigurationTests.testEditProfile](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/main/java/ca/ualberta/trinkettrader/ConfigurationTests.java)
+US10.01.01, [Test case "testEditProfile"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/ConfigurationTests.java)
 
 ***
 
@@ -71,8 +70,7 @@ User is able to enable the photo download setting
 ###### Constraints
 
 ###### Related Artifacts
-US10.02.01
-[Test Case: ConfigurationTests.testEnablePhotoDownload](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/main/java/ca/ualberta/trinkettrader/ConfigurationTests.java)
+US10.02.01, [Test case "testEnablePhotoDownload"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/ConfigurationTests.java)
 
 ***
 
@@ -108,5 +106,4 @@ User is able to disable the photo download setting
 ###### Constraints
 
 ###### Related Artifacts
-US10.02.01
-[Test Case: ConfigurationTests.testDisablePhotoDownload](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/53b71f48949e8dfcb2b4ca27010a37c79e278543/app/src/main/java/ca/ualberta/trinkettrader/ConfigurationTests.java)
+US10.02.01, [Test case "testDisablePhotoDownload"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/ConfigurationTests.java)
