@@ -33,8 +33,7 @@ Dialog appears saying friend has been successfully added to be tracked.  Friend 
 (2.2) Owner is returned to re enter user name, or directed to screen to add a new friend
 
 ###### Related Artifacts
-US02.01.01, test case "testHasTrackedFriendsList", "testHasTrackedFriends", "testNumberOfTrackedFriends", "testAddTrackedFriend", "testRemoveTrackedFriend"
-https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+US02.01.01, [Test case "testHasTrackedFriendsList", "testHasTrackedFriends", "testNumberOfTrackedFriends", "testAddTrackedFriend", "testRemoveTrackedFriend"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
 
 ***
 
@@ -78,8 +77,7 @@ Dialog appears saying friend has been successfully added
 (6.1) Owner is directed to their Add Friend page, friend is not added
 
 ###### Related Artifacts
-US02.02.01, test case "testHasFriendsList", "testAddFriend"
-https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+US02.02.01, [Test case "testHasFriendsList", "testAddFriend"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
 
 ***
 
@@ -118,8 +116,7 @@ Dialog appears saying friend has been successfully removed
 (6.1) Owner is directed to their Remove Friend page, friend is not removed
 
 ###### Related Artifacts
-US02.03.01, test case "testHasFriendsList", "testRemoveFriend"
-https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+US02.03.01, [Test case "testHasFriendsList", "testRemoveFriend"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
 
 ***
 
@@ -159,8 +156,7 @@ Owner has created a profile
 (2.2) Owner is directed back to the main screen of the app
 
 ###### Related Artifacts
-US02.03.01 test case "testHasProfile", "testContactInformation", "testCityInformation"
-https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+US02.03.01, [Test case "testHasProfile", "testContactInformation", "testCityInformation"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
 
 ***
 
@@ -197,5 +193,4 @@ Owner/Borrower was able to successfully view the profile of someone who is a "fr
 (4.1) The system directs the owner/borrower back to their own profile
 
 ###### Related Artifacts
-US02.05.01 test case "testFriendHasProfile"
-https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java
+US02.05.01, [Test case "testFriendHasProfile"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
