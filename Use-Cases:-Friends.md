@@ -183,7 +183,7 @@ Owner/Borrower was able to successfully view the profile of someone who is a "fr
 ###### Basic Flow
 1. User clicks My Profile->Friends from the Home Page
 2. App displays a list of the user's friends
-3. Owner/borrower clicks a friend's username from the list
+3. User clicks a friend's username from the list
 4. App displays the friend's profile
 5. User is able to view the profile of the selected friend
 
