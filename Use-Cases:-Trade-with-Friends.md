@@ -20,24 +20,16 @@ Dialog appears saying that trade has officially been requested
 
 ###### Basic Flow
 1. Borrower finds an item they would like in a friends inventory
-2. Borrower chooses to propose a trade
-3. System directs the borrower to the trade screen
-4. Borrower fills in the field for who the trade is with, what item and quantity of the item they would like to obtain, and what they are offering in return
-5. Borrower chooses to set up trade
-6. System requests borrower to confirm that the fields were filled out correctly
-7. Borrower confirms information
-8. System saves information and sends the trade request and information to the Owner of the item(s)
-9. Borrower is given the choice to propose another trade or return to their profile
-10. System responds accordingly
+2. Borrower clicks the item
+3. App opens the details of the friend's item
+4. Borrower clicks the Begin Trade button
+5. App opens the Create-An-Offer page initialized with the selected item
+6. Borrower chooses item(s) to offer in return for the friend's item 
+7. Borrower clicks the Send Offer button
+8. App sends the trade request to the owner
+9. App returns to the friend's inventory
 
 ###### Exceptions
-(4) Borrower incorrectly fills out fields and item, or quantity of item, do not exist
-
-(4.1) System informs the borrower that their request is invalid, and the borrower is returned to correct the information
-
-(4.2) Owner corrects information and resubmits
-
-(4.3) Owner enters back into the basic flow
 
 ###### Related Artifacts
 US04.01.01, [Test case "testProposedTrade"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)
