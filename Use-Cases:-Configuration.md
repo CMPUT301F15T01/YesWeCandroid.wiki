@@ -61,7 +61,10 @@ User is able to enable the photo download setting
 ###### Basic Flow
 1. User clicks the My Profile button on the Home Page
 2. App displays the user's Profile page
-3. User clicks the Enable Photo Downloading checkbox and it is now checked
+3. User clicks the Edit button
+4. App displays the profile information as editable text
+5. User selects option to Enable Photo Downloading and to save this change
+6. App returns to the user's profile page, where Photo Download is shown as enabled 
 
 ###### Exceptions
 
@@ -97,7 +100,10 @@ User is able to disable the photo download setting
 ###### Basic Flow
 1. User clicks the My Profile button on the Home Page
 2. App displays the user's Profile page
-3. User clicks the Enable Photo Downloading checkbox and it is now unchecked
+3. User clicks the Edit button
+4. App displays the profile information as editable text
+5. User selects option to Disable Photo Downloading and to save this change
+6. App returns to the user's profile page, where Photo Download is shown as disabled
 
 ###### Exceptions
 
