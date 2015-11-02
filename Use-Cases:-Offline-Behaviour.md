@@ -19,13 +19,12 @@ Owner owns item. Owner registered and logged in before web outage. Owner has nav
 Owner is able to save new Item profile locally, data is stored locally, and data is integrated once their device is back online.
 
 ###### Basic Flow
-1. Owner selects option to add new item
-2. App displays form page to add new item
-3. Owner fills the form and selects button to save
-4. App displays dialog: ‘No connection, data will be displayed publically when back online’
-5. Owner confirms/accepts seeing this dialog.
-6. ...time passes…
-7. App pushes the stored data online, seamlessly, when connection is found
+1. Owner is in their inventory and clicks the Add Item button from the settings menu
+2. User enters the item's details
+3. User clicks the Confirm button
+4. App displays dialog: ‘No connection, data will be displayed publicly when back online’
+5. Owner confirms/accepts seeing this dialog
+6. App pushes the stored data online, seamlessly, when connection is found
 
 ###### Exceptions
 
@@ -65,8 +64,7 @@ Owner is able to save new Item profile locally, and data is integrated once thei
 3. Owner fills the form and selects button to save
 4. App notifies Owner: ‘No connection, offer will be sent to owner when connection returns’
 5. Owner confirms/accepts seeing this dialog
-6. ...time passes...
-7. App pushes the stored data online, seamlessly, when connection is found
+6. App pushes the stored data online, seamlessly, when connection is found
 
 ###### Exceptions
 
