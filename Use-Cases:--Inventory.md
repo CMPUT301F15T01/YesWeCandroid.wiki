@@ -22,7 +22,7 @@ Dialog appears saying item has been successfully added.  Item now has a profile 
 1. Owner is in their inventory and clicks the Add Item button from the settings menu
 2. Enter the item's details (name, quantity, brief description, quality rating, category, if it is to be shared)
 3. Optionally: upload a picture of the item
-4. Click Add
+4. Owner clicks the Confirm button
 5. Dialog appears saying that item has been successfully added
 6. Accept dialog saying item has been successfully added
 
@@ -242,7 +242,7 @@ Item and its profile are updated on the app
 2. App displays all information the owner has entered about the item
 3. User selects Edit Item option
 4. App displays item's information in an editable format
-5. User changes any information about the item they want
+5. User changes any information about the item they want and clicks Confirm button
 6. A dialog appears notifying the user that item's details were successfully updated
 7. The user dismisses the dialog
 8. The app returns to the static profile of the item, now showing its new information
