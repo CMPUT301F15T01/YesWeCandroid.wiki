@@ -19,18 +19,18 @@ Owner is registered and logged in. Owner owns item and has made a profile for th
 Photograph is uploaded and visible on the Item’s profile page.
 
 ###### Basic Flow
-1. Owner clicks button to upload photo
-2. App prompts Owner to either (2.1) Take a picture or (2.2) Use an existing picture from the owner’s library
-3. (2.1)  Owner takes a picture - go to step 3
-4. (2.2) Owner chooses photo from library - go to step 4
+1. Owner is in the Add Item page and clicks the Upload Picture button
+2. App displays a prompt to either: take a picture (go to step 3), or use an existing picture (go to step 4)
+3. Owner takes a picture using the phone's camera - go to step 5
+4. Owner chooses photo from library - go to step 6
 5. App prompts owner to confirm or retake the picture
-6. Owner confirms photo - go to 4
-7. Owner wants to retake photo - go to 2.1
+6. Owner confirms photo - go to step 8
+7. Owner wants to retake photo - go to step 3
 8. App verifies that size of photo < 65536 bytes
 9. App uploads the picture to be visible from the item’s profile page
 
 ###### Exceptions
-(4.1) Size of Photo too large - ask the owner to retake photo at lower resolution, return to step 2.1
+(4.1) Size of Photo too large - ask the owner to retake photo at lower resolution and return to step 3
 
 ###### Qualities
 
@@ -63,8 +63,10 @@ Owner is registered and logged in. Owner owns item and has made a profile for th
 Photograph is visible to owner.
 
 ###### Basic Flow
-1. Owner selects picture to view
-2. App displays picture of item
+1. Owner selects an item from the inventory
+2. App displays the item details, including the picture
+3. Owner clicks the picture
+4. App displays the picture
 
 ###### Exceptions
 
@@ -135,15 +137,17 @@ Item profile already has poor image. Owner is on item page.
 Item photo has been deleted.
 
 ###### Basic Flow
-1. Owner clicks button to edit item profile
-2. App opens editable screen
-3. Owner selects option to delete current photo
-4. App prompts owner to confirm photo deletion
-5. Owner says yes - go to step 5
-6. Owner says no - stop the use case
-7. App deletes the photo and returns the generic photo placeholder image into its place
+1. Owner clicks an item in the inventory
+2. App opens item details
+3. Owner clicks the Edit Item button
+4. Owner clicks the Delete Photo button
+5. App prompts owner to confirm photo deletion
+6. Owner confirms deletion
+7. App deletes the photo and inserts a generic photo placeholder image into its place
 
 ###### Exceptions
+(6) Owner cancels deletion
+(6.1) App returns to the Edit Item page and the photo is still present
 
 ###### Qualities
 This use case can be combined with previous to make the ‘retake’ photo option available.
