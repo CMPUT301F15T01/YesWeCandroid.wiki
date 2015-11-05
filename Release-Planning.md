@@ -70,7 +70,7 @@
     <td nowrap="nowrap">UML plan of app with group</td>
     <td>Offline functionality (US09)</td>
     <td>Offline functionality (and trades) (US09)</td>
-    <td nowrap="nowrap">Implement UI tests that pass for Trade With Friends: US04.01.01, US04.03.01, US04.04.01, US04.05.01, US04.06.01. These correspond to the following Use Cases: SuggestTrade, EditTrade, DeleteTrade.</td>
+    <td nowrap="nowrap">Implement UI tests that pass for Trade With Friends: \nUS04.01.01, US04.03.01, US04.04.01, US04.05.01, US04.06.01. These correspond to the following Use Cases: SuggestTrade, EditTrade, DeleteTrade.</td>
     <td>Integration of database and trading (US04.09.01, US04.08.01)</td>
     <td nowrap="nowrap">Integration of database and trading (US09.02.01)</td>
     <td nowrap="nowrap">Integration</td>
