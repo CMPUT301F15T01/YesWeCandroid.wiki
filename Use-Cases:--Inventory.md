@@ -65,29 +65,23 @@ Owner has a profile and is logged in, owner owns item
 Dialog appears saying item has been successfully removed.  Item's profile is no longer on the app.
 
 ###### Basic Flow
-1. Owner is in their Inventory and clicks Remove Items from the settings menu
-2. Select item to remove from the inventory using a checkbox next to the item name
-3. If there is more than one of that item, owner selects quantity to remove
-4. Owner presses clicks the Remove button
-5. Dialog appears prompting owner to confirm removal
-6. Owner clicks Confirm
+1. Owner is in their Inventory and clicks on the item they want to remove
+2. The item's details page is displayed
+3. Owner clicks the Delete Item button
+4. Dialog appears prompting owner to confirm removal
+5. Owner clicks Confirm
 
 ###### Exceptions
-(1) Owner has no items in their inventory
 
-(1.1) A dialog appears notifying the owner that they have no items in their inventory to delete
+(3) Item is currently active in a trade
 
-(1.2) After accepting the dialog, the user is directed to their (empty) inventory page
+(3.1) Dialog appears notifying owner that item is active in a trade and that the trade must be resolved prior to deletion.
 
-(2) Item is currently active in a trade
+(3.2) Owner is directed to their trades page.
 
-(2.1) Dialog appears notifying owner that item is active in a trade and that the trade must be resolved prior to deletion.
+(5) Owner presses cancel
 
-(2.2) Owner is directed to their trades page.
-
-(6) Owner presses cancel
-
-(6.1) Owner is directed to their inventory page.  The item is not removed.
+(5.1) Dialog disappears and the item details page is still displayed.  The item is not removed.
 
 ###### Related Artifacts
 US01.01.01, US01.05.01, [Test case "testRemoveItem"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
@@ -254,45 +248,6 @@ Item and its profile are updated on the app
 
 ###### Related Artifacts
 US01.04.01, US01.01.01, [Test case "testShareSettings", "testChangeItemName", "testChangeItemQuantity", "testChangeItemquality", "testChangeItemDescription", "testChangeItemCategory"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
-
-***
-
-## Case: Batch Delete Items From Inventory
-
-###### Name:
-BatchDeleteItemsInInventory
-
-###### Participating Actors
-Owner
-
-###### Goal
-Delete one or more items from the user's inventory
-
-###### Trigger
-Owner wants to quickly remove some items from their inventory
-
-###### Precondition
-Owner has a profile and is logged in, there is at least one item in the user's inventory
-
-###### Postcondition
-Item(s) are removed from the user's inventory
-
-###### Basic Flow
-1. User views their inventory and selects Remove Items from the settings menu
-2. User selects the item(s) they wish to delete using checkboxes next to each item
-3. A dialog appears asking the user to confirm the deletion
-4. The user accepts the dialog
-5. A dialog appears notifying the user the deletion was successful
-6. The user dismisses the dialog
-7. The app displays the user's inventory, the removed items are no longer there
-
-###### Exceptions
-(1) Owner has no items in their inventory - same as use case RemoveItemFromInventory
-
-(2) If an item has a quantity greater than 1, all items that type are removed.  The user is not prompted to choose how many should be removed.
-
-###### Related Artifacts
-US01.05.01, [Test case "testBatchItemRemoval"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
 
 ***
 
