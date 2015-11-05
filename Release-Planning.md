@@ -70,7 +70,7 @@
     <td nowrap="nowrap">UML plan of app with group</td>
     <td>Offline functionality (US09)</td>
     <td>Offline functionality (and trades) (US09)</td>
-    <td nowrap="nowrap">Integration</td>
+    <td nowrap="nowrap">Inasdfadtegration</td>
     <td>Integration of database and trading (US04.09.01, US04.08.01)</td>
     <td nowrap="nowrap">Integration of database and trading (US09.02.01)</td>
     <td nowrap="nowrap">Integration</td>
