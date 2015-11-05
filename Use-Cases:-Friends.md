@@ -1,7 +1,7 @@
 ## Case: Track a Friend
 
 ###### Name
-TrackFriends
+TrackFriend
 
 ###### Participating Actors
 Owner
