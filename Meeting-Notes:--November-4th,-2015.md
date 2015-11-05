@@ -34,5 +34,6 @@ Blocking:  other assignments
   - Update release plan with more specific user stories  
 - Dump local data to JSON file (like LonelyTwitter)  
 - JavaDocs for any public method or any method used by other classes  
+  - Everyone make their own comments
 - Need to make Re-use Statement for any code or APIs etc that we've used    
 - Update UML!!  
