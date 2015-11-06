@@ -57,11 +57,11 @@
   <tr>
     <td nowrap="nowrap">Kirsten</td>
     <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
-    <td nowrap="nowrap">Trades ()</td>
+    <td nowrap="nowrap">Trades (US04.06.01,US04.05.01)</td>
     <td nowrap="nowrap">Trades (US04.08.01, US04.09.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Notification of Completed Trade - email (US04.07.01)</td>
-    <td nowrap="nowrap">Integration of database and trading ()</td>
+    <td nowrap="nowrap">Integration of database and trading and items (US09.02.01, US09.01.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
@@ -72,7 +72,7 @@
     <td nowrap="nowrap"> Trades (US04.03.01, US04.04.01)</td>
     <td nowrap="nowrap">Implement UI tests that pass for Friends: US02.01.01, US02.04.01, US02.05.01) These correspond to the following Use Cases: Track a Friend, View Profile, View a Friends Profile</td>
     <td nowrap="nowrap">Notification of New Trades (US04.02.01)</td>
-    <td nowrap="nowrap">Integration of database and trading (US09.02.01)</td>
+    <td nowrap="nowrap">Integration of database and trading (US09.03.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
