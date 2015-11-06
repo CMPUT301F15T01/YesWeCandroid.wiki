@@ -1,41 +1,75 @@
-## Case: Attach Photograph
+## Case: Attach New Photograph
 
 ###### Name
-AttachPhotograph
+AttachNewPhotograph
 
 ###### Participating Actors
 Owner
 
 ###### Goal
-Attach photograph to an Item’s profile.
+Take a new photograph with the camera and add it to an item’s profile.
 
 ###### Trigger
-Owner wishes to give more detail about the item with a photograph.
+Owner wishes to take a picture and add it to an item's profile.
 
 ###### Precondition
-Owner is registered and logged in. Owner owns item and has made a profile for the item already. The owner is on the Item’s profile page.
+Owner is registered and logged in. Owner owns an item and is on the add or edit item page of the item in question.
 
 ###### Postcondition
-Photograph is uploaded and visible on the Item’s profile page.
+Photograph is attached to the item.
 
 ###### Basic Flow
-1. Owner is in the Add Item page and clicks the Upload Picture button
-2. App displays a prompt to either: take a picture (go to step 3), or use an existing picture (go to step 4)
-3. Owner takes a picture using the phone's camera - go to step 5
-4. Owner chooses photo from library - go to step 6
-5. App prompts owner to confirm or retake the picture
-6. Owner confirms photo - go to step 8
-7. Owner wants to retake photo - go to step 3
-8. App verifies that size of photo < 65536 bytes
-9. App uploads the picture to be visible from the item’s profile page
+1. Owner is in the Add or Edit Item page and clicks the Take Picture button
+2. App open the camera and prompts the user to take a picture
+3. Owner takes a picture
+4. App prompts owner to confirm or retake the picture
+5. Owner confirms
+6. App returns to the Add or Edit Item page
+7. Owner clicks save
+8. App attaches photograph to item
 
 ###### Exceptions
-(4.1) Size of Photo too large - ask the owner to retake photo at lower resolution and return to step 3
+(6) Size of Photo is greater than 65536 bytes
 
-###### Qualities
+(6.1) App informs user that photo is too large and returns to the Add or Edit Item page
 
-###### Constraints
-Image file must be under 65536 bytes.
+###### Related Artifacts
+US06.01.01, [Test case "testAttachPhotograph"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
+
+***
+
+## Case: Attach Existing Photograph
+
+###### Name
+AttachExistingPhotograph
+
+###### Participating Actors
+Owner
+
+###### Goal
+Add an existing photograph to an item’s profile.
+
+###### Trigger
+Owner wishes to add an existing photograph to an item's profile.
+
+###### Precondition
+Owner is registered and logged in. Owner owns an item and is on the add or edit item page of the item in question.
+
+###### Postcondition
+Photograph is attached to the item.
+
+###### Basic Flow
+1. Owner is in the Add or Edit Item page and clicks the Picture Library button
+2. App open the picture library and prompts the user to select a picture
+3. Owner selects a picture
+4. App returns to the Add or Edit Item page
+5. Owner clicks save
+6. App attaches photograph to item
+
+###### Exceptions
+(6) Size of Photo is greater than 65536 bytes
+
+(6.1) App informs user that photo is too large and returns to the Add or Edit Item page
 
 ###### Related Artifacts
 US06.01.01, [Test case "testAttachPhotograph"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
@@ -51,27 +85,22 @@ ViewPhotograph
 Owner
 
 ###### Goal
-View photograph to an Item’s profile.
+View photograph on an item’s profile.
 
 ###### Trigger
-Owner wishes to view item's photograph.
+Owner wishes to view a photograph attached to an item.
 
 ###### Precondition
-Owner is registered and logged in. Owner owns item and has made a profile for the item already. The owner is on the Item’s profile page. Photograph is uploaded on item's profile.
+Owner is registered and logged in. Owner owns item and has made a profile for the item already. The owner is the inventory page. At least one photograph is in the item's profile.
 
 ###### Postcondition
-Photograph is visible to owner.
+All photographs attached to the item are visible to owner.
 
 ###### Basic Flow
 1. Owner selects an item from the inventory
-2. App displays the item details, including the picture
-3. Owner clicks the picture
-4. App displays the picture
+2. App displays the item details, including all pictures attached to the item
 
 ###### Exceptions
-
-###### Constraints
-Image file must be under 65536 bytes.
 
 ###### Related Artifacts:
 US06.02.01, [Test case "testViewPhotograph"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
@@ -106,8 +135,6 @@ Photograph's size is visible to owner.
 
 ###### Exceptions
 
-###### Qualities
-
 ###### Constraints
 Image file must be under 65536 bytes.
 
@@ -125,34 +152,24 @@ DeleteItemPhotos
 Owner
 
 ###### Goal
-Owner will delete poor image of item.
+Owner will delete a photograph attached to an item.
 
 ###### Trigger
-Current image is blurry/incorrect/poor quality.
+Owner wishes to delete a photograph attached to an item.
 
 ###### Precondition
-Item profile already has poor image. Owner is on item page.
+Item profile has at least one photograph. Owner is on the add or edit item page of the item in question.
 
 ###### Postcondition
-Item photo has been deleted.
+Item no longer has the photograph attached to it has been deleted.
 
 ###### Basic Flow
-1. Owner clicks an item in the inventory
-2. App opens item details
-3. Owner clicks the Edit Item button
-4. Owner clicks the Delete Photo button
-5. App prompts owner to confirm photo deletion
-6. Owner confirms deletion
-7. App deletes the photo and inserts a generic photo placeholder image into its place
+1. Owner is in the Add or Edit Item page and clicks the Delete Picture button
+2. App informs owner photo has been removed
+5. Owner clicks save
+6. App removes photograph from item
 
 ###### Exceptions
-(6) Owner cancels deletion
-(6.1) App returns to the Edit Item page and the photo is still present
-
-###### Qualities
-This use case can be combined with previous to make the ‘retake’ photo option available.
-
-###### Constraints
 
 ###### Related Artifacts:
 US06.03.01, [Test case "testDeletePhotoGraph"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
@@ -168,31 +185,24 @@ ManuallyChoosePhotosToDownloadIfPhotoDownloadDisabled
 Borrower
 
 ###### Goal
-Borrower wants to choose which photos to download if photo download is disabled.
+Borrower will download an item's photo so that it is visible to them.
 
 ###### Trigger
-Selecting photos.
+Borrower wants to view an item's photo if photo download is disabled.
 
 ###### Precondition
-Borrower is registered and logged in. They are on the item's profile page, where the photos are showing.
+Borrower is registered and logged in. Borrower is on item in question's profile page.
 
 ###### Postcondition
-Borrower has downloaded the photos he has chosen.
+Borrower is able to view an item's photo even though photo download is disabled.
 
 ###### Basic Flow
-1. Borrower selects option to choose which photos to download
-2. App opens photo selection page
-3. Borrower selects the photos they want to download
-4. App downloads and saves photo to borrowers photographs collection
-5. App displays message of download success
+1. Borrower selects item placeholder photo
+2. App downloads photo and displays to borrower
 
 ###### Exceptions
-4. User doesn't have enough memory to save photos
-4.1 App notifies user of insufficient memory and exits operation
-
-###### Qualities
-
-###### Constraints
+2. App is unable to download photo
+4.1 App notifies borrower that download was unsuccessful
 
 ###### Related Artifacts:
 US06.05.01, [Test case "testManuallyChoosePhotosToDownloadIfPhotoDownloadDisabled"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/PhotographsOfItemsTests.java)
@@ -208,21 +218,20 @@ DisablePhotoDownload
 Borrower
 
 ###### Goal
-Borrower doesn’t want to waste data on downloading sub-par photos.
+Prevent the app from downloading photographs attached to items by default.
 
 ###### Trigger
-'Toggle-able' option in settings.
+Borrower doesn't want to downloading item photographs.
 
 ###### Precondition
-Borrower is registered and logged in. They are on their app’s settings page and photo download is enabled.
+Borrower is registered and logged in. They are on the settings page and photo download is enabled.
 
 ###### Postcondition
-They are able to disable the photo download setting.
+App does not download photographs attached to items by default anymore.
 
 ###### Basic Flow
 1. Borrower selects option to disable photo download
-2. App responds with prompt saying that photo download has been disabled
-3. App changes setting
+2. App changes setting
 
 ###### Exceptions
 
