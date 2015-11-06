@@ -49,7 +49,7 @@
     <td nowrap="nowrap">Make friends (dummy, offline "friends") (US02)</td>
     <td nowrap="nowrap">Friends UI/Searching friends (US02)</td>
     <td > Offline activity (USO2.02.01, US02.03.01) Uses cases: Add a Friend, Remove a Friend</td>
-    <td nowrap="nowrap">Integration of database and friends, make data persitant</td>
+    <td nowrap="nowrap">Integration of database and friends</td>
     <td>Integration of database and friends (US02.01.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
@@ -72,14 +72,14 @@
     <td>Offline functionality (and trades) (US09)</td>
     <td>Implement UI tests that pass for Friends: US02.01.01, US02.04.01, US02.05.01) These correspond to the following Use Cases: Track a Friend, View Profile, View a Friends Profile</td>
     <td>Integration of database and trading (US04.09.01, US04.08.01)</td>
-    <td nowrap="nowrap">Integration of database and trading, make data persistant (US09.02.01)</td>
+    <td nowrap="nowrap">Integration of database and trading (US09.02.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
 </table>
 
 ### Notes:
-Our goal is to get the offline behaviour working for Part 4, and the networking behaviour for Part 5.  
+Our goal is to get the offline behaviour working for Part 4, and the networking behaviour and making data persistent for Part 5.  
 
 Integration includes ensuring all parts of the app are connected and function together, and making layouts uniform.
 
