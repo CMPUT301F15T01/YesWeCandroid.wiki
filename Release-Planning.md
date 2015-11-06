@@ -12,18 +12,18 @@
   </tr>
   <tr>
     <td nowrap="nowrap">Andrea</td>
-    <td nowrap="nowrap">UML plan of app with group</td>
-    <td>Make inventory items functionality (US01.03.01, US01.04.01, US01.05.01, US01.06.01)</td>
+    <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
+    <td nowrap="nowrap">Make inventory items functionality (US01.03.01, US01.04.01, US01.05.01, US01.06.01)</td>
     <td nowrap="nowrap">Make Inventory "container" (US01.01.01, US01.02.01, US01.07.01)</td>
     <td nowrap="nowrap">Integration</td>
-    <td>Integration of database and items/inventory (US09.01.01, US09.03.01, US03.02.01)</td>
-    <td>Integration of database and items/inventory (US03.01.01, US03.02.01, US01.03.01)</td>
+    <td nowrap="nowrap">Integration of database and items/inventory (US09.01.01, US09.03.01, US03.02.01)</td>
+    <td nowrap="nowrap">Integration of database and items/inventory (US03.01.01, US03.02.01, US01.03.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
     <td nowrap="nowrap">Anju</td>
-    <td nowrap="nowrap">UML plan of app with group</td>
+    <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
     <td nowrap="nowrap">Searching items functionality (US03)</td>
     <td nowrap="nowrap">Configuration (US10)</td>
     <td nowrap="nowrap">Integration</td>
@@ -34,44 +34,44 @@
   </tr>
   <tr>
     <td nowrap="nowrap">Dylan</td>
-    <td nowrap="nowrap">UML plan of app with group</td>
-    <td nowrap="nowrap">Single Picture functionality (US06.01.01; US06.02.01; US06.03.01)</td>
-    <td>Multiple Pictures functionality (US06.01.01; US06.02.01; US06.03.01; US06.04.01; US06.05.01)</td>
+    <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
+    <td nowrap="nowrap">Write tests for working with a single offline photograph on an item (US06.01.01; US06.02.01; US06.03.01)</td>
+    <td nowrap="nowrap">Implement for working with a single offline photograph on an item (US06.01.01; US06.02.01; US06.03.01)</td>
     <td nowrap="nowrap">Integration</td>
-    <td nowrap="nowrap">Database structure and implementation</td>
-    <td nowrap="nowrap">Database structure and implementation</td>
+    <td nowrap="nowrap">Write tests and partially implement working with multiple online photograph on an item (US06.01.01; US06.02.01; US06.03.01; US06.04.01; US06.05.01)</td>
+    <td nowrap="nowrap">Finish implementing working with multiple online photograph on an item (US06.01.01; US06.02.01; US06.03.01; US06.04.01; US06.05.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
     <td nowrap="nowrap">Jenna</td>
-    <td nowrap="nowrap">UML plan of app with group</td>
+    <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
     <td nowrap="nowrap">Make friends (dummy, offline "friends") (US02)</td>
     <td nowrap="nowrap">Friends UI/Searching friends (US02)</td>
-    <td > Implement UI tests that pass for Friends:US02.02.01, US02.03.01 Uses cases: Add a Friend, Remove a Friend</td>
+    <td nowrap="nowrap"> Implement UI tests that pass for Friends:US02.02.01, US02.03.01 Uses cases: Add a Friend, Remove a Friend</td>
     <td nowrap="nowrap">Integration of database and friends</td>
-    <td>Integration of database and friends (US02.01.01)</td>
+    <td nowrap="nowrap">Integration of database and friends (US02.01.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
     <td nowrap="nowrap">Kirsten</td>
-    <td nowrap="nowrap">UML plan of app with group</td>
-    <td>Trades (US04)</td>
-    <td>Trading funcitonality (US04)</td>
+    <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
+    <td nowrap="nowrap">Trades (US04)</td>
+    <td nowrap="nowrap">Trading funcitonality (US04)</td>
     <td nowrap="nowrap">Integration</td>
-    <td>Integration with users and databases (authenticating) (US10.02.01)</td>
-    <td>Integration with users and databases (authenticating)</td>
+    <td nowrap="nowrap">Integration with users and databases (authenticating) (US10.02.01)</td>
+    <td nowrap="nowrap">Integration with users and databases (authenticating)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
   <tr>
     <td nowrap="nowrap">Raghav</td>
-    <td nowrap="nowrap">UML plan of app with group</td>
-    <td>Offline functionality (US09)</td>
-    <td>Offline functionality (and trades) (US09)</td>
-    <td>Implement UI tests that pass for Friends: US02.01.01, US02.04.01, US02.05.01) These correspond to the following Use Cases: Track a Friend, View Profile, View a Friends Profile</td>
-    <td>Integration of database and trading (US04.09.01, US04.08.01)</td>
+    <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
+    <td nowrap="nowrap">Offline functionality (US09)</td>
+    <td nowrap="nowrap">Offline functionality (and trades) (US09)</td>
+    <td nowrap="nowrap">Implement UI tests that pass for Friends: US02.01.01, US02.04.01, US02.05.01) These correspond to the following Use Cases: Track a Friend, View Profile, View a Friends Profile</td>
+    <td nowrap="nowrap">Integration of database and trading (US04.09.01, US04.08.01)</td>
     <td nowrap="nowrap">Integration of database and trading (US09.02.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
