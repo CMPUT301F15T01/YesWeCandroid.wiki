@@ -1,3 +1,5 @@
+We used the official Android Developer Documentation in addition to the official Java Documentation during the creation of this project.  Android is licensed under the Apache 2 licence.
+
 In the completion of this project the following resources were used:
 
 - Axarydax; http://stackoverflow.com/questions/4896223/how-to-get-an-uri-of-an-image-resource-in-android; 2015-11-05
