@@ -26,8 +26,9 @@
     <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
     <td nowrap="nowrap">Searching items functionality (US03)</td>
     <td nowrap="nowrap">Configuration (US10)</td>
-    <td nowrap="nowrap">Configuration (US10.01.01, US10.02.01)</td>
-    <td nowrap="nowrap">Integration of search and database</td>
+    <td nowrap="nowrap">Configuration (US10.01.01, US10.02.01) - ability to toggle setting</td>
+    <td nowrap="nowrap">Configuration (US10.01.01, US10.02.01)- enable download from network. 
+Integration of search and database</td>
     <td nowrap="nowrap">Integration of search and database</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
