@@ -11,3 +11,4 @@ In the completion of this project the following resources were used:
 - mad; http://stackoverflow.com/questions/2169649/get-pick-an-image-from-androids-built-in-gallery-app-programmatically; 2015-11-05
 - PC.; http://stackoverflow.com/questions/9113895/how-to-check-if-an-imageview-is-attached-with-image-in-android; 2015-11-01
 - SLaks; http://stackoverflow.com/questions/3064423/in-java-how-to-easily-convert-an-array-to-a-set; 2015-10-30
+- LonelyTwitter; https://github.com/joshua2ua/lonelyTwitter; 2015-10-30
