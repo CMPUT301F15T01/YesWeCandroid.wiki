@@ -48,7 +48,7 @@
     <td nowrap="nowrap">UML plan of app with group</td>
     <td nowrap="nowrap">Make friends (dummy, offline "friends") (US02)</td>
     <td nowrap="nowrap">Friends UI/Searching friends (US02)</td>
-    <td > Offline activity (USO2.02.01, US02.03.01) Uses cases: Add a Friend, Remove a Friend</td>
+    <td > Implement UI tests that pass for Friends:US O2.02.01, US02.03.01 Uses cases: Add a Friend, Remove a Friend</td>
     <td nowrap="nowrap">Integration of database and friends</td>
     <td>Integration of database and friends (US02.01.01)</td>
     <td nowrap="nowrap">Integration</td>
