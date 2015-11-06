@@ -60,8 +60,8 @@
     <td nowrap="nowrap">Trades (US04)</td>
     <td nowrap="nowrap">Trading funcitonality (US04)</td>
     <td nowrap="nowrap">Integration</td>
-    <td nowrap="nowrap">Integration with users and databases (authenticating) (US10.02.01)</td>
-    <td nowrap="nowrap">Integration with users and databases (authenticating)</td>
+    <td nowrap="nowrap">Notification of Completed Trade - email (US04.07.01)</td>
+    <td nowrap="nowrap">Offline Behaviour ()</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
