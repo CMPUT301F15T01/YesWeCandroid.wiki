@@ -35,11 +35,11 @@
   <tr>
     <td nowrap="nowrap">Dylan</td>
     <td nowrap="nowrap">Help create UML plan for the entirety of the app</td>
-    <td nowrap="nowrap">Write tests for working with a single offline photograph on an item (US06.01.01; US06.02.01; US06.03.01)</td>
-    <td nowrap="nowrap">Implement for working with a single offline photograph on an item (US06.01.01; US06.02.01; US06.03.01)</td>
+    <td nowrap="nowrap">Write tests for working with a single offline photograph per item (US06.01.01; US06.02.01; US06.03.01)</td>
+    <td nowrap="nowrap">Implement for working with a single offline photograph per item (US06.01.01; US06.02.01; US06.03.01)</td>
     <td nowrap="nowrap">Integration</td>
-    <td nowrap="nowrap">Write tests and partially implement working with multiple online photograph on an item (US06.01.01; US06.02.01; US06.03.01; US06.04.01; US06.05.01)</td>
-    <td nowrap="nowrap">Finish implementing working with multiple online photograph on an item (US06.01.01; US06.02.01; US06.03.01; US06.04.01; US06.05.01)</td>
+    <td nowrap="nowrap">Write tests and partially implement working with multiple online photograph per item (US06.01.01; US06.02.01; US06.03.01; US06.04.01; US06.05.01)</td>
+    <td nowrap="nowrap">Finish implementing working with multiple online photograph per item (US06.01.01; US06.02.01; US06.03.01; US06.04.01; US06.05.01)</td>
     <td nowrap="nowrap">Integration</td>
     <td nowrap="nowrap">Catch Up Time!</td>
   </tr>
