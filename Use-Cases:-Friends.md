@@ -10,30 +10,26 @@ Owner
 Track people that the owner knows by adding a textual user name
 
 ###### Trigger
-Owner goes to their profile and chooses to track a friend
+Owner goes to their friends and goes to a friends profile
 
 ###### Precondition
 Owner has a profile and is logged in, and is friends with the friend they would like to track.
 
 ###### Postcondition
-Dialog appears saying friend has been successfully added to be tracked.  Friend is now listed under "friends" and can be tracked.
+Radio button shows friend as tracked. Friend is now listed in the tracked friends.
 
 ###### Basic Flow
-1. From the Home Page, owner clicks My Profile->Friends
-2. Owner enters the textual user name of the friend that the owner would like to track into the Track Friends input box
-3. Owner clicks the Track Friend button
-4. Dialog appears saying that the friend has successfully been tracked
-5. Accept dialog saying friend has been successfully tracked
+1. From the Home Page, owner clicks Friends button
+2. Owner clicks on the name of the friend they would like to track
+3. System navigates to the friends profile
+5. Owner clicks the radio button to set the friend as tracked
+4. Radio button shows friend as tracked
+5. Friend is now added under tracked friends as well as friends
 
-###### Exceptions
-(2) That user name entered has a typo.
-
-(2.1) Dialog will display an error message, prompting owner to check for typo
-
-(2.2) Owner is returned to re enter user name, or directed to screen to add a new friend
+###### Exceptions   
 
 ###### Related Artifacts
-US02.01.01, [Test case "testHasTrackedFriendsList", "testHasTrackedFriends", "testNumberOfTrackedFriends", "testAddTrackedFriend", "testRemoveTrackedFriend"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
+US02.01.01, [Test case "testTrackFriendUI"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
 
 ***
 
@@ -49,35 +45,28 @@ Owner
 Add a friend to friends list
 
 ###### Trigger
-Owner goes to profile and selects "add friend"
+Owner goes to friends list and enters the name of the friend they want to add, then clicks "find friend"
 
 ###### Precondition
 Owner has a profile and is logged in
 
 ###### Postcondition
-Dialog appears saying friend has been successfully added
+Friend appears in friends list
 
 ###### Basic Flow
-1. From the Home Page, owner clicks My Profile->Friends
+1. From the Home Page, owner clicks Friends
 2. Owner enters the username into the Find Friend input box 
 3. Owner clicks the Find Friend button
-4. Dialog appears prompting owner to confirm to add the entered username as a friend
-6. Owner confirms
-7. Dialog appears notifying owner that friend has been added
+4. The friend is added and appears in the friends list
+
 
 ###### Exceptions
-(2) Username entered is not valid
+(2) Username entered is already in friends list
 
-(2.1) Dialog appears notifying owner that the entered username was not valid
-
-(2.2) Owner is directed back to the Add Friend page
-
-(6) Owner presses cancel
-
-(6.1) Owner is directed to their Add Friend page, friend is not added
+(2.1) duplicate friend is not added   
 
 ###### Related Artifacts
-US02.02.01, [Test case "testHasFriendsList", "testAddFriend"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
+US02.02.01, [Test case "testAddFriendUI"] (https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
 
 ***
 
@@ -93,70 +82,57 @@ Owner
 Remove a friend from the friends list
 
 ###### Trigger
-Owner goes to profile and selects "remove friend"
+Owner goes to friends list and clicks on friends name, the selects "remove friend" in the friends profile   
 
 ###### Precondition
 Owner has a profile and is logged in
 
 ###### Postcondition
-Dialog appears saying friend has been successfully removed
+Friend is removed from friends list, and owner is directed back to friends list   
 
 ###### Basic Flow
-1. From the Home Page, owner clicks My Profile->Friends
-2. Owner clicks Remove Friends from the settings menu
-3. App displays checkboxes next to the name of each friend
-4. Owner selects the friend(s) to remove
-5. Owner clicks the Remove button
-6. Dialog appears prompting owner to confirm to remove the friend(s)
-7. Dialog appears notifying owner that the friend(s) is removed
+1. From the Home Page, owner clicks Friends
+2. Owner clicks on the friend in the friend list that they want to remove
+3. App displays the friends profile   
+4. Owner clicks "remove friend"   
+6. Friend is removed from friends list   
+7. Owner is directed back to friends list   
 
-###### Exceptions
-(6) Owner presses cancel
-
-(6.1) Owner is directed to their Remove Friend page, friend is not removed
+###### Exceptions   
 
 ###### Related Artifacts
-US02.03.01, [Test case "testHasFriendsList", "testRemoveFriend"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
+US02.03.01, [Test case "testRemoveFriendUI"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
 
 ***
 
-## Case: Make a Profile
+## Case: View Profile
 
 ###### Name
-MakeProfile
+ViewProfile
 
 ###### Participating Actors
 Owner
 
 ###### Goal
-Create a profile that will be able to be viewed by friends
+Owner views their profile
 
 ###### Trigger
-Owner navigates to their profile, but has not yet filled out any information
+Owner selects "profile" from homepage   
 
 ###### Precondition
 Owner is logged in
 
 ###### Postcondition
-Owner has created a profile
+Owner viewed profile
 
 ###### Basic Flow
-1. Owner clicks My Profile button from the Home Page
-2. System informs them that they do not have any profile information and directs them to fill it in
-3. Owner fills in their profile information including contact information and city, then chooses to save
-4. System dialog asks the owner to confirm their information
-5. Owner confirms information
-6. System stores profile information
+1. Owner selects "profile" button from the Home Page
+2. App directs owner to their profile 
 
 ###### Exceptions
-(2) Owner chooses to exit profile
-
-(2.1) System does not get any information to save in profile
-
-(2.2) Owner is directed back to the main screen of the app
 
 ###### Related Artifacts
-US02.03.01, [Test case "testHasProfile", "testContactInformation", "testCityInformation"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
+US02.04.01, [Test case "testViewProfileUI"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
 
 ***
 
@@ -181,16 +157,13 @@ Owner/Borrower has a profile and is logged in
 Owner/Borrower was able to successfully view the profile of someone who is a "friend"
 
 ###### Basic Flow
-1. User clicks My Profile->Friends from the Home Page
+1. User selects the "Friends" button from the Home Page
 2. App displays a list of the user's friends
 3. User clicks a friend's username from the list
-4. App displays the friend's profile
-5. User is able to view the profile of the selected friend
+4. App displays the friend's profile   
 
 ###### Exceptions
 (2) Owner/Borrower does not have any friends, therefore cannot view their profile
-(4) The selected friend has not filled out their profile, therefore the owner/borrower cannot view their friends profile
-(4.1) The system directs the owner/borrower back to their own profile
 
 ###### Related Artifacts
-US02.05.01, [Test case "testFriendHasProfile"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
+US02.05.01, [Test case "testViewFriendProfileUI"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/FriendsTests.java)
