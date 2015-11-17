@@ -173,7 +173,7 @@ Owner/borrower viewed the details of at least one past trade
 1. Owner or borrower goes to their profile and chooses trades
 2. System directs owner/borrower to main trades section
 3. Owner/borrower chooses to view past trades
-4. System displays a list of the trades that the owner/borrower is currently active in
+4. System displays a list of the owner/borrower's inactive trades.
 5. Owner/borrower can select a trade to view the specific details of that trade
 6. System will display details of selected trade
 
