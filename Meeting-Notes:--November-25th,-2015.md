@@ -32,3 +32,4 @@ Blocking:  Don't know what's going with the ES stuff, Not much
 - Don't need sequence diagram  
 - We should all be live demo-ing app, everybody should talk, just show app functionality  
     - As backup, can have slides or something but need to talk  
+- JavaDocs!!!  Need to be improved, focus on model  
