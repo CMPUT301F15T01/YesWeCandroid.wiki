@@ -8,12 +8,6 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">URL</td>
 		<td nowrap="nowrap">Date Retrieved</td>
 	</tr>
-
-	<tr>
-		<td nowrap="nowrap">FrVaBe</td>
-		<td nowrap="nowrap">http://stackoverflow.com/questions/5915992/javadoc-writing-links-to-methods</td>
-		<td nowrap="nowrap">2015-11-27</td>
-	</tr>
 	<tr>
 		<td nowrap="nowrap">Android Developers</td>
 		<td nowrap="nowrap">http://developer.android.com/training/monitoring-device-state/connectivity-monitoring.html</td>
@@ -33,6 +27,11 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">Lalit Poptani</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/8119526/android-get-previous-activity</td>
 		<td nowrap="nowrap">2015-11-06</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">Olegas</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/6100967/gps-android-getting-latitude-and-longitude</td>
+		<td nowrap="nowrap">2015-11-27</td>
 	</tr>
 	<tr>
 		<td nowrap="nowrap">PC.</td>
@@ -75,6 +74,11 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">2015-11-16</td>
 	</tr>
 	<tr>
+		<td nowrap="nowrap">emmby</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/1626667/how-to-use-parcel-in-android</td>
+		<td nowrap="nowrap">2015-11-26</td>
+	</tr>
+	<tr>
 		<td nowrap="nowrap">hcpl</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/2169649/get-pick-an-image-from-androids-built-in-gallery-app-programmatically</td>
 		<td nowrap="nowrap">2015-11-05</td>
@@ -83,6 +87,11 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">N/A</td>
 		<td nowrap="nowrap">https://developer.android.com/training/activity-testing/activity-functional-testing.html</td>
 		<td nowrap="nowrap">2015-11-03</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">joshua2ua</td>
+		<td nowrap="nowrap">https://github.com/joshua2ua/AndroidElasticSearch</td>
+		<td nowrap="nowrap">2015-11-26</td>
 	</tr>
 	<tr>
 		<td nowrap="nowrap">joshua2ua</td>
@@ -119,5 +128,4 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">https://google-gson.googlecode.com/svn/trunk/gson/docs/javadocs/dcom/google/gson/Gson.html</td>
 		<td nowrap="nowrap">2015-09-23</td>
 	</tr>
-
 </table>
