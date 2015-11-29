@@ -202,9 +202,7 @@ Item's share status is changed.  It's visibility to other users is modified acco
 3. User selects Edit Item option
 4. App displays item's information in an editable format
 5. User changes the Share attribute to the desired value and confirms the edits
-6. A dialog appears notifying the user that item's details were successfully updated
-7. The user dismisses the dialog
-8. The app returns to the static profile of the item, now showing its new share status
+6. The app returns to the static profile of the item, now showing its new share status
 
 ###### Related Artifacts
 US01.03.01, [Test case "testShareSettings"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
@@ -236,10 +234,8 @@ Item and its profile are updated on the app
 2. App displays all information the owner has entered about the item
 3. User selects Edit Item option
 4. App displays item's information in an editable format
-5. User changes any information about the item they want and clicks Confirm button
-6. A dialog appears notifying the user that item's details were successfully updated
-7. The user dismisses the dialog
-8. The app returns to the static profile of the item, now showing its new information
+5. User changes any information about the item they want and clicks Save button
+6. The app returns to the static profile of the item, now showing its new information
 
 ###### Exceptions
 (1) Owner has no items in their inventory - same as use case RemoveItemFromInventory
@@ -277,9 +273,7 @@ Item's category is changed.  Filtering based on that category now includes the i
 3. User selects Edit Item option
 4. App displays item's information in an editable format
 5. User changes the Category attribute to the desired value from a list of 10 possible categories and confirms the edits
-6. A dialog appears notifying the user that item's details were successfully updated
-7. The user dismisses the dialog
-8. The app returns to the static profile of the item, now showing its new category
+6. The app returns to the static profile of the item, now showing its new category
 
 ###### Related Artifacts
 US01.06.01, US01.04.01, [Test case "testChangeItemCategory"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/InventoryTests.java)
@@ -322,9 +316,8 @@ Dialog appears saying item has been successfully added.  Item now has a profile 
     (4.5) Availability's default is open, which can be changed to a date range
 5. User fills in fields and changes any default values to match the item
 6. Optionally: upload a picture of the item
-7. User confirms details
-8. Dialog appears saying that item has been successfully added
-9. User accepts dialog saying item has been successfully added
+7. User clicks the Save button
+8. The item appears in the owner's inventory
 
 ###### Exceptions
 (5) Owner does not fill in required details.
