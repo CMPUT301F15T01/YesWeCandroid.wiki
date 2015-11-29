@@ -25,3 +25,33 @@ The default geolocation is set and shown in the owner's profile.  When the owner
 4. Owner clicks the "Save" button  
 5. App returns owner to their profile.  The new default geolocation is displayed.  
 
+###### Related Artifacts  
+US11.01.01
+
+
+## Case: Use GPS To Determine Geolocation
+
+###### Name
+DetermineGeolocation
+
+###### Participating Actors
+Owner
+
+###### Goal
+Determine geolocation using the phone's GPS
+
+###### Trigger
+Owner wants to find out what their geolocation is
+
+###### Precondition
+Owner has a profile and is logged in, owner's phone has GPS capabilities
+
+###### Postcondition
+The geolocation is displayed to the owner
+
+###### Basic Flow
+1. Owner is viewing their profile  
+2. App displays the geolocation (as determined by the phone's GPS) to the user in latitude and longitude under the "Current Location" heading  
+
+###### Related Artifacts  
+US11.03.01
