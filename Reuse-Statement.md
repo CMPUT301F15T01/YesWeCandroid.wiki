@@ -9,6 +9,11 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">Date Retrieved</td>
 	</tr>
 	<tr>
+		<td nowrap="nowrap">Alexis C.</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/27253555/com-google-gson-internal-linkedtreemap-cannot-be-cast-to-my-class</td>
+		<td nowrap="nowrap">2015-11-28</td>
+	</tr>
+	<tr>
 		<td nowrap="nowrap">Android Developers</td>
 		<td nowrap="nowrap">http://developer.android.com/training/monitoring-device-state/connectivity-monitoring.html</td>
 		<td nowrap="nowrap">2015-11-18</td>
@@ -17,6 +22,11 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">Android-Droid</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/8120220/how-to-use-parameters-with-httppost</td>
 		<td nowrap="nowrap">2015-11-18</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">Bill Donahue</td>
+		<td nowrap="nowrap">https://github.com/MeetMe/Android-HorizontalListView</td>
+		<td nowrap="nowrap">2015-11-20</td>
 	</tr>
 	<tr>
 		<td nowrap="nowrap">Janne Oksanen</td>
@@ -64,6 +74,16 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">2015-11-18</td>
 	</tr>
 	<tr>
+		<td nowrap="nowrap">Vasyl Keretsman</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/15429257/how-to-convert-byte-array-to-hexstring-in-java</td>
+		<td nowrap="nowrap">2015-11-28</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">Waqas Anwar</td>
+		<td nowrap="nowrap">http://www.ezzylearning.com/tutorial/customizing-android-listview-items-with-custom-arrayadapter</td>
+		<td nowrap="nowrap">2015-11-18</td>
+	</tr>
+	<tr>
 		<td nowrap="nowrap">\u00d3scar L\u00f3pez</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/8721262/how-to-get-file-size-in-java</td>
 		<td nowrap="nowrap">2015-11-04</td>
@@ -82,6 +102,11 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">hcpl</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/2169649/get-pick-an-image-from-androids-built-in-gallery-app-programmatically</td>
 		<td nowrap="nowrap">2015-11-05</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">N/A</td>
+		<td nowrap="nowrap">http://www.sketchappsources.com/free-source/1049-flat-ui-color-pallete-sketch-freebie-resource.html</td>
+		<td nowrap="nowrap">2015-11-28</td>
 	</tr>
 	<tr>
 		<td nowrap="nowrap">N/A</td>
