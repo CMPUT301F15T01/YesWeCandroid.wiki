@@ -29,6 +29,7 @@ The default geolocation is set and shown in the owner's profile.  When the owner
 US11.01.01
 
 
+
 ## Case: Use GPS To Determine Geolocation
 
 ###### Name
@@ -55,3 +56,36 @@ The geolocation is displayed to the owner
 
 ###### Related Artifacts  
 US11.03.01
+
+
+
+## Case: Specify Geolocation of a Item
+
+###### Name:
+EditGeolocationOfTrinket
+
+###### Participating Actors
+Owner
+
+###### Goal
+Edit the geolocation of a trinket in the owner's inventory
+
+###### Trigger
+Owner wants change the geolocation of a trinket in their inventory
+
+###### Precondition
+Owner has a profile and is logged in, there is an item in the user's inventory
+
+###### Postcondition
+Item's geolocation is updated on the app
+
+###### Basic Flow
+1. User selects an item from their inventory
+2. App displays all information the owner has entered about the item
+3. User selects Edit Item option
+4. App displays item's information in an editable format
+5. User changes the "Latitude" and "Longitude" field values to specify the item's new geolocation and clicks the save button
+6. The app returns to the static profile of the item, now showing its new information
+
+###### Related Artifacts
+US11.04.01, US01.04.01, US01.01.01
