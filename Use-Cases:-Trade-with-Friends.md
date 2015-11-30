@@ -431,4 +431,131 @@ Email notification of accepted trade is sent to both borrower and owner
 6. System sends email with the trade information and details about how to continue with trade to both borrower and owner
 
 ###### Related Artifacts
-US04.07.01, US04.03.01, [Test case "testAcceptTrade"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)
+US04.07.01, US04.03.01, [Test case "testAcceptTrade"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/TradeWithFriendsTest.java)   
+
+***
+
+## Case:  Set a trade to complete
+
+###### Name
+SetTradeToComplete
+
+###### Participating Actors
+Owner
+
+###### Goal
+Set the trade to complete when the item has been returned and is available for trade again
+
+###### Trigger
+The owner has the option to set the trade to complete once the status is "accepted"  
+
+###### Precondition
+Owner/Borrower has a profile, is currently logged in, borrower has proposed a new trade to owner, owner has accepted this trade, once the item has been returned, the owner can mark the trade to complete   
+
+###### Postcondition
+Trade is marked as complete, removed from current trades list, and added to past trades list   
+
+###### Basic Flow
+1. Owner accepts the trade proposed to them by the borrower
+2. The trade shows up in current trades list as accepted
+3. The owner navigates to trade details by clicking on the trade   
+4. App directs user to screen that shows details of the trade, and a radio button is now visible to mark the trade to complete
+5. User clicks the radio button   
+6. System removes the trade from the current trade list and adds it to the past trade list.
+
+###### Related Artifacts
+US04.10.01 
+
+***
+
+## Case:  Trade is current while item is borrowed
+
+###### Name
+DisplayTradeAsCurrent
+
+###### Participating Actors
+Owner
+
+###### Goal
+Display an accepted trade as current while the item is being borrowed
+
+###### Trigger
+The trade is accepted by the owner  
+
+###### Precondition
+Owner/Borrower has a profile, is currently logged in, borrower has proposed a new trade to owner  
+
+###### Postcondition
+Trade is marked as accepted, and displayed in the current trades list  
+
+###### Basic Flow
+1. Borrower proposes a trade to the owner
+2. Owner accepts the trade proposed to them by the borrower
+3. The trade shows up in current trades list as accepted   
+
+###### Related Artifacts
+US04.11.01   
+
+ ***
+
+## Case:  Browse current trades
+
+###### Name
+Browse current trade
+
+###### Participating Actors
+Owner
+
+###### Goal
+Owner can view all current trades
+
+###### Trigger
+Owner navigates to their trades page  
+
+###### Precondition
+Owner/Borrower has a profile, is currently logged in, owner is currently engaged in at least one current trade  
+
+###### Postcondition
+Owner can scroll through their list of current trades    
+
+###### Basic Flow
+1. Owner is engaged in a trade(s)
+2. Owner selects "trade" button
+3. System navigates to trades page
+4. Owner can browse their list of current trades   
+
+###### Related Artifacts
+US04.12.01
+
+ ***
+
+## Case:  Browse past trades
+
+###### Name
+Browse past trades
+
+###### Participating Actors
+Owner
+
+###### Goal
+Owner can view all past trades
+
+###### Trigger
+Owner navigates to their trades page, and clicks "past trades" 
+
+###### Precondition
+Owner/Borrower has a profile, is currently logged in, owner has completed at least one trade  
+
+###### Postcondition
+Owner can scroll through their list of past trades    
+
+###### Basic Flow
+1. Owner has completed at least one trade
+2. Owner selects "trade" button
+3. System navigates to trades page
+4. Owner clicks "past trades" button
+5. System navigates to past trades activity
+6. Owner can browse through all of their completed trades 
+
+###### Related Artifacts
+US04.12.01
