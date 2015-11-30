@@ -26,7 +26,7 @@ The default geolocation is set and shown in the owner's profile.  When the owner
 5. App returns owner to their profile.  The new default geolocation is displayed.  
 
 ###### Related Artifacts  
-US11.01.01
+US11.01.01, Test case: testSetDefaultTrinketGeolocation
 
 ***
 
