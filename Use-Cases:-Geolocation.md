@@ -95,7 +95,7 @@ US11.04.01, US01.04.01, US01.01.01
 ## Case: Search Items By Geolocation
 
 ###### Name
-Search For Items By Geolocation
+SearchForItemsByGeolocation
 
 ###### Participating Actors
 Owner
