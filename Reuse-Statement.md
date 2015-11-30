@@ -29,6 +29,11 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">2015-11-20</td>
 	</tr>
 	<tr>
+		<td nowrap="nowrap">David Hedlund</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/2115758/how-to-display-alert-dialog-in-android</td>
+		<td nowrap="nowrap">2015-11-29</td>
+	</tr>
+	<tr>
 		<td nowrap="nowrap">Janne Oksanen</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/19516289/exception-in-thread-main-java-lang-noclassdeffounderror-junit-textui-resultpr</td>
 		<td nowrap="nowrap">2015-10-31</td>
@@ -37,6 +42,16 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">Lalit Poptani</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/8119526/android-get-previous-activity</td>
 		<td nowrap="nowrap">2015-11-06</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">MKJParekh</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/9097080/intent-extra-email-not-populating-the-to-field</td>
+		<td nowrap="nowrap">2015-11-29</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">Matt Giles</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/16410506/how-to-click-ok-on-an-alertdialog-via-code</td>
+		<td nowrap="nowrap">2015-11-29</td>
 	</tr>
 	<tr>
 		<td nowrap="nowrap">Olegas</td>
@@ -87,11 +102,6 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">\u00d3scar L\u00f3pez</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/8721262/how-to-get-file-size-in-java</td>
 		<td nowrap="nowrap">2015-11-04</td>
-	</tr>
-	<tr>
-		<td nowrap="nowrap">adarshr</td>
-		<td nowrap="nowrap">http://stackoverflow.com/questions/10734106/how-to-override-tostring-properly-in-java</td>
-		<td nowrap="nowrap">2015-11-16</td>
 	</tr>
 	<tr>
 		<td nowrap="nowrap">emmby</td>
@@ -147,6 +157,16 @@ In the completion of this project the following additional resources were used:
 		<td nowrap="nowrap">viv</td>
 		<td nowrap="nowrap">http://stackoverflow.com/questions/3930990/android-how-to-enable-disable-wifi-or-internet-connection-programmatically</td>
 		<td nowrap="nowrap">2015-11-18</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">Dhawal Sodha Parmar</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/15804805/android-action-bar-searchview-as-autocomplete</td>
+		<td nowrap="nowrap">2015-29-11</td>
+	</tr>
+	<tr>
+		<td nowrap="nowrap">fix</td>
+		<td nowrap="nowrap">http://stackoverflow.com/questions/22063842/check-if-a-latitude-and-longitude-is-within-a-circle</td>
+		<td nowrap="nowrap">2015-11-30</td>
 	</tr>
 	<tr>
 		<td nowrap="nowrap">N/A</td>
