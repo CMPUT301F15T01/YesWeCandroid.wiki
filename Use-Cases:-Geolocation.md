@@ -113,9 +113,9 @@ Owner has a profile and is logged in, owner knows how far away trinkets they wan
 Trinkets in the application that are located within the specified distance are displayed to the user
 
 ###### Basic Flow
-1. Owner is in an Inventory
-2. Owner selects geolocation radius from the spinner and enters the distance they want to find items within
-3. Owner tells system to filter
+1. Owner is viewing a Friend's Inventory or all Inventories
+2. Owner selects geolocation radius from the spinner under the search bar and to the left
+3. Owner clicks the Filter button
 4. System returns all items within radius to owner
 
 ###### Related Artifacts  
