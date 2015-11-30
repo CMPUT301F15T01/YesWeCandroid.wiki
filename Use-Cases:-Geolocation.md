@@ -26,7 +26,7 @@ The default geolocation is set and shown in the owner's profile.  When the owner
 5. App returns owner to their profile.  The new default geolocation is displayed.  
 
 ###### Related Artifacts  
-US11.01.01, Test case: testSetDefaultTrinketGeolocation
+US11.01.01, [Test case "testSetDefaultTrinketGeolocation"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/GeolocationTests.java)
 
 ***
 
@@ -55,7 +55,7 @@ The geolocation is displayed to the owner
 2. App displays the geolocation (as determined by the phone's GPS) to the user in latitude and longitude under the "Current Location" heading  
 
 ###### Related Artifacts  
-US11.03.01
+US11.03.01, [Test case "testDetermineGeolocation"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/GeolocationTests.java)
 
 ***
 
@@ -88,7 +88,7 @@ Item's geolocation is updated on the app
 6. The app returns to the static profile of the item, now showing its new information
 
 ###### Related Artifacts
-US11.04.01, US01.04.01, US01.01.01
+US11.04.01, US01.04.01, US01.01.01, [Test case "testEditGeolocationOfTrinket"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/GeolocationTests.java)
 
 ***
 
@@ -119,4 +119,4 @@ Trinkets in the application that are located within the specified distance are d
 4. System returns all items within radius to owner
 
 ###### Related Artifacts  
-US11.02.01
+US11.02.01, [Test case "testSearchForItemsByGeolocation"](https://github.com/CMPUT301F15T01/YesWeCandroid/blob/master/app/src/androidTest/java/ca/ualberta/trinkettrader/GeolocationTests.java)
