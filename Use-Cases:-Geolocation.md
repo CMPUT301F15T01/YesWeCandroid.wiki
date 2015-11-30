@@ -28,7 +28,7 @@ The default geolocation is set and shown in the owner's profile.  When the owner
 ###### Related Artifacts  
 US11.01.01
 
-
+***
 
 ## Case: Use GPS To Determine Geolocation
 
@@ -57,7 +57,7 @@ The geolocation is displayed to the owner
 ###### Related Artifacts  
 US11.03.01
 
-
+***
 
 ## Case: Specify Geolocation of a Item
 
@@ -89,3 +89,34 @@ Item's geolocation is updated on the app
 
 ###### Related Artifacts
 US11.04.01, US01.04.01, US01.01.01
+
+***
+
+## Case: Search Items By Geolocation
+
+###### Name
+Search For Items By Geolocation
+
+###### Participating Actors
+Owner
+
+###### Goal
+Search for trinkets within a certain distance from owner's current geolocation
+
+###### Trigger
+Owner only wants to find/trade for items within a convenient distance from themselves
+
+###### Precondition
+Owner has a profile and is logged in, owner knows how far away trinkets they want to find are
+
+###### Postcondition
+Trinkets in the application that are located within the specified distance are displayed to the user
+
+###### Basic Flow
+1. Owner is in an Inventory
+2. Owner selects geolocation radius from the spinner and enters the distance they want to find items within
+3. Owner tells system to filter
+4. System returns all items within radius to owner
+
+###### Related Artifacts  
+US11.02.01
